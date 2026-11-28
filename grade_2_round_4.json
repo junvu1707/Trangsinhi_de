@@ -905,14 +905,14 @@
       "grade": "KHOI_2",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Trong các cách viết sau, cách viết nào đúng chính tả: xum...?",
+      "question": "Trong các cách viết sau, cách viết nào đúng chính tả?",
       "answer": "B",
-      "explanation": "'xum xuê' là cách viết đúng chính tả.",
+      "explanation": "'sum suê' là cách viết đúng chính tả.",
       "options": {
-        "A": "xum xuề",
-        "B": "xum xuê",
-        "C": "xum suệ",
-        "D": "sum suê"
+        "A": "xum xuê",
+        "B": "sum suê",
+        "C": "xum suê",
+        "D": "sum xuê"
       },
       "questionId": "k2_c4_tn_0051",
       "questionNumber": 51

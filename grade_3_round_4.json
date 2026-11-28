@@ -4,11 +4,11 @@
   "level": "CAP_4_VONG_TINH",
   "startSeq": 2000,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1421,
+  "totalQuestions": 1416,
   "typeDistribution": {
-    "TN": 649,
+    "TN": 648,
     "DT": 114,
-    "SX": 158,
+    "SX": 154,
     "NOI": 303,
     "CHON": 197
   },
@@ -947,7 +947,6 @@
       "answer": "B",
       "explanation": "'Đi một ngày đàng học một sàng khôn': Càng đi nhiều nơi, trải nghiệm thực tế ta càng tích lũy được nhiều hiểu biết, trí tuệ."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
@@ -6306,7 +6305,6 @@
       "answer": "D",
       "explanation": "Đáp án đúng là “Hoàng Liên Sơn”."
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
@@ -20802,10 +20800,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3113",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em t…… luống hoa trước hiên.”",
-      "blankAnswer": "tưới",
-      "answer": "tưới",
-      "explanation": "Từ cần điền bắt đầu bằng 't' là “tưới”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Ăn quả nhớ kẻ trồng cây / Ăn khoai nhớ kẻ cho (...) mà trồng.\"",
+      "blankAnswer": "dây",
+      "answer": "dây",
+      "explanation": "Câu tục ngữ đầy đủ là: 'Ăn quả nhớ kẻ trồng cây / Ăn khoai nhớ kẻ cho dây mà trồng', khuyên con người phải biết ơn người đã giúp đỡ mình."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20813,10 +20811,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3114",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em đ…… câu chuyện về lòng dũng cảm.”",
-      "blankAnswer": "đọc",
-      "answer": "đọc",
-      "explanation": "Từ cần điền bắt đầu bằng 'đ' là “đọc”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao dự báo thời tiết: \"Chuồn chuồn bay thấp thì mưa / Bay cao thì nắng, bay (...) thì râm.\"",
+      "blankAnswer": "vừa",
+      "answer": "vừa",
+      "explanation": "Câu ca dao tục ngữ kinh nghiệm thời tiết: 'Chuồn chuồn bay thấp thì mưa / Bay cao thì nắng, bay vừa thì râm'."
     },
     {
       "type": "DT",
@@ -20835,10 +20833,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3116",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em x…… những quyển sách lên giá.”",
-      "blankAnswer": "xếp",
-      "answer": "xếp",
-      "explanation": "Từ cần điền bắt đầu bằng 'x' là “xếp”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ nói về ngày đêm theo mùa: \"Đêm tháng năm chưa nằm đã sáng / Ngày tháng (...) chưa cười đã tối.\"",
+      "blankAnswer": "mười",
+      "answer": "mười",
+      "explanation": "Câu tục ngữ: 'Đêm tháng năm chưa nằm đã sáng / Ngày tháng mười chưa cười đã tối' đúc kết hiện tượng ngày đêm chênh lệch giữa mùa hè và mùa đông."
     },
     {
       "type": "DT",
@@ -20857,10 +20855,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3118",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em nh…… lá khô trong sân trường.”",
-      "blankAnswer": "nhặt",
-      "answer": "nhặt",
-      "explanation": "Từ cần điền bắt đầu bằng 'nh' là “nhặt”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao: \"Con có cha như nhà có (...), con không cha như nòng nọc đứt đuôi.\"",
+      "blankAnswer": "nóc",
+      "answer": "nóc",
+      "explanation": "Câu ca dao: 'Con có cha như nhà có nóc' nói lên tầm quan trọng của người cha là chỗ dựa vững chắc cho con cái trong gia đình."
     },
     {
       "type": "DT",
@@ -20879,10 +20877,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3120",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em q…… sân nhà sạch sẽ.”",
-      "blankAnswer": "quét",
-      "answer": "quét",
-      "explanation": "Từ cần điền bắt đầu bằng 'q' là “quét”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao khuyên răn đạo thầy trò: \"Muốn sang thì bắc cầu kiều / Muốn con hay chữ thì (...) lấy thầy.\"",
+      "blankAnswer": "yêu",
+      "answer": "yêu",
+      "explanation": "Câu ca dao truyền thống tôn sư trọng đạo: 'Muốn sang thì bắc cầu kiều / Muốn con hay chữ thì yêu lấy thầy'."
     },
     {
       "type": "SX",
@@ -20906,10 +20904,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3122",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em l…… bảng lớp sau tiết học.”",
-      "blankAnswer": "lau",
-      "answer": "lau",
-      "explanation": "Từ cần điền bắt đầu bằng 'l' là “lau”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Lá rụng về (...)\"",
+      "blankAnswer": "cội",
+      "answer": "cội",
+      "explanation": "Thành ngữ, tục ngữ 'Lá rụng về cội' nói về nguồn gốc, quê hương xứ sở, con người dù đi đâu xa cũng luôn hướng về cội nguồn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20917,22 +20915,21 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3123",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em v…… lời chúc gửi cô giáo.”",
-      "blankAnswer": "viết",
-      "answer": "viết",
-      "explanation": "Từ cần điền bắt đầu bằng 'v' là “viết”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Tốt gỗ hơn tốt nước (...)\"",
+      "blankAnswer": "sơn",
+      "answer": "sơn",
+      "explanation": "Câu tục ngữ 'Tốt gỗ hơn tốt nước sơn' khuyên ta coi trọng phẩm chất, đạo đức bên trong hơn vẻ hào nhoáng bên ngoài."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3125",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em v…… bức tranh phong cảnh quê hương.”",
-      "blankAnswer": "vẽ",
-      "answer": "vẽ",
-      "explanation": "Từ cần điền bắt đầu bằng 'v' là “vẽ”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ nói về tình cảm gia đình: \"Máu chảy ruột (...)\"",
+      "blankAnswer": "mềm",
+      "answer": "mềm",
+      "explanation": "Thành ngữ 'Máu chảy ruột mềm' diễn tả tình cảm ruột thịt, khi một người gặp hoạn nạn thì người thân cũng cảm thấy đau lòng, xót xa."
     },
     {
       "type": "SX",
@@ -20956,10 +20953,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3127",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em ch…… cây non mới trồng.”",
-      "blankAnswer": "chăm sóc",
-      "answer": "chăm sóc",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “chăm sóc”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Một giọt máu đào hơn ao nước (...)\"",
+      "blankAnswer": "lã",
+      "answer": "lã",
+      "explanation": "Câu tục ngữ 'Một giọt máu đào hơn ao nước lã' khẳng định tình cảm gắn bó thiêng liêng giữa những người cùng dòng máu ruột thịt."
     },
     {
       "type": "SX",
@@ -20983,22 +20980,21 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3129",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em b…… môi trường quanh trường học.”",
-      "blankAnswer": "bảo vệ",
-      "answer": "bảo vệ",
-      "explanation": "Từ cần điền bắt đầu bằng 'b' là “bảo vệ”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu thành ngữ về phép lịch sự trong gia đình và xã hội: \"Kính trên nhường (...)\"",
+      "blankAnswer": "dưới",
+      "answer": "dưới",
+      "explanation": "Thành ngữ 'Kính trên nhường dưới' dạy chúng ta biết tôn trọng người lớn tuổi và yêu thương, nhường nhịn người nhỏ tuổi."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3131",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em g…… quần áo ngay ngắn.”",
-      "blankAnswer": "gấp",
-      "answer": "gấp",
-      "explanation": "Từ cần điền bắt đầu bằng 'g' là “gấp”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Môi hở răng (...)\"",
+      "blankAnswer": "lạnh",
+      "answer": "lạnh",
+      "explanation": "Thành ngữ 'Môi hở răng lạnh' thể hiện mối quan hệ khăng khít, gắn bó mật thiết với nhau, người này chịu tổn hại thì người kia cũng bị ảnh hưởng."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21006,10 +21002,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3132",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em c…… những hình ngôi sao bằng giấy.”",
-      "blankAnswer": "cắt",
-      "answer": "cắt",
-      "explanation": "Từ cần điền bắt đầu bằng 'c' là “cắt”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Học ăn, học nói, học gói, học (...)\"",
+      "blankAnswer": "mở",
+      "answer": "mở",
+      "explanation": "Câu tục ngữ: 'Học ăn, học nói, học gói, học mở' khuyên con người phải học tập mọi phép tắc, cử chỉ, lời ăn tiếng nói và cách ứng xử trong cuộc sống."
     },
     {
       "type": "NOI",
@@ -21044,10 +21040,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3134",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bà em kh…… chiếc cúc áo bị tuột.”",
-      "blankAnswer": "khâu",
-      "answer": "khâu",
-      "explanation": "Từ cần điền bắt đầu bằng 'kh' là “khâu”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ dự báo thời tiết: \"Gió heo may, chuồn chuồn bay thì (...)\"",
+      "blankAnswer": "bão",
+      "answer": "bão",
+      "explanation": "Câu tục ngữ 'Gió heo may, chuồn chuồn bay thì bão' là kinh nghiệm dân gian quan sát tự nhiên để phòng tránh bão gió."
     },
     {
       "type": "NOI",
@@ -21082,10 +21078,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3136",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, mẹ em n…… bữa cơm tối cho gia đình.”",
-      "blankAnswer": "nấu",
-      "answer": "nấu",
-      "explanation": "Từ cần điền bắt đầu bằng 'n' là “nấu”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Chớp đông nhay nháy, gà gáy thì (...)\"",
+      "blankAnswer": "mưa",
+      "answer": "mưa",
+      "explanation": "Câu tục ngữ dân gian 'Chớp đông nhay nháy, gà gáy thì mưa' dự đoán thời tiết sắp có mưa rào."
     },
     {
       "type": "NOI",
@@ -21120,10 +21116,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3138",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em r…… những chiếc bát sau bữa ăn.”",
-      "blankAnswer": "rửa",
-      "answer": "rửa",
-      "explanation": "Từ cần điền bắt đầu bằng 'r' là “rửa”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu tục ngữ: \"Tre già măng (...)\"",
+      "blankAnswer": "mọc",
+      "answer": "mọc",
+      "explanation": "Thành ngữ 'Tre già măng mọc' chỉ sự kế thừa liên tục của các thế hệ, lớp trước già đi thì lớp trẻ lớn lên thay thế."
     },
     {
       "type": "NOI",
@@ -21158,10 +21154,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3140",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em g…… món quà nhỏ tặng bạn.”",
-      "blankAnswer": "gói",
-      "answer": "gói",
-      "explanation": "Từ cần điền bắt đầu bằng 'g' là “gói”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao: \"Trâu ơi ta bảo trâu này / Trâu ra ngoài ruộng trâu (...) với ta.\"",
+      "blankAnswer": "cày",
+      "answer": "cày",
+      "explanation": "Bài ca dao quen thuộc về con trâu của nhà nông: 'Trâu ơi ta bảo trâu này / Trâu ra ngoài ruộng trâu cày với ta'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21169,10 +21165,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3141",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác làm vườn tr…… hàng cây dọc lối đi.”",
-      "blankAnswer": "trồng",
-      "answer": "trồng",
-      "explanation": "Từ cần điền bắt đầu bằng 'tr' là “trồng”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao: \"Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt đắng cay muôn (...)\"",
+      "blankAnswer": "phần",
+      "answer": "phần",
+      "explanation": "Câu ca dao: 'Ai ơi bưng bát cơm đầy / Dẻo thơm một hạt đắng cay muôn phần' khuyên học sinh biết quý trọng hạt gạo và công sức lao động của người nông dân."
     },
     {
       "type": "NOI",
@@ -21207,10 +21203,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3143",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác nông dân g…… hạt đậu vào khay đất.”",
-      "blankAnswer": "gieo",
-      "answer": "gieo",
-      "explanation": "Từ cần điền bắt đầu bằng 'g' là “gieo”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao: \"Cày đồng đang buổi ban trưa / Mồ hôi thánh thót như mưa ruộng (...)\"",
+      "blankAnswer": "cày",
+      "answer": "cày",
+      "explanation": "Bài ca dao ngợi ca nỗi vất vả của nhà nông: 'Cày đồng đang buổi ban trưa / Mồ hôi thánh thót như mưa ruộng cày'."
     },
     {
       "type": "TN",
@@ -21234,10 +21230,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3145",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác nông dân th…… những bông lúa chín.”",
-      "blankAnswer": "thu hoạch",
-      "answer": "thu hoạch",
-      "explanation": "Từ cần điền bắt đầu bằng 'th' là “thu hoạch”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu thành ngữ: \"Ăn no ngủ (...)\"",
+      "blankAnswer": "kỹ",
+      "answer": "kỹ",
+      "explanation": "Thành ngữ 'Ăn no ngủ kỹ' (hoặc 'ăn no ngủ yên') nói về cuộc sống yên bình, thanh thản, không phải lo nghĩ."
     },
     {
       "type": "TN",
@@ -21261,10 +21257,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3147",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, người lái xe ch…… hàng hóa đến chợ.”",
-      "blankAnswer": "chở",
-      "answer": "chở",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “chở”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu ca dao: \"Bầu ơi thương lấy bí cùng / Tuy rằng khác (...) nhưng chung một giàn.\"",
+      "blankAnswer": "giống",
+      "answer": "giống",
+      "explanation": "Bài ca dao khuyên nhủ tinh thần tương thân tương ái giữa những người cùng một đất nước: 'Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn'."
     },
     {
       "type": "TN",
@@ -21288,10 +21284,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3149",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác thợ sửa xe s…… chiếc xe đạp hỏng.”",
-      "blankAnswer": "sửa",
-      "answer": "sửa",
-      "explanation": "Từ cần điền bắt đầu bằng 's' là “sửa”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên dùng bắn chim trời\nBớt sắc thành quả ngọt bùi thơm ngon.\"\nTừ bớt sắc là quả (...)",
+      "blankAnswer": "na",
+      "answer": "na",
+      "explanation": "Từ để nguyên là 'ná' (dùng bắn chim), bớt sắc thành quả 'na' thơm ngọt."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21299,10 +21295,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3150",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác thợ mộc đ…… chiếc kệ sách bằng gỗ.”",
-      "blankAnswer": "đóng",
-      "answer": "đóng",
-      "explanation": "Từ cần điền bắt đầu bằng 'đ' là “đóng”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên vằng vặc đêm rằm\nThêm sắc thành sắc áo chăm tới trường.\"\nTừ có thêm dấu sắc là màu (...)",
+      "blankAnswer": "trắng",
+      "answer": "trắng",
+      "explanation": "Từ để nguyên là 'trăng' (vằng vặc đêm rằm), thêm sắc thành màu 'trắng'."
     },
     {
       "type": "TN",
@@ -21326,10 +21322,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3152",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, cô thợ may m…… chiếc áo đồng phục.”",
-      "blankAnswer": "may",
-      "answer": "may",
-      "explanation": "Từ cần điền bắt đầu bằng 'm' là “may”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên em mặc tới trường\nThêm sắc thành loài chim thương hót mừng.\"\nTừ có thêm dấu sắc là chim (...)",
+      "blankAnswer": "sáo",
+      "answer": "sáo",
+      "explanation": "Từ để nguyên là 'áo' (em mặc tới trường), thêm sắc thành chim 'sáo' hót hay."
     },
     {
       "type": "TN",
@@ -21353,10 +21349,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3154",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, cô giáo d…… các em nhỏ tập đọc.”",
-      "blankAnswer": "dạy",
-      "answer": "dạy",
-      "explanation": "Từ cần điền bắt đầu bằng 'd' là “dạy”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên có nghĩa là nhà\nThêm sắc thành món mà bà thích ăn.\"\nTừ có thêm dấu sắc là củ (...)",
+      "blankAnswer": "sắn",
+      "answer": "sắn",
+      "explanation": "Từ để nguyên mang nghĩa là nhà (gia), thêm sắc thành củ 'sắn' luộc thơm ngon."
     },
     {
       "type": "TN",
@@ -21380,10 +21376,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3156",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác sĩ ch…… bệnh cho người dân.”",
-      "blankAnswer": "chữa",
-      "answer": "chữa",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “chữa”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên thắp sáng đêm thâu\nBớt đầu thành quả ngạt ngào hương đưa.\"\nTừ bớt đầu là quả (...)",
+      "blankAnswer": "nhãn",
+      "answer": "nhãn",
+      "explanation": "Từ để nguyên là 'đèn' hoặc 'nến'; xét câu đố: 'Để nguyên sáng tỏ đêm thâu / Bớt đầu tránh ngọt kẻo sâu ngó dòm' là quả nhãn."
     },
     {
       "type": "TN",
@@ -21407,10 +21403,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3158",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, nhân viên cứu hộ c…… chú mèo mắc trên cành cây.”",
-      "blankAnswer": "cứu",
-      "answer": "cứu",
-      "explanation": "Từ cần điền bắt đầu bằng 'c' là “cứu”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố chữ:\n\"Để nguyên dòng nước lững lờ\nThêm huyền thành tiếng chim ca rộn ràng.\"\nTừ có thêm dấu huyền là tiếng hót (...)",
+      "blankAnswer": "vang",
+      "answer": "vang",
+      "explanation": "Từ để nguyên là 'sông', thêm huyền thành 'vang' rộn rã khắp vườn cây."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21418,10 +21414,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3159",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bạn trong đội trống đ…… nhịp trống mở màn.”",
-      "blankAnswer": "đánh",
-      "answer": "đánh",
-      "explanation": "Từ cần điền bắt đầu bằng 'đ' là “đánh”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố con vật quen thuộc:\n\"Con gì đuôi ngắn tai dài\nMắt hồng lông mượt có tài nhảy nhanh?\"\nĐó là con (...)",
+      "blankAnswer": "thỏ",
+      "answer": "thỏ",
+      "explanation": "Con vật đuôi ngắn, tai dài, mắt hồng lông mượt và nhảy nhanh là con thỏ."
     },
     {
       "type": "TN",
@@ -21445,10 +21441,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3161",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, người nghệ sĩ th…… khúc sáo vui tươi.”",
-      "blankAnswer": "thổi",
-      "answer": "thổi",
-      "explanation": "Từ cần điền bắt đầu bằng 'th' là “thổi”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố loài vật:\n\"Con gì bắt chuột rất tài\nNgày nằm sưởi nắng, đêm lùng sục quanh?\"\nĐó là con (...)",
+      "blankAnswer": "mèo",
+      "answer": "mèo",
+      "explanation": "Con vật bắt chuột giỏi, ngày nằm sưởi nắng, thích trèo cau là con mèo."
     },
     {
       "type": "TN",
@@ -21472,10 +21468,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3163",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em h…… bài ca về mái trường.”",
-      "blankAnswer": "hát",
-      "answer": "hát",
-      "explanation": "Từ cần điền bắt đầu bằng 'h' là “hát”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố đồ dùng quen thuộc:\n\"Cái gì tích tắc đêm ngày\nNhắc em giờ giấc học bài chăm ngoan?\"\nĐó là chiếc (...)",
+      "blankAnswer": "đồng hồ",
+      "answer": "đồng hồ",
+      "explanation": "Vật có kim chạy tích tắc đêm ngày nhắc nhở giờ giấc học bài là chiếc đồng hồ."
     },
     {
       "type": "TN",
@@ -21499,10 +21495,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3165",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em k…… câu chuyện cổ tích.”",
-      "blankAnswer": "kể",
-      "answer": "kể",
-      "explanation": "Từ cần điền bắt đầu bằng 'k' là “kể”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố cây cối:\n\"Cây gì thân thẳng bờ ao\nLá xanh xào xạc đón chào gió đông?\"\nĐó là cây (...)",
+      "blankAnswer": "tre",
+      "answer": "tre",
+      "explanation": "Loài cây thân thẳng, mọc thành luỹ bên bờ ao làng quê Việt Nam là cây tre."
     },
     {
       "type": "TN",
@@ -21526,10 +21522,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3167",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em ngh…… bản nhạc du dương.”",
-      "blankAnswer": "nghe",
-      "answer": "nghe",
-      "explanation": "Từ cần điền bắt đầu bằng 'ngh' là “nghe”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố loài hoa:\n\"Hoa gì chúm chím hồng tươi\nNở bừng đón Tết rạng ngời sắc xuân?\"\nĐó là hoa (...)",
+      "blankAnswer": "đào",
+      "answer": "đào",
+      "explanation": "Loài hoa nở rộ báo hiệu mùa xuân về trên miền Bắc là hoa đào."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21537,10 +21533,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3168",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em q…… đàn bướm trong vườn.”",
-      "blankAnswer": "quan sát",
-      "answer": "quan sát",
-      "explanation": "Từ cần điền bắt đầu bằng 'q' là “quan sát”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố loài hoa:\n\"Hoa gì vàng rực nắng mai\nPhương Nam khoe sắc đón mừng xuân sang?\"\nĐó là hoa (...)",
+      "blankAnswer": "mai",
+      "answer": "mai",
+      "explanation": "Loài hoa sắc vàng rực rỡ đặc trưng cho Tết ở phương Nam là hoa mai."
     },
     {
       "type": "TN",
@@ -21564,10 +21560,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3170",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em t…… đường về nhà khi trời tối.”",
-      "blankAnswer": "tìm",
-      "answer": "tìm",
-      "explanation": "Từ cần điền bắt đầu bằng 't' là “tìm”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố loài chim:\n\"Chim gì báo hiệu mùa xuân\nChao lượn trên nền trời biếc mênh mông?\"\nĐó là chim (...)",
+      "blankAnswer": "én",
+      "answer": "én",
+      "explanation": "Loài chim bay lượn từng đàn báo hiệu mùa xuân về là chim én."
     },
     {
       "type": "TN",
@@ -21591,10 +21587,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3172",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em m…… cánh cửa lớp học.”",
-      "blankAnswer": "mở",
-      "answer": "mở",
-      "explanation": "Từ cần điền bắt đầu bằng 'm' là “mở”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố đồ dùng học tập:\n\"Ruột dài từ mũi đến chân\nMũi mòn ruột cũng dần dần mòn theo.\"\nĐó là chiếc bút (...)",
+      "blankAnswer": "chì",
+      "answer": "chì",
+      "explanation": "Đồ dùng học tập có ruột than chì mòn dần khi gọt viết là chiếc bút chì."
     },
     {
       "type": "TN",
@@ -21634,10 +21630,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3175",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em b…… dây diều thật chắc.”",
-      "blankAnswer": "buộc",
-      "answer": "buộc",
-      "explanation": "Từ cần điền bắt đầu bằng 'b' là “buộc”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố phương tiện giao thông đường thủy:\n\"Chiếc gì mũi nhọn đuôi thon\nLướt trên sóng nước đưa người sang sông?\"\nĐó là chiếc (...)",
+      "blankAnswer": "thuyền",
+      "answer": "thuyền",
+      "explanation": "Phương tiện giao thông đường thủy lướt trên sóng đưa khách qua sông là chiếc thuyền (hoặc con đò)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21645,10 +21641,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3176",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em th…… chiếc thuyền giấy xuống dòng nước.”",
-      "blankAnswer": "thả",
-      "answer": "thả",
-      "explanation": "Từ cần điền bắt đầu bằng 'th' là “thả”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống để giải câu đố thiên nhiên:\n\"Vừa bằng cái nia, lơ lửng giữa trời\nĐêm rằm soi sáng khắp nơi quê mình?\"\nĐó là mặt (...)",
+      "blankAnswer": "trăng",
+      "answer": "trăng",
+      "explanation": "Vật tròn sáng vằng vặc trên bầu trời đêm rằm là mặt trăng."
     },
     {
       "type": "TN",
@@ -21672,10 +21668,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3178",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, người lái đò ch…… con thuyền qua khúc sông.”",
-      "blankAnswer": "chèo",
-      "answer": "chèo",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “chèo”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền tên người anh hùng dũng cảm chèn lưng cứu pháo trong chiến dịch Điện Biên Phủ vào chỗ trống: \"Anh hùng Tô Vĩnh (...)\"",
+      "blankAnswer": "Diện",
+      "answer": "Diện",
+      "explanation": "Anh hùng Tô Vĩnh Diện đã dũng cảm lấy thân mình chèn bánh pháo trong chiến dịch Điện Biên Phủ lịch sử."
     },
     {
       "type": "TN",
@@ -21699,10 +21695,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3180",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác ngư dân b…… cá ở ao sau nhà.”",
-      "blankAnswer": "bắt",
-      "answer": "bắt",
-      "explanation": "Từ cần điền bắt đầu bằng 'b' là “bắt”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền tên nữ anh hùng quê miền đất đỏ hiên ngang trước họng súng kẻ thù vào chỗ trống: \"Chị Võ Thị (...)\"",
+      "blankAnswer": "Sáu",
+      "answer": "Sáu",
+      "explanation": "Chị Võ Thị Sáu là nữ anh hùng thiếu niên kiên cường quê Đất Đỏ (Bà Rịa - Vũng Tàu)."
     },
     {
       "type": "TN",
@@ -21726,10 +21722,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3182",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em ch…… đàn gà ăn thóc.”",
-      "blankAnswer": "cho",
-      "answer": "cho",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “cho”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Ngôi chùa cổ kính độc đáo ở thủ đô Hà Nội có hình dáng như bông hoa sen nở trên mặt nước là Chùa Một (...)\"",
+      "blankAnswer": "Cột",
+      "answer": "Cột",
+      "explanation": "Chùa Một Cột (chùa Diên Hựu) tại Hà Nội được xây dựng từ thời nhà Lý, có kiến trúc hình bông hoa sen độc đáo."
     },
     {
       "type": "TN",
@@ -21753,10 +21749,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3184",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, bác nông dân d…… con trâu ra đồng.”",
-      "blankAnswer": "dắt",
-      "answer": "dắt",
-      "explanation": "Từ cần điền bắt đầu bằng 'd' là “dắt”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Quần thể hang động kỳ vĩ được UNESCO công nhận là Di sản thiên nhiên thế giới thuộc tỉnh Quảng Bình là Vườn quốc gia Phong Nha - Kẻ (...)\"",
+      "blankAnswer": "Bàng",
+      "answer": "Bàng",
+      "explanation": "Vườn quốc gia Phong Nha - Kẻ Bàng tại Quảng Bình nổi tiếng với hệ thống hang động tuyệt đẹp."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21764,10 +21760,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3185",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em ch…… em bé khi mẹ vắng nhà.”",
-      "blankAnswer": "chăm",
-      "answer": "chăm",
-      "explanation": "Từ cần điền bắt đầu bằng 'ch' là “chăm”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Dãy núi dài nhất Việt Nam, được ví như xương sống của đất nước là dãy Trường (...)\"",
+      "blankAnswer": "Sơn",
+      "answer": "Sơn",
+      "explanation": "Dãy Trường Sơn trải dài qua nhiều tỉnh thành, gắn liền với tuyến đường Trường Sơn huyền thoại."
     },
     {
       "type": "TN",
@@ -21791,10 +21787,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3187",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em gi…… bạn hoàn thành bài tập.”",
-      "blankAnswer": "giúp",
-      "answer": "giúp",
-      "explanation": "Từ cần điền bắt đầu bằng 'gi' là “giúp”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Vùng đất địa đầu cực Nam của Tổ quốc với rừng ngập mặn trù phú thuộc Mũi (...)\"",
+      "blankAnswer": "Cà Mau",
+      "answer": "Cà Mau",
+      "explanation": "Mũi Cà Mau là điểm cực Nam thiêng liêng của dải đất hình chữ S Việt Nam."
     },
     {
       "type": "DT",
@@ -21813,10 +21809,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3189",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em nh…… chỗ ngồi cho người lớn tuổi.”",
-      "blankAnswer": "nhường",
-      "answer": "nhường",
-      "explanation": "Từ cần điền bắt đầu bằng 'nh' là “nhường”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Chiến dịch lịch sử lừng lẫy năm châu, chấn động địa cầu năm 1954 gắn liền với địa danh Điện Biên (...)\"",
+      "blankAnswer": "Phủ",
+      "answer": "Phủ",
+      "explanation": "Chiến thắng lịch sử Điện Biên Phủ năm 1954 đã kết thúc thắng lợi cuộc kháng chiến chống thực dân Pháp."
     },
     {
       "type": "DT",
@@ -21835,10 +21831,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3191",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em gi…… lời hứa với bạn bè.”",
-      "blankAnswer": "giữ",
-      "answer": "giữ",
-      "explanation": "Từ cần điền bắt đầu bằng 'gi' là “giữ”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Kinh đô đầu tiên của nhà nước phong kiến độc lập Đại Cồ Việt thời vua Đinh Tiên Hoàng là Cố đô Hoa (...)\"",
+      "blankAnswer": "Lư",
+      "answer": "Lư",
+      "explanation": "Cố đô Hoa Lư thuộc tỉnh Ninh Bình là kinh đô đầu tiên của nhà nước phong kiến tập quyền Đại Cồ Việt."
     },
     {
       "type": "DT",
@@ -21857,10 +21853,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3193",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em l…… nét chữ mỗi ngày.”",
-      "blankAnswer": "luyện",
-      "answer": "luyện",
-      "explanation": "Từ cần điền bắt đầu bằng 'l' là “luyện”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền tên danh y nổi tiếng thời Hậu Lê để lại bộ sách y học đồ sộ 'Y tông tâm lĩnh' vào chỗ trống: \"Đại danh y Hải Thượng Lãn (...)\"",
+      "blankAnswer": "Ông",
+      "answer": "Ông",
+      "explanation": "Hải Thượng Lãn Ông (Lê Hữu Trác) là đại danh y kiệt xuất của nền y học cổ truyền Việt Nam."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21868,10 +21864,10 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k3_c4_dt_3194",
-      "question": "Điền từ còn thiếu vào câu sau: “Mỗi sáng, em h…… bài trước khi đến lớp.”",
-      "blankAnswer": "học",
-      "answer": "học",
-      "explanation": "Từ cần điền bắt đầu bằng 'h' là “học”, chỉ hoạt động phù hợp với ngữ cảnh."
+      "question": "Điền từ thích hợp vào chỗ trống: \"Thành phố ngàn hoa với khí hậu mát mẻ quanh năm trên cao nguyên Lâm Viên thuộc tỉnh Lâm Đồng là thành phố Đà (...)\"",
+      "blankAnswer": "Lạt",
+      "answer": "Lạt",
+      "explanation": "Thành phố Đà Lạt (tỉnh Lâm Đồng) là thành phố du lịch nổi tiếng với khí hậu mát lành và muôn ngàn loài hoa khoe sắc."
     },
     {
       "type": "DT",
@@ -24704,7 +24700,6 @@
       },
       "explanation": "Nhóm sự vật: chiếc nón, cơn mưa; nhóm hoạt động: đan len, nhảy dây; nhóm đặc điểm: đằm thắm, trong trẻo."
     },
-    {
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
@@ -29355,5 +29350,12 @@
       "NOI": 303,
       "CHON": 197
     }
+  },
+  "typeDistributionPercent": {
+    "TN": "45.76%",
+    "DT": "8.05%",
+    "SX": "10.88%",
+    "NOI": "21.40%",
+    "CHON": "13.91%"
   }
 }
