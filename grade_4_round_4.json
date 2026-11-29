@@ -19872,16 +19872,1176 @@
       },
       "answer": "C",
       "explanation": "Ở câu C, phần sau dấu hai chấm giải thích, làm rõ cụ thể cho 'bao nhiêu đồ đạc' ở phía trước; các câu A, B, D dẫn lời nói trực tiếp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_134",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Danh bất (...) truyền.\"",
+      "blankAnswer": "hư",
+      "answer": "hư",
+      "explanation": "Thành ngữ đúng là \"Danh bất hư truyền\" (tiếng tăm hoàn toàn xứng đáng với thực tế)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_135",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Danh (...) ngôn thuận.\"",
+      "blankAnswer": "chính",
+      "answer": "chính",
+      "explanation": "Thành ngữ đúng là \"Danh chính ngôn thuận\" (hợp lẽ phải, công khai minh bạch)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_136",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đi guốc trong (...)\"",
+      "blankAnswer": "bụng",
+      "answer": "bụng",
+      "explanation": "Thành ngữ đúng là \"Đi guốc trong bụng\" (hiểu thấu suy nghĩ của người khác)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_137",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Khai (...) lập địa.\"",
+      "blankAnswer": "thiên",
+      "answer": "thiên",
+      "explanation": "Thành ngữ đúng là \"Khai thiên lập địa\" (thời kì đầu tạo lập trời đất)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_138",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Khẩu Phật (...) xà.\"",
+      "blankAnswer": "tâm",
+      "answer": "tâm",
+      "explanation": "Thành ngữ đúng là \"Khẩu Phật tâm xà\" (ngoài miệng nói lời hiền từ nhưng lòng dạ độc ác)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_139",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Nước (...) mà vã nên hồ.\"",
+      "blankAnswer": "lã",
+      "answer": "lã",
+      "explanation": "Câu tục ngữ đúng là \"Nước lã mà vã nên hồ / Tay không mà nổi cơ đồ mới ngoan\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_140",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Tay không mà nổi (...) đồ mới ngoan.\"",
+      "blankAnswer": "cơ",
+      "answer": "cơ",
+      "explanation": "Câu tục ngữ đúng là \"Nước lã mà vã nên hồ / Tay không mà nổi cơ đồ mới ngoan\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_141",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Đen như (...) tam thất.\"",
+      "blankAnswer": "củ",
+      "answer": "củ",
+      "explanation": "Thành ngữ đúng là \"Đen như củ tam thất\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_142",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Thanh (...) bạch nhật.\"",
+      "blankAnswer": "thiên",
+      "answer": "thiên",
+      "explanation": "Thành ngữ đúng là \"Thanh thiên bạch nhật\" (giữa ban ngày ban mặt, công khai rõ ràng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_143",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Huynh đệ như (...) túc.\"",
+      "blankAnswer": "thủ",
+      "answer": "thủ",
+      "explanation": "Thành ngữ đúng là \"Huynh đệ như thủ túc\" (anh em gắn bó như tay với chân)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_144",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Tiên trách kỉ, (...) trách nhân.\"",
+      "blankAnswer": "hậu",
+      "answer": "hậu",
+      "explanation": "Thành ngữ đúng là \"Tiên trách kỉ, hậu trách nhân\" (trước hết tự xem lại mình rồi mới trách người khác)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_145",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Hữu (...) vô mưu.\"",
+      "blankAnswer": "dũng",
+      "answer": "dũng",
+      "explanation": "Thành ngữ đúng là \"Hữu dũng vô mưu\" (có sức mạnh nhưng thiếu mưu trí)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_146",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Trọng (...) khinh tài.\"",
+      "blankAnswer": "nghĩa",
+      "answer": "nghĩa",
+      "explanation": "Thành ngữ đúng là \"Trọng nghĩa khinh tài\" (coi trọng tình nghĩa hơn tiền bạc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_147",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Ăn không nên đọi, (...) không nên lời.\"",
+      "blankAnswer": "nói",
+      "answer": "nói",
+      "explanation": "Thành ngữ đúng là \"Ăn không nên đọi, nói không nên lời\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_148",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Ăn như (...) ăn rỗi.\"",
+      "blankAnswer": "tằm",
+      "answer": "tằm",
+      "explanation": "Thành ngữ đúng là \"Ăn như tằm ăn rỗi\" (ăn rất nhanh và nhiều)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_149",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Bán (...) vi sư.\"",
+      "blankAnswer": "tự",
+      "answer": "tự",
+      "explanation": "Thành ngữ đúng là \"Bán tự vi sư\" (nửa chữ cũng là thầy)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_150",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Bán anh em xa, mua (...) giềng gần.\"",
+      "blankAnswer": "láng",
+      "answer": "láng",
+      "explanation": "Câu tục ngữ đúng là \"Bán anh em xa, mua láng giềng gần\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_151",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Bầm (...) tím ruột.\"",
+      "blankAnswer": "gan",
+      "answer": "gan",
+      "explanation": "Thành ngữ đúng là \"Bầm gan tím ruột\" (rất căm tức, uất ức)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_152",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Cá (...) đắm đuối vì con.\"",
+      "blankAnswer": "chuối",
+      "answer": "chuối",
+      "explanation": "Thành ngữ đúng là \"Cá chuối đắm đuối vì con\" (tình thương con tha thiết của cha mẹ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_153",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Cá (...) hóa rồng.\"",
+      "blankAnswer": "chép",
+      "answer": "chép",
+      "explanation": "Thành ngữ đúng là \"Cá chép hóa rồng\" (vượt qua thử thách để đạt thành công lớn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_154",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Cá không ăn (...), cá ươn.\"",
+      "blankAnswer": "muối",
+      "answer": "muối",
+      "explanation": "Câu tục ngữ đúng là \"Cá không ăn muối cá ươn / Con cãi cha mẹ trăm đường con hư\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_155",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Người (...) đống vàng.\"",
+      "blankAnswer": "sống",
+      "answer": "sống",
+      "explanation": "Câu tục ngữ đúng là \"Người sống đống vàng\" (coi trọng giá trị con người hơn của cải)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_156",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Coi trời bằng (...)\"",
+      "blankAnswer": "vung",
+      "answer": "vung",
+      "explanation": "Thành ngữ đúng là \"Coi trời bằng vung\" (kiêu ngạo, coi thường tất cả)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_157",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Cái răng cái tóc là (...) con người.\"",
+      "blankAnswer": "góc",
+      "answer": "góc",
+      "explanation": "Câu tục ngữ đúng là \"Cái răng cái tóc là góc con người\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_158",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Cá lớn nuốt (...) bé.\"",
+      "blankAnswer": "cá",
+      "answer": "cá",
+      "explanation": "Thành ngữ đúng là \"Cá lớn nuốt cá bé\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_159",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Cày (...) cuốc mướn.\"",
+      "blankAnswer": "thuê",
+      "answer": "thuê",
+      "explanation": "Thành ngữ đúng là \"Cày thuê cuốc mướn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_160",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Cầm (...) nảy mực.\"",
+      "blankAnswer": "cân",
+      "answer": "cân",
+      "explanation": "Thành ngữ đúng là \"Cầm cân nảy mực\" (xử sự công minh, đúng đắn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_161",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Cây (...) bóng cả.\"",
+      "blankAnswer": "cao",
+      "answer": "cao",
+      "explanation": "Thành ngữ đúng là \"Cây cao bóng cả\" (chỉ người bề trên có uy tín, che chở)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_162",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đời cha (...) mặn, đời con khát nước.\"",
+      "blankAnswer": "ăn",
+      "answer": "ăn",
+      "explanation": "Câu tục ngữ đúng là \"Đời cha ăn mặn, đời con khát nước\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_163",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Đầu (...) răng long.\"",
+      "blankAnswer": "bạc",
+      "answer": "bạc",
+      "explanation": "Thành ngữ đúng là \"Đầu bạc răng long\" (chúc vợ chồng sống bên nhau đến già)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_164",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đá thúng, đụng (...)\"",
+      "blankAnswer": "nia",
+      "answer": "nia",
+      "explanation": "Thành ngữ đúng là \"Đá thúng, đụng nia\" (bực tức, trút giận lên đồ vật)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_165",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Người (...) vì lụa.\"",
+      "blankAnswer": "đẹp",
+      "answer": "đẹp",
+      "explanation": "Câu tục ngữ đúng là \"Người đẹp vì lụa, lúa tốt vì phân\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_166",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Ngồi (...) ăn bát vàng.\"",
+      "blankAnswer": "mát",
+      "answer": "mát",
+      "explanation": "Thành ngữ đúng là \"Ngồi mát ăn bát vàng\" (hưởng thành quả mà không phải vất vả)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_167",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Hữu danh (...) thực.\"",
+      "blankAnswer": "vô",
+      "answer": "vô",
+      "explanation": "Thành ngữ đúng là \"Hữu danh vô thực\" (chỉ có tiếng tăm bên ngoài mà không có thực chất)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_168",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Trông mặt mà bắt hình (...)\"",
+      "blankAnswer": "dong",
+      "answer": "dong",
+      "explanation": "Thành ngữ đúng là \"Trông mặt mà bắt hình dong\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_169",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Ăn có nơi, chơi có (...)\"",
+      "blankAnswer": "chốn",
+      "answer": "chốn",
+      "explanation": "Thành ngữ đúng là \"Ăn có nơi, chơi có chốn\" (sống có nề nếp, chừng mực)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_170",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Công (...) nhân dân.\"",
+      "blankAnswer": "an",
+      "answer": "an",
+      "explanation": "Cụm từ đúng là \"Công an nhân dân\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_171",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Chết (...) còn hơn sống quỳ.\"",
+      "blankAnswer": "đứng",
+      "answer": "đứng",
+      "explanation": "Câu nói nổi tiếng: \"Chết đứng còn hơn sống quỳ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_172",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Chết (...) còn hơn sống nhục.\"",
+      "blankAnswer": "vinh",
+      "answer": "vinh",
+      "explanation": "Câu tục ngữ đúng là \"Chết vinh còn hơn sống nhục\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_173",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Mất (...) trước, được lòng sau.\"",
+      "blankAnswer": "lòng",
+      "answer": "lòng",
+      "explanation": "Câu tục ngữ đúng là \"Mất lòng trước, được lòng sau\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_843",
+      "question": "Đoạn văn sau có bao nhiêu lỗi sai chính tả?\n\"Vừa mới hôm qua, trời hãy còn nắng ấm, cái nắng cuối tháng mười làm lứt nẻ đất ruộng và làm ròn khô những chiếc lá roi. Thế mà qua một đêm mưa rào, trời bỗng đổi gió bấc, lạnh như mùa đông giét mướt.\"",
+      "options": {
+        "A": "2 lỗi",
+        "B": "3 lỗi",
+        "C": "4 lỗi",
+        "D": "5 lỗi"
+      },
+      "answer": "C",
+      "explanation": "Có 4 lỗi sai: \"lứt nẻ\" (nứt nẻ), \"ròn khô\" (giòn khô), \"lá roi\" (lá rơi), \"giét mướt\" (rét mướt)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_844",
+      "question": "Đoạn văn sau có mấy lỗi sai chính tả?\n\"Ngoài đường, lửa khói mịt mù. Điều đó rất có lọi cho Ga-vrốt. Dười màn khói mỏng, cậu bé tiến sa ra đường mà không ai thấy. Em dốc cạn các bao đạn và chất đầy rỏ.\"",
+      "options": {
+        "A": "2 lỗi",
+        "B": "3 lỗi",
+        "C": "4 lỗi",
+        "D": "5 lỗi"
+      },
+      "answer": "C",
+      "explanation": "Có 4 lỗi sai: \"lọi\" (lợi), \"Dười\" (Dưới), \"tiến sa\" (tiến xa), \"rỏ\" (giỏ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_845",
+      "question": "Đoạn văn sau có bao nhiêu lỗi sai chính tả?\n\"Trông bác sĩ lúc này với gã kia khác nhau một trời một vực. Một đằng đức độ, hiền từ mà ngiêm nghị. Một đằng nanh ác, hung hăng như con thú giũ nhốt chuồng. Rốt cục, tên cưóp biển cúi gằm mặt.\"",
+      "options": {
+        "A": "1 lỗi",
+        "B": "2 lỗi",
+        "C": "3 lỗi",
+        "D": "4 lỗi"
+      },
+      "answer": "B",
+      "explanation": "Có 2 lỗi sai chính tả là \"ngiêm nghị\" (đúng: nghiêm nghị) và \"thú giũ\" (đúng: thú dữ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_846",
+      "question": "Khổ thơ sau có bao nhiêu từ viết sai chính tả?\n\"Tiếng chim cùng bé tưới hoa\nMát trong từng rọt nước hòa tiếng chim\nVòm cây xanh, đố bé tìm\nTiếng nào giêng giữa trăm ngìn tiếng chung\"",
+      "options": {
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
+      },
+      "answer": "C",
+      "explanation": "Có 3 từ sai chính tả: \"rọt\" (đúng: giọt), \"giêng\" (đúng: riêng), \"ngìn\" (đúng: nghìn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_847",
+      "question": "Đoạn thơ nào sau đây kết hợp cả hai biện pháp so sánh và nhân hóa?",
+      "options": {
+        "A": "Bắp ngô vàng ngủ trên nương / Mệt rồi tiếng sáo ngủ vườn trúc xanh",
+        "B": "Ông trời nổi lửa đằng đông / Bà sân vấn chiếc khăn hồng đẹp thay",
+        "C": "Chị tre chải tóc bên ao / Nàng mây áo trắng ghé vào soi gương",
+        "D": "Những ngôi sao thức ngoài kia / Chẳng bằng mẹ đã thức vì chúng con"
+      },
+      "answer": "D",
+      "explanation": "Ngôi sao \"thức\" (nhân hóa) và được so sánh với mẹ thức vì con qua từ \"chẳng bằng\" (so sánh)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_848",
+      "question": "Khổ thơ: \"Sương trắng rỏ đầu cành như giọt sữa / Tia nắng tía nháy hoài trong ruộng lúa / Núi uốn mình trong chiếc áo the xanh / Đồi thoa son nằm dưới ánh bình minh.\" (Đoàn Văn Cừ) dùng biện pháp nào?",
+      "options": {
+        "A": "Chỉ có nhân hóa",
+        "B": "Chỉ có so sánh",
+        "C": "Cả nhân hóa và so sánh",
+        "D": "Không dùng biện pháp tu từ nào"
+      },
+      "answer": "C",
+      "explanation": "Có so sánh (\"Sương trắng... như giọt sữa\") và nhân hóa (\"Tia nắng nháy hoài\", \"Núi uốn mình\", \"Đồi thoa son\")."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_849",
+      "question": "Trong khổ thơ bài \"Bè xuôi sông La\": \"Bè đi chiều thầm thì / Gỗ lượn đàn thong thả / Như bầy trâu lim dim / Đắm mình trong êm ả\" (Vũ Duy Thông), sự vật được nhân hóa bằng cách nào?",
+      "options": {
+        "A": "Gọi sự vật bằng từ ngữ dùng để gọi con người",
+        "B": "Trò chuyện với sự vật thân mật như với người",
+        "C": "Dùng những từ ngữ tả hoạt động, trạng thái của người để tả sự vật",
+        "D": "Đặt tên riêng cho sự vật"
+      },
+      "answer": "C",
+      "explanation": "Bè gỗ được miêu tả bằng các từ ngữ chỉ trạng thái/hoạt động của người/vật sống: \"thầm thì\", \"thong thả\", \"lim dim\", \"đắm mình\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_850",
+      "question": "Đoạn thơ của Hồ Chí Minh: \"Gạo đem vào giã bao đau đớn / Gạo giã xong rồi trắng tựa bông / Sống ở trên đời người cũng vậy / Gian nan rèn luyện mới thành công\" sử dụng biện pháp nghệ thuật gì?",
+      "options": {
+        "A": "Chỉ có nhân hóa",
+        "B": "Chỉ có so sánh",
+        "C": "Cả nhân hóa và so sánh",
+        "D": "Chỉ có điệp ngữ"
+      },
+      "answer": "C",
+      "explanation": "Gạo chịu \"bao đau đớn\" (nhân hóa) và \"trắng tựa bông\" (so sánh)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_851",
+      "question": "Đoạn văn: \"Những bông hoa đỏ ngày nào đã trở thành những quả gạo múp míp, hai đầu thon vút như con thoi... các múi bông nở đều, chín như nồi cơm chín đội vung mà cười, trắng lóa.\" sử dụng biện pháp tu từ nào?",
+      "options": {
+        "A": "Chỉ có so sánh",
+        "B": "Chỉ có nhân hóa",
+        "C": "Cả so sánh và nhân hóa",
+        "D": "Ẩn dụ"
+      },
+      "answer": "C",
+      "explanation": "Có so sánh (\"như con thoi\", \"như nồi cơm chín\") và nhân hóa (\"đội vung mà cười\")."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_852",
+      "question": "Từ nào có thể thay thế cho từ \"ngư ông\" trong hai câu thơ: \"Gác mái ngư ông về viễn phố / Gõ sừng mục tử lại cô thôn\"?",
+      "options": {
+        "A": "ngư trường",
+        "B": "ngư phủ",
+        "C": "nông dân",
+        "D": "lão nông"
+      },
+      "answer": "B",
+      "explanation": "\"Ngư phủ\" cũng chỉ người làm nghề đánh cá như \"ngư ông\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_853",
+      "question": "Hai dòng thơ: \"Rất công bằng, rất thông minh / Vừa độ lượng lại đa tình, đa mang\" (Lâm Thị Mỹ Dạ) có tất cả bao nhiêu từ phức?",
+      "options": {
+        "A": "4 từ",
+        "B": "5 từ",
+        "C": "6 từ",
+        "D": "7 từ"
+      },
+      "answer": "B",
+      "explanation": "Có 5 từ phức gồm: công bằng, thông minh, độ lượng, đa tình, đa mang."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_854",
+      "question": "Đoạn thơ: \"Hai cha con bước đi trên cát / Ánh mặt trời rực rỡ biển xanh / Bóng cha dài lênh khênh / Bóng con tròn chắc nịch\" (Hoàng Trung Thông) có mấy từ phức?",
+      "options": {
+        "A": "4 từ",
+        "B": "5 từ",
+        "C": "6 từ",
+        "D": "7 từ"
+      },
+      "answer": "B",
+      "explanation": "Có 5 từ phức: cha con, mặt trời, rực rỡ, lênh khênh, chắc nịch."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_855",
+      "question": "Đoạn văn: \"Dáng tre vươn mộc mạc, màu tre tươi nhũn nhặn. Rồi tre lên cứng cáp, dẻo dai, vững chắc. Tre trông thanh cao, giản dị, chí khí như người.\" có bao nhiêu từ láy?",
+      "options": {
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
+      },
+      "answer": "C",
+      "explanation": "Có 3 từ láy: \"mộc mạc\", \"nhũn nhặn\", \"cứng cáp\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_856",
+      "question": "Đọc đoạn văn: \"Buổi trưa, trời xanh ngắt, không một gợn mây. Nắng to nhưng không gắt. Gió từ đồng bằng thổi lên mát mẻ, dễ chịu.\" Đoạn văn có bao nhiêu tính từ?",
+      "options": {
+        "A": "4 tính từ",
+        "B": "5 tính từ",
+        "C": "6 tính từ",
+        "D": "7 tính từ"
+      },
+      "answer": "B",
+      "explanation": "Có 5 tính từ: xanh ngắt, to, gắt, mát mẻ, dễ chịu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_857",
+      "question": "Họa sĩ nào tốt nghiệp Trường Cao đẳng Mĩ thuật Đông Dương năm 1931 và nổi danh với các bức tranh \"Thiếu nữ bên hoa huệ\", \"Thiếu nữ bên hoa sen\"?",
+      "options": {
+        "A": "Nguyễn Tường Lân",
+        "B": "Tô Ngọc Vân",
+        "C": "Trần Văn Cẩn",
+        "D": "Bùi Xuân Phái"
+      },
+      "answer": "B",
+      "explanation": "Họa sĩ Tô Ngọc Vân là tác giả của những bức tranh nổi tiếng \"Thiếu nữ bên hoa huệ\", \"Thiếu nữ bên hoa sen\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_858",
+      "question": "Sắp xếp các câu sau thành đoạn văn miêu tả khu rừng (Trần Hoài Dương) đúng trình tự:\n(1) Tôi rẽ lá, nhẹ nhàng men theo một lạch nước để đến cạnh cây sòi.\n(2) Một làn gió rì rào chạy qua, những chiếc lá rập rình lay động như những đốm lửa vàng lửa đỏ bập bùng cháy.\n(3) Trước mặt tôi, một cây sòi cao lớn toàn thân phủ đầy lá đỏ.\n(4) Nước róc rách chảy, lúc trườn lên mấy tảng đá trắng, lúc luồn dưới mấy gốc cây ẩm mục.\n(5) Bên cạnh đó, như để tôn thêm màu đỏ chói lọi kia lại là màu vàng rực rỡ của mấy cây cơm nguội.",
+      "options": {
+        "A": "(3) - (5) - (1) - (4) - (2)",
+        "B": "(3) - (5) - (2) - (1) - (4)",
+        "C": "(1) - (3) - (5) - (4) - (2)",
+        "D": "(1) - (4) - (3) - (5) - (2)"
+      },
+      "answer": "D",
+      "explanation": "Trình tự hợp lí: men theo lạch nước (1) -> tả dòng nước chảy (4) -> nhìn thấy cây sòi lá đỏ (3) -> cây cơm nguội vàng bên cạnh (5) -> gió thổi lá lay động (2)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_859",
+      "question": "Sắp xếp các câu sau thành đoạn văn miêu tả hoa sầu riêng hoàn chỉnh:\n(1) Mỗi cuống hoa ra một trái.\n(2) Hoa đậu từng chùm, màu trắng ngà.\n(3) Gió đưa hương thơm ngát như hương cau, hương bưởi tỏa khắp khu vườn.\n(4) Cánh hoa nhỏ như vảy cá, hao hao giống cánh sen con, lác đác vài nhụy li ti giữa những cánh hoa.\n(5) Hoa sầu riêng trổ vào cuối năm.\n(6) Nhìn trái sầu riêng lủng lẳng dưới cành trông giống những tổ kiến.",
+      "options": {
+        "A": "(5) - (4) - (2) - (3) - (1) - (6)",
+        "B": "(5) - (4) - (1) - (3) - (2) - (6)",
+        "C": "(5) - (3) - (4) - (2) - (1) - (6)",
+        "D": "(5) - (3) - (2) - (4) - (1) - (6)"
+      },
+      "answer": "D",
+      "explanation": "Trình tự đúng theo văn bản \"Sầu riêng\": (5) - (3) - (2) - (4) - (1) - (6)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_860",
+      "question": "Sắp xếp các câu sau thành đoạn văn kể về phát minh lốp xe đạp của Đân-lóp:\n(1) Người đầu tiên sáng chế ra chiếc lốp xe bằng cao su là Đân-lóp, một học sinh của nước Anh.\n(2) Về sau, lốp xe đạp có thêm chiếc săm bơm căng hơi nằm bên trong.\n(3) Từ một lần suýt ngã vì vấp phải ống cao su dẫn nước, Đân-lóp đã nghĩ ra cách cuộn ống cao su cho vừa vành bánh xe rồi bơm hơi căng lên.\n(4) Vào cuối thế kỉ XIX, bánh xe đạp còn làm bằng gỗ, nẹp sắt, do đó đi rất xóc.\n(5) Phát minh của Đân-lóp được đăng kí chính thức vào năm 1880.",
+      "options": {
+        "A": "(5) - (1) - (3) - (4) - (2)",
+        "B": "(4) - (1) - (3) - (5) - (2)",
+        "C": "(3) - (1) - (4) - (5) - (2)",
+        "D": "(4) - (1) - (3) - (2) - (5)"
+      },
+      "answer": "B",
+      "explanation": "Trình tự logic: Bối cảnh bánh xe gỗ (4) -> giới thiệu Đân-lóp (1) -> quá trình nghĩ ra lốp cao su (3) -> năm đăng kí (5) -> cải tiến về sau (2)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_861",
+      "question": "Sắp xếp các câu sau thành đoạn văn giới thiệu Kim tự tháp Ai Cập:\n(1) Từ cửa kim tự tháp đi vào là một hành lang tối và hẹp dẫn tới những giếng sâu, phòng chứa quan tài...\n(2) Đó là những công trình kiến trúc xây dựng toàn bằng đá tảng.\n(3) Thăm kim tự tháp, người ta không khỏi ngạc nhiên: người Ai Cập cổ làm thế nào vận chuyển được những tảng đá to như vậy lên cao?\n(4) Kim tự tháp Ai Cập là lăng mộ của các hoàng đế Ai Cập cổ đại.",
+      "options": {
+        "A": "(4) - (2) - (3) - (1)",
+        "B": "(2) - (4) - (1) - (3)",
+        "C": "(4) - (2) - (1) - (3)",
+        "D": "(4) - (1) - (2) - (3)"
+      },
+      "answer": "C",
+      "explanation": "Trình tự đúng: Giới thiệu Kim tự tháp (4) -> vật liệu xây dựng (2) -> bên trong công trình (1) -> cảm nghĩ thán phục (3)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_862",
+      "question": "Sắp xếp các câu sau thành đoạn văn về bức tranh đối đầu giữa bác sĩ Ly và tên cướp biển:\n(1) Bác sĩ Ly vẫn dõng dạc và quả quyết: \"Nếu anh không cất dao, tôi quyết làm cho anh bị treo cổ trong phiên tòa sắp tới.\"\n(2) Cơn tức giận của tên cướp thật dữ dội.\n(3) Hắn đứng phắt dậy, rút soạt dao ra, lăm lăm chực đâm.\n(4) Một đằng thì đức độ, hiền từ mà nghiêm nghị.\n(5) Trông bác sĩ lúc này với gã kia thật khác nhau một trời một vực.\n(6) Một đằng thì nanh ác, hung hăng như con thú dữ nhốt chuồng.",
+      "options": {
+        "A": "(2) - (3) - (1) - (4) - (5) - (6)",
+        "B": "(2) - (3) - (1) - (5) - (4) - (6)",
+        "C": "(2) - (1) - (3) - (5) - (4) - (6)",
+        "D": "(2) - (3) - (1) - (5) - (6) - (4)"
+      },
+      "answer": "B",
+      "explanation": "Trình tự đúng theo \"Khuất phục tên cướp biển\": (2) - (3) - (1) - (5) - (4) - (6)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_863",
+      "question": "Sắp xếp các câu văn sau thành đoạn văn miêu tả cơn bão biển tiến vào đê:\n(1) Khoảng mênh mông ầm ĩ càng lan rộng mãi vào.\n(2) Gió đã bắt đầu mạnh.\n(3) Biển cả muốn nuốt tươi con đê mỏng manh như con cá mập đớp con cá chim nhỏ bé.\n(4) Gió lên, nước biển càng dữ.\n(5) Mặt trời lên cao dần.",
+      "options": {
+        "A": "(5) - (2) - (1) - (4) - (3)",
+        "B": "(5) - (2) - (4) - (1) - (3)",
+        "C": "(5) - (4) - (2) - (1) - (3)",
+        "D": "(2) - (5) - (4) - (1) - (3)"
+      },
+      "answer": "B",
+      "explanation": "Trình tự đúng theo \"Thắng biển\": (5) - (2) - (4) - (1) - (3)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_864",
+      "question": "Sắp xếp các câu sau thành đoạn văn miêu tả cuộc vật lộn giữ đê:\n(1) Một cuộc vật lộn dữ dội diễn ra.\n(2) Một bên là hàng ngàn người với hai bàn tay và những dụng cụ thô sơ, với tinh thần quyết tâm chống giữ.\n(3) Như một đàn cá voi lớn, sóng trào qua những cây vẹt cao nhất, vụt vào thân đê rào rào.\n(4) Một tiếng ào dữ dội.\n(5) Một bên là biển, là gió, trong một cơn giận dữ điên cuồng.",
+      "options": {
+        "A": "(4) - (3) - (1) - (2) - (5)",
+        "B": "(4) - (1) - (3) - (5) - (2)",
+        "C": "(3) - (4) - (1) - (5) - (2)",
+        "D": "(4) - (3) - (1) - (5) - (2)"
+      },
+      "answer": "D",
+      "explanation": "Trình tự đúng theo \"Thắng biển\": (4) - (3) - (1) - (5) - (2)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_865",
+      "question": "Sắp xếp các dòng thơ sau thành khổ thơ hoàn chỉnh (Phạm Tiến Duật):\n(1) Chưa cần thay, lái trăm cây số nữa\n(2) Không có kính, ừ thì ướt áo\n(3) Mưa tuôn, mưa xối như ngoài trời\n(4) Mưa ngừng, gió lùa mau khô thôi.",
+      "options": {
+        "A": "(2) - (1) - (3) - (4)",
+        "B": "(2) - (3) - (1) - (4)",
+        "C": "(3) - (2) - (1) - (4)",
+        "D": "(2) - (3) - (4) - (1)"
+      },
+      "answer": "B",
+      "explanation": "Khổ thơ đúng: \"Không có kính, ừ thì ướt áo / Mưa tuôn, mưa xối như ngoài trời / Chưa cần thay, lái trăm cây số nữa / Mưa ngừng, gió lùa mau khô thôi.\""
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_866",
+      "question": "Sắp xếp các dòng thơ sau thành khổ thơ hoàn chỉnh:\n(1) Những chiếc xe từ trong bom rơi\n(2) Gặp bè bạn suốt dọc đường đi tới\n(3) Đã về đây họp thành tiểu đội\n(4) Bắt tay nhau qua cửa kính vỡ rồi.",
+      "options": {
+        "A": "(1) - (2) - (3) - (4)",
+        "B": "(1) - (4) - (2) - (3)",
+        "C": "(1) - (3) - (2) - (4)",
+        "D": "(1) - (4) - (3) - (2)"
+      },
+      "answer": "C",
+      "explanation": "Khổ thơ đúng: \"Những chiếc xe từ trong bom rơi / Đã về đây họp thành tiểu đội / Gặp bè bạn suốt dọc đường đi tới / Bắt tay nhau qua cửa kính vỡ rồi.\""
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_867",
+      "question": "Sắp xếp các câu văn sau thành đoạn văn miêu tả cảnh mùa đông vùng cao:\n(1) Mùa đông đã về thực sự rồi.\n(2) Mây từ trên cao theo các sườn núi trườn xuống, chốc chốc lại gieo một đợt mưa bụi trên những mái lá chít bạc trắng.\n(3) Hoa rau cải hương vàng hoe, từng vạt dài ẩn hiện trong sương bên sườn đồi.\n(4) Con suối lớn ồn ào, quanh co đã thu mình lại, phô những dải sỏi cuội nhẵn nhụi và sạch sẽ...\n(5) Trên những ngọn cơi già nua, những chiếc lá vàng cuối cùng còn sót lại đang khua lao xao trước khi từ giã thân mẹ đơn sơ.",
+      "options": {
+        "A": "(1) - (2) - (5) - (3) - (4)",
+        "B": "(1) - (5) - (2) - (3) - (4)",
+        "C": "(1) - (3) - (2) - (5) - (4)",
+        "D": "(1) - (2) - (3) - (5) - (4)"
+      },
+      "answer": "A",
+      "explanation": "Trình tự hợp lí: câu mở (1) -> mây sà xuống mái lá (2) -> lá vàng trên ngọn cơi (5) -> hoa cải bên sườn đồi (3) -> con suối dưới thung (4)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_868",
+      "question": "Những dòng thơ nào dưới đây có sử dụng biện pháp nghệ thuật so sánh?",
+      "options": {
+        "A": "Ta là nụ, là hoa của đất / Gió đẫm hương thơm, nắng tô thắm sắc.",
+        "B": "Tìm nơi quần đảo khơi xa / Có loài hoa nở như là không tên.",
+        "C": "Trời xanh đây là của chúng ta / Núi rừng đây là của chúng ta.",
+        "D": "Trái Đất này là của chúng mình / Quả bóng xanh bay giữa trời xanh."
+      },
+      "answer": "D",
+      "explanation": "Hai câu thơ ví 'Trái Đất' như 'quả bóng xanh bay giữa trời xanh'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_869",
+      "question": "Hãy sắp xếp các câu văn sau để tạo thành đoạn văn miêu tả cảnh rừng mùa đông (Trần Hoài Dương) đúng trình tự:\n(1) Trong hốc cây, mấy gia đình chim họa mi, chim gõ kiến ẩn náu.\n(2) Bác gấu đen nằm co quắp trong hang.\n(3) Những thân cây khẳng khiu vươn nhánh cành khô xác trên nền trời xám xịt.\n(4) Hồi cuối thu, bác ta béo núng nính, lông mượt, da căng tròn như một trái sim chín, vậy mà bây giờ teo tóp, lông lởm chởm trông thật tội nghiệp.\n(5) Cánh rừng mùa đông trơ trụi.\n(6) Con nào con nấy gầy xơ xác, ló đầu ra nhìn trời bằng những cặp mắt ngơ ngác buồn.",
+      "options": {
+        "A": "(5) - (2) - (6) - (3) - (4) - (1)",
+        "B": "(5) - (3) - (1) - (6) - (2) - (4)",
+        "C": "(5) - (3) - (4) - (2) - (6) - (1)",
+        "D": "(5) - (4) - (2) - (6) - (3) - (1)"
+      },
+      "answer": "B",
+      "explanation": "Trình tự hợp lí: giới thiệu cánh rừng mùa đông (5) -> thân cây khẳng khiu (3) -> chim ẩn náu trong hốc cây (1) -> dáng vẻ bầy chim (6) -> bác gấu đen trong hang (2) -> đối chiếu dáng vẻ bác gấu xưa và nay (4)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_870",
+      "question": "Nhóm tiếng nào dưới đây gồm toàn bộ các tiếng có chứa nguyên âm đôi?",
+      "options": {
+        "A": "khoanh, thuận, phượng, hiền",
+        "B": "nghiêng, nguyệt, mười, lúa",
+        "C": "muộn, tiện, thuyền, mài",
+        "D": "quận, khiêng, khóa, thủy"
+      },
+      "answer": "B",
+      "explanation": "Các tiếng ở phương án B đều chứa nguyên âm đôi: nghiêng (iê), nguyệt (uyê), mười (ươ), lúa (ua)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_871",
+      "question": "Trong đoạn văn: \"Lên Trường Sơn, bạn sẽ nghe thấy rất nhiều tiếng động vang vọng khắp núi rừng: gà gáy, đa đa kêu, khướu hót, mang gào... Nổi bật lên là tiếng hú lanh lảnh của bầy vượn. Để chào đón bình minh, chúng ngồi trên những ngọn cây chót vót...\", đại từ \"chúng\" thay thế cho sự vật nào?",
+      "options": {
+        "A": "Bầy vượn",
+        "B": "Bầy gà rừng",
+        "C": "Bầy chim đa đa",
+        "D": "Bầy chim khướu"
+      },
+      "answer": "A",
+      "explanation": "Đại từ \"chúng\" thay thế cho danh từ \"bầy vượn\" được nhắc đến ngay ở câu trước."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_872",
+      "question": "Từ nào sau đây có nghĩa là \"trôi nổi, phồng lên rồi lại xẹp xuống\"?",
+      "options": {
+        "A": "bì bõm",
+        "B": "lênh đênh",
+        "C": "phập phù",
+        "D": "phập phều"
+      },
+      "answer": "D",
+      "explanation": "\"Phập phều\" là từ láy diễn tả trạng thái nổi bồng bềnh, phồng lên rồi xẹp xuống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_873",
+      "question": "Câu văn nào dưới đây phân tách đúng hai thành phần chính chủ ngữ và vị ngữ?",
+      "options": {
+        "A": "Những lá / non mới thoáng một chút xanh vừa ra khỏi màu nâu vàng.",
+        "B": "Từng đàn hải âu sà xuống rập rờn / trên những cái bờm trắng của sóng.",
+        "C": "Những mảng hoa hình sao / màu trắng sữa chao nghiêng trong gió thu.",
+        "D": "Ngày nay, khu lăng mộ Thoại Ngọc Hầu và phu nhân / nằm không xa dòng kênh Vĩnh Tế."
+      },
+      "answer": "D",
+      "explanation": "\"Ngày nay\" là trạng ngữ; \"khu lăng mộ Thoại Ngọc Hầu và phu nhân\" là chủ ngữ; \"nằm không xa dòng kênh Vĩnh Tế\" là vị ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_874",
+      "question": "Trong các câu thơ sau, từ \"sao\" ở câu nào được dùng làm từ để hỏi?",
+      "options": {
+        "A": "Nửa đêm sao sáng, mây cao / Điềm trời nắng gắt, nắng gào chẳng sai.",
+        "B": "Dòng sông mới điệu làm sao / Nắng lên mặc áo lụa đào thướt tha.",
+        "C": "Trăng khoe trăng tỏ hơn đèn / Sao trăng lại phải chịu luồn đám mây?",
+        "D": "Đêm qua ra đứng bờ ao / Trông cá, cá lặn, trông sao, sao mờ."
+      },
+      "answer": "C",
+      "explanation": "Ở câu C, \"Sao\" (vì sao) là đại từ nghi vấn dùng để hỏi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_875",
+      "question": "Vị danh tướng nào thời nhà Trần nổi tiếng với tài bơi lặn, lập nhiều chiến công đánh tan quân xâm lược Nguyên - Mông?",
+      "options": {
+        "A": "Ngô Quyền",
+        "B": "Trần Quốc Toản",
+        "C": "Yết Kiêu",
+        "D": "Phạm Ngũ Lão"
+      },
+      "answer": "C",
+      "explanation": "Danh tướng Yết Kiêu (tên thật là Phạm Hữu Thế) nổi tiếng với tài bơi lặn phi thường thời Trần."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_876",
+      "question": "Nhóm từ nào sau đây chỉ gồm các từ chứa tiếng \"công\" mang nghĩa \"ngay thẳng, không thiên vị\"?",
+      "options": {
+        "A": "công suất, công dụng",
+        "B": "công chúng, công an",
+        "C": "công minh, công lí",
+        "D": "công cộng, công viên"
+      },
+      "answer": "C",
+      "explanation": "\"Công minh\" (sáng suốt, công bằng) và \"công lí\" (lẽ phải, sự công bằng) đều có tiếng \"công\" nghĩa là không thiên vị."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_877",
+      "question": "Thành ngữ nào dưới đây có chứa cặp từ trái nghĩa?",
+      "options": {
+        "A": "Thiên binh vạn mã",
+        "B": "Bên trọng bên khinh",
+        "C": "An cư lạc nghiệp",
+        "D": "Công thành danh toại"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ \"Bên trọng bên khinh\" có cặp từ trái nghĩa \"trọng\" (coi trọng) và \"khinh\" (coi thường)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_878",
+      "question": "Điền từ láy thích hợp vào chỗ trống trong khổ thơ của Võ Quảng:\n\"Mầm non mắt (...)\nCố nhìn qua kẽ lá\nThấy mây bay hối hả\nThấy lất phất mưa phùn.\"",
+      "options": {
+        "A": "chúm chím",
+        "B": "la đà",
+        "C": "im lìm",
+        "D": "lim dim"
+      },
+      "answer": "D",
+      "explanation": "Hai câu thơ nguyên tác bài \"Mầm non\": \"Mầm non mắt lim dim / Cố nhìn qua kẽ lá\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_879",
+      "question": "Câu ghép nào dưới đây KHÔNG dùng dấu phẩy để nối trực tiếp các vế câu?",
+      "options": {
+        "A": "Mùa nắng, đất nẻ chân chim, nền nhà cũng rạn nứt.",
+        "B": "Trên những cánh đồng, băng tuyết đã tan, mặt đất ướt như sương.",
+        "C": "Trong rừng, tiếng suối chảy róc rách còn tiếng chim chóc gọi nhau ríu ran không ngớt.",
+        "D": "Nắng trưa đã rọi xuống đỉnh đầu mà rừng sâu vẫn ẩm lạnh, ánh nắng lọt qua lá."
+      },
+      "answer": "C",
+      "explanation": "Câu C nối hai vế câu ghép bằng quan hệ từ \"còn\", không dùng dấu phẩy giữa hai vế."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_880",
+      "question": "Cặp thành ngữ nào dưới đây có chứa cặp từ đồng âm?",
+      "options": {
+        "A": "1. Vào sinh ra tử  |  2. Tài tử giai nhân",
+        "B": "1. Kính lão đắc thọ  |  2. Kính trên nhường dưới",
+        "C": "1. Đồng sức đồng lòng  |  2. Đồng tâm hiệp lực",
+        "D": "1. Chân cứng đá mềm  |  2. Chân răng kẽ tóc"
+      },
+      "answer": "A",
+      "explanation": "Tiếng \"tử\" trong \"Vào sinh ra tử\" (chết) và tiếng \"tử\" trong \"Tài tử giai nhân\" (người có tài) là cặp từ đồng âm khác nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_881",
+      "question": "Trong đoạn văn của Vũ Tú Nam: \"Thoắt cái, những chùm nhãn mới đậu đã nhú đều như hạt gạo... Như một bà mẹ thương con, cây nhãn dồn tất cả sữa ngọt sữa ngon của mình lên các chùm quả...\", cây nhãn được ví với hình ảnh nào?",
+      "options": {
+        "A": "Một người nông dân cần cù",
+        "B": "Một người bạn thân thiết",
+        "C": "Một bà mẹ thương con",
+        "D": "Một chiến sĩ dũng cảm"
+      },
+      "answer": "C",
+      "explanation": "Câu văn so sánh trực tiếp cây nhãn \"như một bà mẹ thương con\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_882",
+      "question": "Nhà khoa học nào năm 1946 đã nghe theo tiếng gọi của Tổ quốc, theo Bác Hồ về nước nghiên cứu chế tạo súng ba-dô-ca, súng không giật phục vụ kháng chiến và được tuyên dương Anh hùng Lao động?",
+      "options": {
+        "A": "Đỗ Đình Thiện",
+        "B": "Trần Đại Nghĩa",
+        "C": "Nguyễn Lương Bằng",
+        "D": "Đặng Văn Ngữ"
+      },
+      "answer": "B",
+      "explanation": "Giáo sư, Viện sĩ Trần Đại Nghĩa (tên thật Phạm Quang Lễ) là người chế tạo thành công súng ba-dô-ca và nhiều vũ khí cho quân đội ta."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_883",
+      "question": "Đọc đoạn văn của Ma Văn Kháng:\n\"(1) Mây từ trên cao theo các sườn núi trườn xuống... (3) Con suối lớn ồn ào, quanh co đã thu mình lại, phô những dải sỏi cuội... (5) Trên những ngọn cơi già nua, những chiếc lá vàng cuối cùng còn sót lại đang khua lao xao... (6) Nhưng những hàng cau làng Dạ thì bất chấp tất cả sức mạnh tàn bạo của mùa đông, chúng vẫn còn y nguyên những tàu lá vắt vẻo mềm mại như cái đuôi én.\"\nNhận xét nào sau đây KHÔNG đúng?",
+      "options": {
+        "A": "Câu (5) có trạng ngữ chỉ nơi chốn.",
+        "B": "Đoạn văn không sử dụng biện pháp nghệ thuật nhân hóa.",
+        "C": "Câu (1) và câu (3) là câu đơn có nhiều vị ngữ.",
+        "D": "Câu (6) là một câu ghép."
+      },
+      "answer": "B",
+      "explanation": "Đoạn văn có sử dụng nhiều hình ảnh nhân hóa (mây trườn xuống, suối thu mình, hàng cau bất chấp sức mạnh...) nên nhận xét ở B là sai."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_884",
+      "question": "Nhận định nào dưới đây đúng về bài thơ \"Hành trình của bầy ong\"?",
+      "options": {
+        "A": "Bài thơ viết theo thể thơ năm chữ, nhịp điệu nhanh, vui tươi.",
+        "B": "Bài thơ là sáng tác nổi tiếng của nhà thơ Nguyễn Đức Mậu.",
+        "C": "Bài thơ chỉ miêu tả cảnh núi rừng hoang sơ, tĩnh lặng.",
+        "D": "Bài thơ kể về cuộc chiến đấu của bầy ong với kẻ thù hung dữ."
+      },
+      "answer": "B",
+      "explanation": "Bài thơ \"Hành trình của bầy ong\" là sáng tác nổi tiếng của nhà thơ Nguyễn Đức Mậu, viết theo thể thơ lục bát."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_885",
+      "question": "Đọc đoạn văn của Hoàng Dạ Thi:\n\"Hai hàng long não xanh um vẫy những chùm lá tươi non như những bàn tay trẻ con bé xíu chào đón khách qua đường. Trên cành cây, mấy chú chim bắt đầu dạo lên khúc nhạc buổi sáng tuyệt vời. Tôi tung tăng cắp sách tới trường, lòng nhẹ nhàng, thanh thản.\"\nĐoạn văn trên có bao nhiêu tính từ?",
+      "options": {
+        "A": "4 tính từ",
+        "B": "5 tính từ",
+        "C": "6 tính từ",
+        "D": "7 tính từ"
+      },
+      "answer": "C",
+      "explanation": "Đoạn văn có 6 tính từ: xanh um, tươi non, bé xíu, tuyệt vời, nhẹ nhàng, thanh thản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_886",
+      "question": "Nhà thơ nào tên thật là Nguyễn Biểu, quê ở Thanh Hóa, tác giả của nhiều bài thơ thiếu nhi nổi tiếng như \"Gọi bạn\", \"Vẽ quê hương\", \"Nếu chúng mình có phép lạ\"?",
+      "options": {
+        "A": "Quang Huy",
+        "B": "Định Hải",
+        "C": "Phạm Đình Ân",
+        "D": "Nguyễn Trọng Hoàn"
+      },
+      "answer": "B",
+      "explanation": "Nhà thơ Định Hải (tên thật là Nguyễn Biểu) là tác giả của \"Gọi bạn\", \"Vẽ quê hương\", \"Nếu chúng mình có phép lạ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_887",
+      "question": "Trong các nhóm từ sau, nhóm nào có chứa từ bị viết sai chính tả?",
+      "options": {
+        "A": "tròn trĩnh, chậm trễ, trêu chọc, chập choạng",
+        "B": "trò chuyện, trọng trách, chần chừ, chễm trệ",
+        "C": "trôi chảy, chạm trán, trang trải, chấn chỉnh",
+        "D": "tranh chấp, triệu chứng, chán chường, chếnh choáng"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng phải là \"chễm chệ\" (cùng âm đầu ch-), không viết \"chễm trệ\"."
     }
   ],
   "grade": "KHOI_4",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1133,
+  "totalQuestions": 1218,
   "typeDistribution": {
-    "TN": 796,
+    "TN": 841,
     "SX": 45,
     "NOI": 85,
-    "DT": 131,
+    "DT": 171,
     "CHON": 76
   }
 }

@@ -4,12 +4,12 @@
   "level": "CAP_1_VONG_LOAI",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1684,
+  "totalQuestions": 1766,
   "typeDistribution": {
-    "TN": 1106,
+    "TN": 1132,
     "SX": 124,
     "NOI": 134,
-    "DT": 237,
+    "DT": 293,
     "CHON": 83
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
@@ -28907,6 +28907,1038 @@
       "blankAnswer": "đa",
       "answer": "đa",
       "explanation": "Sông Đà ở Hòa Bình; bỏ dấu huyền thành cây 'đa' (cây đa sân đình)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0265",
+      "question": "Điền tiếng thích hợp vào chỗ trống để hoàn thành thành ngữ: \"Ba chìm bảy (...)\"",
+      "blankAnswer": "nổi",
+      "answer": "nổi",
+      "explanation": "Thành ngữ hoàn chỉnh là \"Ba chìm bảy nổi\", chỉ cuộc sống lận đận, bấp bênh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0266",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Nhà (...) nền thì vững.\"",
+      "blankAnswer": "có",
+      "answer": "có",
+      "explanation": "Câu tục ngữ đầy đủ là \"Nhà có nền thì vững\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0267",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Có công mài (...), có ngày nên kim.\"",
+      "blankAnswer": "sắt",
+      "answer": "sắt",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Có công mài sắt, có ngày nên kim\", khuyên nhủ sự kiên trì."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0268",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Mèo lại (...) mèo.\"",
+      "blankAnswer": "hoàn",
+      "answer": "hoàn",
+      "explanation": "Thành ngữ đúng là \"Mèo lại hoàn mèo\" (trở lại tình trạng cũ, không thay đổi)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0269",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Tre (...) măng mọc.\"",
+      "blankAnswer": "già",
+      "answer": "già",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Tre già măng mọc\", nói về sự tiếp nối giữa các thế hệ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0270",
+      "question": "Điền tiếng còn thiếu để hoàn thành câu tục ngữ: \"Trâu (...) uống nước đục.\"",
+      "blankAnswer": "chậm",
+      "answer": "chậm",
+      "explanation": "Câu tục ngữ đúng là \"Trâu chậm uống nước đục\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0271",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"(...) nước nhớ nguồn.\"",
+      "blankAnswer": "Uống",
+      "answer": "Uống",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Uống nước nhớ nguồn\", nhắc nhở lòng biết ơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0272",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Ăn (...) nói có.\"",
+      "blankAnswer": "không",
+      "answer": "không",
+      "explanation": "Thành ngữ đúng là \"Ăn không nói có\" (bịa đặt, vu khống)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0273",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"(...) chí thì nên.\"",
+      "blankAnswer": "Có",
+      "answer": "Có",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Có chí thì nên\", đề cao ý chí quyết tâm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0274",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Đi một ngày (...), học một sàng khôn.\"",
+      "blankAnswer": "đàng",
+      "answer": "đàng",
+      "explanation": "Câu tục ngữ đúng là \"Đi một ngày đàng, học một sàng khôn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0275",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Học (...), học nói, học gói, học mở.\"",
+      "blankAnswer": "ăn",
+      "answer": "ăn",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Học ăn, học nói, học gói, học mở\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0276",
+      "question": "Điền tiếng còn thiếu trong câu: \"Lạt (...) buộc chặt.\"",
+      "blankAnswer": "mềm",
+      "answer": "mềm",
+      "explanation": "Câu tục ngữ đúng là \"Lạt mềm buộc chặt\", khuyên cách ứng xử khéo léo."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0277",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Tốt (...) hơn tốt nước sơn.\"",
+      "blankAnswer": "gỗ",
+      "answer": "gỗ",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Tốt gỗ hơn tốt nước sơn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0278",
+      "question": "Điền tiếng còn thiếu trong câu ca dao: \"Bầu (...) thương lấy bí cùng.\"",
+      "blankAnswer": "ơi",
+      "answer": "ơi",
+      "explanation": "Câu ca dao đúng là \"Bầu ơi thương lấy bí cùng\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0279",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Thức khuya (...) sớm.\"",
+      "blankAnswer": "dậy",
+      "answer": "dậy",
+      "explanation": "Thành ngữ đúng là \"Thức khuya dậy sớm\", chỉ sự siêng năng, cần cù."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0280",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Ở (...) gặp lành.\"",
+      "blankAnswer": "hiền",
+      "answer": "hiền",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Ở hiền gặp lành\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0281",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Chị (...) em nâng.\"",
+      "blankAnswer": "ngã",
+      "answer": "ngã",
+      "explanation": "Câu tục ngữ đúng là \"Chị ngã em nâng\", khuyên anh chị em biết đùm bọc nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0282",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Nơi chôn (...) cắt rốn.\"",
+      "blankAnswer": "rau",
+      "answer": "rau",
+      "explanation": "Thành ngữ đúng là \"Nơi chôn rau cắt rốn\" (chỉ quê hương bản quán)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0283",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Bình (...), rượu mới.\"",
+      "blankAnswer": "cũ",
+      "answer": "cũ",
+      "explanation": "Thành ngữ đúng là \"Bình cũ, rượu mới\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0284",
+      "question": "Điền tiếng còn thiếu trong câu: \"Chọn (...) gửi vàng.\"",
+      "blankAnswer": "mặt",
+      "answer": "mặt",
+      "explanation": "Thành ngữ đúng là \"Chọn mặt gửi vàng\" (chọn người đáng tin cậy để giao việc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0285",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Chim sa, (...) lặn.\"",
+      "blankAnswer": "cá",
+      "answer": "cá",
+      "explanation": "Thành ngữ đúng là \"Chim sa, cá lặn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0286",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Chó treo, (...) đậy.\"",
+      "blankAnswer": "mèo",
+      "answer": "mèo",
+      "explanation": "Thành ngữ đúng là \"Chó treo, mèo đậy\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0287",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Ba (...) một lời.\"",
+      "blankAnswer": "mặt",
+      "answer": "mặt",
+      "explanation": "Thành ngữ đúng là \"Ba mặt một lời\" (nói rõ ràng trước mặt mọi người)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0288",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Chia (...) xẻ bảy.\"",
+      "blankAnswer": "năm",
+      "answer": "năm",
+      "explanation": "Thành ngữ đúng là \"Chia năm xẻ bảy\" (bị chia cắt, tan rã)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0289",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Chịu thương chịu (...)\"",
+      "blankAnswer": "khó",
+      "answer": "khó",
+      "explanation": "Thành ngữ đúng là \"Chịu thương chịu khó\" (chỉ đức tính cần cù, nhẫn nại)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0290",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Con hơn (...) là nhà có phúc.\"",
+      "blankAnswer": "cha",
+      "answer": "cha",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Con hơn cha là nhà có phúc\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0291",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Trước (...) như một.\"",
+      "blankAnswer": "sau",
+      "answer": "sau",
+      "explanation": "Thành ngữ đúng là \"Trước sau như một\" (thủy chung, nhất quán)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0292",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Trẻ cậy (...), già cậy con.\"",
+      "blankAnswer": "cha",
+      "answer": "cha",
+      "explanation": "Câu tục ngữ đúng là \"Trẻ cậy cha, già cậy con\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0293",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Nói thì (...), làm thì khó.\"",
+      "blankAnswer": "dễ",
+      "answer": "dễ",
+      "explanation": "Câu tục ngữ đúng là \"Nói thì dễ, làm thì khó\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0294",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Công (...) như núi Thái Sơn.\"",
+      "blankAnswer": "cha",
+      "answer": "cha",
+      "explanation": "Câu ca dao hoàn chỉnh là \"Công cha như núi Thái Sơn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0295",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Gần (...) thì đen.\"",
+      "blankAnswer": "mực",
+      "answer": "mực",
+      "explanation": "Câu tục ngữ hoàn chỉnh là \"Gần mực thì đen, gần đèn thì rạng\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0296",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Chậm như (...)\"",
+      "blankAnswer": "rùa",
+      "answer": "rùa",
+      "explanation": "Thành ngữ đúng là \"Chậm như rùa\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0297",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Vui (...) Tết.\"",
+      "blankAnswer": "như",
+      "answer": "như",
+      "explanation": "Thành ngữ đúng là \"Vui như Tết\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0298",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Nhanh như (...)\"",
+      "blankAnswer": "sóc",
+      "answer": "sóc",
+      "explanation": "Thành ngữ đúng là \"Nhanh như sóc\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0299",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Ra (...) vào Nam.\"",
+      "blankAnswer": "Bắc",
+      "answer": "Bắc",
+      "explanation": "Cụm từ đúng là \"Ra Bắc vào Nam\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0300",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Đi sớm (...) khuya.\"",
+      "blankAnswer": "về",
+      "answer": "về",
+      "explanation": "Thành ngữ đúng là \"Đi sớm về khuya\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0301",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đi (...) về xuôi.\"",
+      "blankAnswer": "ngược",
+      "answer": "ngược",
+      "explanation": "Thành ngữ đúng là \"Đi ngược về xuôi\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0302",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Đi xa về (...)\"",
+      "blankAnswer": "gần",
+      "answer": "gần",
+      "explanation": "Thành ngữ đúng là \"Đi xa về gần\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0303",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đổi (...) thay đen.\"",
+      "blankAnswer": "trắng",
+      "answer": "trắng",
+      "explanation": "Thành ngữ đúng là \"Đổi trắng thay đen\" (nói sai sự thật)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0304",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Niềm (...) nỗi buồn.\"",
+      "blankAnswer": "vui",
+      "answer": "vui",
+      "explanation": "Cụm từ đúng là \"Niềm vui nỗi buồn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0305",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đói cho (...), rách cho thơm.\"",
+      "blankAnswer": "sạch",
+      "answer": "sạch",
+      "explanation": "Câu tục ngữ đúng là \"Đói cho sạch, rách cho thơm\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0306",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Dữ như (...)\"",
+      "blankAnswer": "cọp",
+      "answer": "cọp",
+      "explanation": "Thành ngữ đúng là \"Dữ như cọp\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0307",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Đoàn kết là (...), chia rẽ là chết.\"",
+      "blankAnswer": "sống",
+      "answer": "sống",
+      "explanation": "Câu tục ngữ đúng là \"Đoàn kết là sống, chia rẽ là chết\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0308",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Một miếng khi (...) bằng một gói khi no.\"",
+      "blankAnswer": "đói",
+      "answer": "đói",
+      "explanation": "Câu tục ngữ đúng là \"Một miếng khi đói bằng một gói khi no\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0309",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Mẹ (...) con vuông.\"",
+      "blankAnswer": "tròn",
+      "answer": "tròn",
+      "explanation": "Thành ngữ chúc phúc là \"Mẹ tròn con vuông\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0310",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Mặt tươi (...) hoa.\"",
+      "blankAnswer": "như",
+      "answer": "như",
+      "explanation": "Thành ngữ đúng là \"Mặt tươi như hoa\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0311",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Xấu người (...) nết.\"",
+      "blankAnswer": "đẹp",
+      "answer": "đẹp",
+      "explanation": "Thành ngữ đúng là \"Xấu người đẹp nết\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0312",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Gà (...) một mẹ chớ hoài đá nhau.\"",
+      "blankAnswer": "cùng",
+      "answer": "cùng",
+      "explanation": "Câu ca dao đúng là \"Gà cùng một mẹ chớ hoài đá nhau\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0313",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Mưa thuận (...) hòa.\"",
+      "blankAnswer": "gió",
+      "answer": "gió",
+      "explanation": "Thành ngữ đúng là \"Mưa thuận gió hòa\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0314",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Nhà cao (...) rộng.\"",
+      "blankAnswer": "cửa",
+      "answer": "cửa",
+      "explanation": "Thành ngữ đúng là \"Nhà cao cửa rộng\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0315",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Buôn (...) bán đắt.\"",
+      "blankAnswer": "may",
+      "answer": "may",
+      "explanation": "Thành ngữ chúc buôn bán là \"Buôn may bán đắt\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0316",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Cả (...) mất khôn.\"",
+      "blankAnswer": "giận",
+      "answer": "giận",
+      "explanation": "Câu tục ngữ đúng là \"Cả giận mất khôn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0317",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Ăn (...) ngủ kĩ.\"",
+      "blankAnswer": "no",
+      "answer": "no",
+      "explanation": "Thành ngữ đúng là \"Ăn no ngủ kĩ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0318",
+      "question": "Điền tiếng còn thiếu trong câu tục ngữ: \"Tre (...) dễ uốn.\"",
+      "blankAnswer": "non",
+      "answer": "non",
+      "explanation": "Câu tục ngữ đúng là \"Tre non dễ uốn\" (rèn luyện từ nhỏ sẽ dễ hơn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0319",
+      "question": "Điền tiếng thích hợp vào chỗ trống: \"Cha (...), con nối.\"",
+      "blankAnswer": "truyền",
+      "answer": "truyền",
+      "explanation": "Thành ngữ đúng là \"Cha truyền, con nối\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k4_c1_dt_0320",
+      "question": "Điền tiếng còn thiếu trong thành ngữ: \"Con (...) cháu tiên.\"",
+      "blankAnswer": "rồng",
+      "answer": "rồng",
+      "explanation": "Cụm từ đúng là \"Con Rồng cháu Tiên\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1127",
+      "question": "Nhóm từ nào dưới đây có chứa từ viết sai chính tả?",
+      "options": {
+        "A": "xin xỏ, sâu xa, xúm xít, xét xử",
+        "B": "xấp xỉ, xuềnh xoàng, xứ sở, xa hoa",
+        "C": "sóng sánh, xông xênh, xác suất, xí xóa",
+        "D": "xong xuôi, sụt sịt, xuýt soát, xiên xẹo"
+      },
+      "answer": "D",
+      "explanation": "Từ viết đúng phải là \"suýt soát\" (âm s), không viết \"xuýt soát\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1128",
+      "question": "Dòng nào dưới đây chỉ gồm các từ viết đúng chính tả?",
+      "options": {
+        "A": "xong xuôi, sụt xịt",
+        "B": "sâu xa, xúm xít",
+        "C": "sóng sánh, sông xênh",
+        "D": "xứ sở, sa hoa"
+      },
+      "answer": "B",
+      "explanation": "\"Sâu xa, xúm xít\" viết đúng; các nhóm khác sai ở \"sụt sịt\", \"xông xênh\", \"xa hoa\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1129",
+      "question": "Dòng nào sau đây gồm toàn các từ viết đúng chính tả?",
+      "options": {
+        "A": "giòn giã, rộng rãi, trạm chổ",
+        "B": "chăn chiếu, ngiêng ngả, phố sá",
+        "C": "trơn tru, diễn xuất, chậm rãi",
+        "D": "xuất chúng, giữ gìn, chậm chễ"
+      },
+      "answer": "C",
+      "explanation": "\"Trơn tru, diễn xuất, chậm rãi\" đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1130",
+      "question": "Nhóm từ nào dưới đây chỉ toàn các từ viết đúng chính tả?",
+      "options": {
+        "A": "sắp sếp, tinh xảo, bổ xung",
+        "B": "sáng sủa, sản sinh, sinh động",
+        "C": "sinh đẹp, thời tiết, xấu xa",
+        "D": "sương gió, sương sườn, sa xôi"
+      },
+      "answer": "B",
+      "explanation": "\"Sáng sủa, sản sinh, sinh động\" viết đúng hoàn toàn; các nhóm kia sai ở \"xếp / xung\", \"xinh đẹp\", \"xương sườn / xa xôi\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1131",
+      "question": "Dòng nào dưới đây gồm toàn từ viết đúng chính tả?",
+      "options": {
+        "A": "lom khom, lặng lẽ, lon xon",
+        "B": "trăn chiếu, nghiêng ngả, phố sá",
+        "C": "trơn tru, diễn suất, chậm rãi",
+        "D": "xuất chúng, dữ gìn, chậm chễ"
+      },
+      "answer": "A",
+      "explanation": "\"Lom khom, lặng lẽ, lon xon\" đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1132",
+      "question": "Bài tập đọc nào dưới đây ca ngợi đức tính trung thực của cậu bé Chôm?",
+      "options": {
+        "A": "Dế Mèn bênh vực kẻ yếu",
+        "B": "Những hạt thóc giống",
+        "C": "Thư thăm bạn",
+        "D": "Điều ước của vua Mi-đát"
+      },
+      "answer": "B",
+      "explanation": "Truyện \"Những hạt thóc giống\" ca ngợi đức tính trung thực, dám nói sự thật của chú bé Chôm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1133",
+      "question": "Câu chuyện ngụ ngôn \"Gà Trống và Cáo\" khuyên chúng ta bài học gì?",
+      "options": {
+        "A": "Hãy cẩn trọng trước những lời dụ dỗ ngọt ngào của kẻ gian",
+        "B": "Hãy dũng cảm đấu tranh bảo vệ kẻ yếu thế",
+        "C": "Hãy luôn yêu thương và chia sẻ với bạn bè",
+        "D": "Hãy biết giữ lời hứa với người thân"
+      },
+      "answer": "A",
+      "explanation": "Gà Trống thông minh không mắc mưu lời ngon ngọt của Cáo; truyện khuyên không nên nhẹ dạ cả tin."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1134",
+      "question": "Từ \"dũng cảm\" KHÔNG thể kết hợp với cụm từ nào dưới đây để tạo thành cụm từ có nghĩa hợp lí?",
+      "options": {
+        "A": "hành động",
+        "B": "người chiến sĩ",
+        "C": "nói dối",
+        "D": "tinh thần"
+      },
+      "answer": "C",
+      "explanation": "Không ai ghép \"dũng cảm\" với \"nói dối\" vì trái với phẩm chất trung thực, tốt đẹp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1135",
+      "question": "Đáp án nào dưới đây là câu tục ngữ đúng?",
+      "options": {
+        "A": "Đi hỏi già, tìm nhà hỏi trẻ",
+        "B": "Đi hỏi già, về nhà hỏi trẻ",
+        "C": "Đi hỏi nhiều, về nhà hỏi trẻ",
+        "D": "Đi hỏi bà, về nhà hỏi trẻ"
+      },
+      "answer": "B",
+      "explanation": "Câu tục ngữ đúng là \"Đi hỏi già, về nhà hỏi trẻ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1136",
+      "question": "Câu thành ngữ nào dưới đây dùng để ca ngợi vẻ đẹp ngoại hình của con người?",
+      "options": {
+        "A": "Gan vàng dạ sắt",
+        "B": "Học rộng tài cao",
+        "C": "Mặt ngọc da ngà",
+        "D": "Học thầy không tày học bạn"
+      },
+      "answer": "C",
+      "explanation": "\"Mặt ngọc da ngà\" miêu tả dung mạo thanh tú, trắng trẻo."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1137",
+      "question": "Từ nào sau đây trái nghĩa với từ \"dũng cảm\"?",
+      "options": {
+        "A": "bạo gan",
+        "B": "can trường",
+        "C": "nhút nhát",
+        "D": "gan lì"
+      },
+      "answer": "C",
+      "explanation": "\"Nhút nhát\" trái nghĩa với \"dũng cảm\"; các từ còn lại đồng nghĩa với \"dũng cảm\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1138",
+      "question": "Từ nào sau đây khác nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "anh dũng",
+        "B": "can đảm",
+        "C": "nhút nhát",
+        "D": "gan dạ"
+      },
+      "answer": "C",
+      "explanation": "\"Nhút nhát\" trái nghĩa với ba từ chỉ lòng dũng cảm còn lại."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1139",
+      "question": "Điền từ trái nghĩa với từ \"lạ\" vào chỗ trống trong thành ngữ: \"Trước lạ sau (...)\"",
+      "options": {
+        "A": "biết",
+        "B": "yêu",
+        "C": "quen",
+        "D": "xa"
+      },
+      "answer": "C",
+      "explanation": "Thành ngữ hoàn chỉnh là \"Trước lạ sau quen\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1140",
+      "question": "Điền từ trái nghĩa với \"xanh\" vào câu tục ngữ: \"Xanh vỏ đỏ (...)\"",
+      "options": {
+        "A": "mình",
+        "B": "hạt",
+        "C": "lòng",
+        "D": "ngoài"
+      },
+      "answer": "C",
+      "explanation": "Thành ngữ đúng là \"Xanh vỏ đỏ lòng\" (\"vỏ\" ngoài đối lập với \"lòng\" trong)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1141",
+      "question": "Từ nào đồng nghĩa với từ \"giúp đỡ\"?",
+      "options": {
+        "A": "đôn hậu",
+        "B": "hỗ trợ",
+        "C": "nhân ái",
+        "D": "bảo vệ"
+      },
+      "answer": "B",
+      "explanation": "\"Hỗ trợ\" có nghĩa là giúp đỡ, góp sức."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1142",
+      "question": "Từ nào dưới đây là từ láy?",
+      "options": {
+        "A": "sắc sảo",
+        "B": "tốt tươi",
+        "C": "chèo chống",
+        "D": "buôn bán"
+      },
+      "answer": "A",
+      "explanation": "\"Sắc sảo\" là từ láy âm s-; các từ còn lại là từ ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1143",
+      "question": "Tiếng nào dưới đây KHÔNG ghép được với \"vuông\" để tạo thành từ ghép?",
+      "options": {
+        "A": "ô",
+        "B": "tròn",
+        "C": "hình",
+        "D": "vắn"
+      },
+      "answer": "D",
+      "explanation": "\"Vuông vắn\" là từ láy âm đầu v-, không phải từ ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1144",
+      "question": "Trong các từ sau, từ nào là từ ghép?",
+      "options": {
+        "A": "nho nhỏ",
+        "B": "nhỏ nhẹ",
+        "C": "nhỏ nhoi",
+        "D": "nhỏ nhắn"
+      },
+      "answer": "B",
+      "explanation": "\"Nhỏ nhẹ\" là từ ghép (nhỏ + nhẹ); ba từ còn lại đều là từ láy."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1145",
+      "question": "Từ nào sau đây là từ ghép?",
+      "options": {
+        "A": "cuồn cuộn",
+        "B": "cong queo",
+        "C": "cồng kềnh",
+        "D": "kiến cánh"
+      },
+      "answer": "D",
+      "explanation": "\"Kiến cánh\" là từ ghép phân loại; ba từ kia là từ láy."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1146",
+      "question": "Nhóm từ nào sau đây chỉ gồm toàn các danh từ chung?",
+      "options": {
+        "A": "đi, đứng, xinh",
+        "B": "Hà Nội, biển, sa mạc",
+        "C": "em, làm, nhà cửa",
+        "D": "chị, em, con"
+      },
+      "answer": "D",
+      "explanation": "\"Chị, em, con\" đều là danh từ chung chỉ người thân; các nhóm kia có động/tính từ hoặc danh từ riêng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1147",
+      "question": "Trong câu \"Hoa đào nở báo hiệu Tết sắp đến\", từ \"nở\" thuộc từ loại nào?",
+      "options": {
+        "A": "Động từ",
+        "B": "Tính từ",
+        "C": "Đại từ",
+        "D": "Danh từ"
+      },
+      "answer": "A",
+      "explanation": "\"Nở\" là động từ chỉ hoạt động/quá trình phát triển của hoa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1148",
+      "question": "Nhóm từ nào sau đây chỉ gồm toàn các động từ?",
+      "options": {
+        "A": "bay, nhảy, trắng muốt",
+        "B": "chạy, bồng bềnh, hò hét",
+        "C": "ngủ, đứng, xanh mướt",
+        "D": "bay, kéo đến, nhón chân"
+      },
+      "answer": "D",
+      "explanation": "\"Bay, kéo đến, nhón chân\" đều là động từ; các nhóm kia có lẫn tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1149",
+      "question": "Từ nào sau đây KHÔNG chỉ tính cách, phẩm chất của con người?",
+      "options": {
+        "A": "thật thà",
+        "B": "hiền lành",
+        "C": "ngoan ngoãn",
+        "D": "tròn xoe"
+      },
+      "answer": "D",
+      "explanation": "\"Tròn xoe\" tả hình dáng sự vật, không tả tính cách con người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1150",
+      "question": "Từ nào sau đây là tính từ?",
+      "options": {
+        "A": "con sông",
+        "B": "xúc đất",
+        "C": "xây nhà",
+        "D": "sung sức"
+      },
+      "answer": "D",
+      "explanation": "\"Sung sức\" là tính từ chỉ trạng thái khỏe mạnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1151",
+      "question": "Chọn vị ngữ phù hợp với chủ ngữ \"Những chú chim sơn ca\" để tạo thành câu kể \"Ai làm gì?\":",
+      "options": {
+        "A": "hót líu lo trong vòm lá xanh",
+        "B": "bơi lội tung tăng dưới dòng suối",
+        "C": "bò chậm chạp trên bãi cát",
+        "D": "phi nước đại trên thảo nguyên"
+      },
+      "answer": "A",
+      "explanation": "Chim sơn ca có hoạt động \"hót líu lo trong vòm lá xanh\" phù hợp ngữ nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k4_c1_tn_1152",
+      "question": "Giải câu đố: \"Quả gì không ở cây nào / Không chân, không cánh, bay cao, chạy dài?\"",
+      "options": {
+        "A": "quả bóng",
+        "B": "quả mận",
+        "C": "quả lê",
+        "D": "quả na"
+      },
+      "answer": "A",
+      "explanation": "Đáp án là quả bóng."
     }
   ],
   "reviewReport": {
