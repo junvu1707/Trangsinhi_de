@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_1",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 1440,
+  "totalQuestions": 1266,
   "typeDistribution": {
-    "TN": 950,
+    "TN": 799,
     "SX": 178,
     "NOI": 114,
     "CHON": 21,
-    "DT": 177
+    "DT": 154
   },
   "knowledgeSource": "Biên soạn và kiểm định theo phạm vi kiến thức do người dùng cung cấp",
   "questions": [
@@ -46,8 +46,6 @@
       "questionId": "k1_c1_tn_0002",
       "id": 2
     },
-    
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -82,7 +80,6 @@
       "questionId": "k1_c1_tn_0016",
       "id": 16
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -117,7 +114,6 @@
       "questionId": "k1_c1_tn_0022",
       "id": 22
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -152,7 +148,6 @@
       "questionId": "k1_c1_tn_0025",
       "id": 25
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -187,7 +182,6 @@
       "questionId": "k1_c1_tn_0029",
       "id": 29
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -205,8 +199,6 @@
       "questionId": "k1_c1_tn_0033",
       "id": 33
     },
-    
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -241,7 +233,6 @@
       "questionId": "k1_c1_tn_0037",
       "id": 37
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -276,7 +267,6 @@
       "questionId": "k1_c1_tn_0042",
       "id": 42
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -311,7 +301,6 @@
       "questionId": "k1_c1_tn_0045",
       "id": 45
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -346,7 +335,6 @@
       "questionId": "k1_c1_tn_0050",
       "id": 50
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -381,7 +369,6 @@
       "questionId": "k1_c1_tn_0053",
       "id": 53
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -399,7 +386,6 @@
       "questionId": "k1_c1_tn_0057",
       "id": 57
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -434,7 +420,6 @@
       "questionId": "k1_c1_tn_0061",
       "id": 61
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -571,7 +556,6 @@
       "questionId": "k1_c1_tn_0072",
       "id": 72
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -606,7 +590,6 @@
       "questionId": "k1_c1_tn_0078",
       "id": 78
     },
-  
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -641,7 +624,6 @@
       "questionId": "k1_c1_tn_0084",
       "id": 84
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -676,7 +658,6 @@
       "questionId": "k1_c1_tn_0089",
       "id": 89
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -711,7 +692,6 @@
       "questionId": "k1_c1_tn_0093",
       "id": 93
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -763,7 +743,6 @@
       "questionId": "k1_c1_tn_0099",
       "id": 99
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -798,7 +777,6 @@
       "questionId": "k1_c1_tn_0105",
       "id": 105
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -850,7 +828,6 @@
       "questionId": "k1_c1_tn_0112",
       "id": 112
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -885,7 +862,6 @@
       "questionId": "k1_c1_tn_0119",
       "id": 119
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -920,7 +896,6 @@
       "questionId": "k1_c1_tn_0125",
       "id": 125
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -955,7 +930,6 @@
       "questionId": "k1_c1_tn_0131",
       "id": 131
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -973,7 +947,6 @@
       "questionId": "k1_c1_tn_0135",
       "id": 135
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1008,7 +981,6 @@
       "questionId": "k1_c1_tn_0138",
       "id": 138
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1077,7 +1049,6 @@
       "questionId": "k1_c1_tn_0145",
       "id": 145
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1095,7 +1066,6 @@
       "questionId": "k1_c1_tn_0147",
       "id": 147
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1130,7 +1100,6 @@
       "questionId": "k1_c1_tn_0151",
       "id": 151
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1182,7 +1151,6 @@
       "questionId": "k1_c1_tn_0156",
       "id": 156
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1217,7 +1185,6 @@
       "questionId": "k1_c1_tn_0162",
       "id": 162
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1252,7 +1219,6 @@
       "questionId": "k1_c1_tn_0165",
       "id": 165
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1304,7 +1270,6 @@
       "questionId": "k1_c1_tn_0170",
       "id": 170
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1339,7 +1304,6 @@
       "questionId": "k1_c1_tn_0176",
       "id": 176
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1374,7 +1338,6 @@
       "questionId": "k1_c1_tn_0180",
       "id": 180
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1443,7 +1406,6 @@
       "questionId": "k1_c1_tn_0186",
       "id": 186
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1478,7 +1440,6 @@
       "questionId": "k1_c1_tn_0191",
       "id": 191
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1513,7 +1474,6 @@
       "questionId": "k1_c1_tn_0194",
       "id": 194
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1565,7 +1525,6 @@
       "questionId": "k1_c1_tn_0199",
       "id": 199
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1702,7 +1661,6 @@
       "questionId": "k1_c1_tn_0210",
       "id": 210
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1754,7 +1712,6 @@
       "questionId": "k1_c1_tn_0215",
       "id": 215
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1789,7 +1746,6 @@
       "questionId": "k1_c1_tn_0220",
       "id": 220
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1824,7 +1780,6 @@
       "questionId": "k1_c1_tn_0224",
       "id": 224
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1842,7 +1797,6 @@
       "questionId": "k1_c1_tn_0226",
       "id": 226
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1894,7 +1848,6 @@
       "questionId": "k1_c1_tn_0231",
       "id": 231
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1963,7 +1916,6 @@
       "questionId": "k1_c1_tn_0237",
       "id": 237
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2032,7 +1984,6 @@
       "questionId": "k1_c1_tn_0243",
       "id": 243
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2084,7 +2035,6 @@
       "questionId": "k1_c1_tn_0250",
       "id": 250
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2187,7 +2137,6 @@
       "questionId": "k1_c1_tn_0261",
       "id": 261
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2290,7 +2239,6 @@
       "questionId": "k1_c1_tn_0270",
       "id": 270
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2393,7 +2341,6 @@
       "questionId": "k1_c1_tn_0283",
       "id": 283
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2513,7 +2460,6 @@
       "questionId": "k1_c1_tn_0293",
       "id": 293
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -20748,8 +20694,6 @@
       "questionId": "k1_c1_dt_0003",
       "id": 1266
     },
-    
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",

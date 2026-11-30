@@ -4,12 +4,12 @@
   "level": "CAP_1_VONG_LOAI",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 2012,
+  "totalQuestions": 2009,
   "typeDistribution": {
     "TN": 1158,
     "SX": 171,
     "NOI": 171,
-    "DT": 381,
+    "DT": 378,
     "CHON": 131
   },
   "typeDistributionPercent": {
@@ -22009,7 +22009,6 @@
       "answer": "giữ",
       "explanation": "“giữ” phù hợp với nghĩa và cấu trúc của câu."
     },
-
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_5",
@@ -22109,7 +22108,6 @@
       "answer": "tâm điểm",
       "explanation": "Từ 'điểm tâm' (bữa ăn nhẹ buổi sáng) khi đảo lại thành từ 'tâm điểm' (vị trí trung tâm thu hút sự chú ý)."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_5",
@@ -22132,7 +22130,6 @@
       "answer": "trọng",
       "explanation": "“trọng” phù hợp với nghĩa và cấu trúc của câu."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_5",

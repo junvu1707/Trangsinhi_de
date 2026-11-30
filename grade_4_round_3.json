@@ -4,10 +4,10 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1635,
+  "totalQuestions": 1634,
   "typeDistribution": {
     "TN": 495,
-    "SX": 154,
+    "SX": 153,
     "NOI": 230,
     "DT": 589,
     "CHON": 167
@@ -17279,22 +17279,6 @@
       "answer": "Tay làm hàm nhai, tay quai miệng trễ",
       "explanation": "Câu đúng hoàn chỉnh là: \"Tay làm hàm nhai, tay quai miệng trễ\".",
       "questionId": "k4_c3_sx_0985"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_4",
-      "level": "CAP_3_VONG_HUONG",
-      "type": "SX",
-      "question": "Hãy sắp xếp các từ/cụm từ sau để tạo thành một câu tục ngữ, thành ngữ hoàn chỉnh và có nghĩa:",
-      "elements": [
-        "thì mới có ăn,",
-        "không dưng ai dễ",
-        "Có làm",
-        "đem phần đến cho"
-      ],
-      "answer": "Có làm thì mới có ăn, không dưng ai dễ đem phần đến cho",
-      "explanation": "Câu đúng hoàn chỉnh là: \"Có làm thì mới có ăn, không dưng ai dễ đem phần đến cho\".",
-      "questionId": "k4_c3_sx_0986"
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

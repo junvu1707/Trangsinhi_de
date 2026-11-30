@@ -4,13 +4,13 @@
   "level": "CAP_3_VONG_PHUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 761,
+  "totalQuestions": 745,
   "typeDistribution": {
     "NOI": 75,
     "CHON": 16,
     "TN": 519,
     "DT": 103,
-    "SX": 48
+    "SX": 32
   },
   "typeDistributionPercent": {
     "NOI": "9.86%",
@@ -12504,12 +12504,12 @@
       "elements": [
         "Chúng em",
         "cùng nhau",
-        "đề bảo vệ",
-        "gìn vệ sinh",
-        "môi trường"
+        "giữ gìn vệ sinh",
+        "để bảo vệ",
+        "môi trường."
       ],
-      "answer": "Chúng em cùng nhau giữ gìn vệ sinh, để bảo vệ môi trường.",
-      "explanation": "Câu hoàn chỉnh: “Chúng em cùng nhau giữ gìn vệ sinh, để bảo vệ môi trường.”"
+      "answer": "Chúng em cùng nhau giữ gìn vệ sinh để bảo vệ môi trường.",
+      "explanation": "Câu hoàn chỉnh: “Chúng em cùng nhau giữ gìn vệ sinh để bảo vệ môi trường.”"
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

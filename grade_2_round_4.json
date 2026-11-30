@@ -9746,13 +9746,13 @@
         "1": "Bạn Lan là lớp trưởng lớp em.",
         "2": "Các bạn học sinh đang quét dọn sân trường.",
         "3": "Bầu trời mùa thu trong xanh, cao vời vợi.",
-        "4": "Hà Nội là thủ đô của nước ta."
+        "4": "Các bạn hãy giữ gìn trường lớp sạch đẹp nhé!"
       },
       "columnB": {
         "A": "Câu nêu đặc điểm (Ai thế nào?)",
         "B": "Câu giới thiệu (Ai là gì?)",
         "C": "Câu nêu hoạt động (Ai làm gì?)",
-        "D": "Câu giới thiệu (Ai là gì?)"
+        "D": "Câu khiến (câu cầu khiến)"
       },
       "answer": {
         "1": "B",
@@ -9760,7 +9760,7 @@
         "3": "A",
         "4": "D"
       },
-      "explanation": "Phân loại câu theo ba mẫu câu cơ bản đã học ở lớp 2: Ai là gì?, Ai làm gì?, Ai thế nào?.",
+      "explanation": "Phân loại câu theo mẫu câu: Ai là gì?, Ai làm gì?, Ai thế nào? và câu khiến.",
       "questionId": "k2_c4_noi_0047",
       "questionNumber": 541
     },

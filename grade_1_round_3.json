@@ -4,12 +4,12 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1671,
+  "totalQuestions": 1657,
   "typeDistribution": {
-    "TN": 1037,
-    "DT": 224,
+    "TN": 1029,
+    "DT": 220,
     "NOI": 132,
-    "SX": 139,
+    "SX": 137,
     "CHON": 139
   },
   "requestedRatio": {
@@ -189,7 +189,6 @@
       "answer": "B",
       "explanation": "'đọc sách' là từ chỉ hoạt động."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -286,7 +285,6 @@
       "answer": "A",
       "explanation": "Trong từ 'con ong', tiếng 'ong' có chứa vần 'ong'."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -415,7 +413,6 @@
       "answer": "C",
       "explanation": "'Có công mài sắt, có ngày nên kim': Khuyên nhủ con người phải luôn kiên trì, nhẫn nại, không nản lòng trước khó khăn thì nhất định sẽ thành công."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -496,7 +493,6 @@
       "answer": "D",
       "explanation": "'Thương người như thể thương thân': Yêu thương người khác như yêu quý chính bản thân mình."
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -705,7 +701,6 @@
       "answer": "B",
       "explanation": "Trong từ 'bàn học', tiếng 'bàn' có chứa vần 'an'."
     },
-
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -882,7 +877,6 @@
       "answer": "B",
       "explanation": "'Một con ngựa đau cả tàu bỏ cỏ': Tinh thần đoàn kết, gắn bó, sẻ chia sâu sắc nỗi đau và hoạn nạn cùng nhau."
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1331,7 +1325,6 @@
       "answer": "A",
       "explanation": "Tiếng 'trâu' trong từ 'con trâu' có âm đầu là 'tr'."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -1364,7 +1357,6 @@
       "answer": "B",
       "explanation": "'Uống nước nhớ nguồn': Nhắc nhở con cháu phải ghi nhớ cội nguồn, tổ tiên và những người đã giúp đỡ mình."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -2991,7 +2983,7 @@
       "options": {
         "A": "quã ổi",
         "B": "quả ỗi",
-        "C": "quả ổi",
+        "C": "qủa ổi",
         "D": "quả ổi"
       },
       "answer": "D",
@@ -3008,7 +3000,7 @@
         "A": "bữa côm",
         "B": "bửa cơm",
         "C": "bữa cơm",
-        "D": "bữa cơm"
+        "D": "bữa cơng"
       },
       "answer": "C",
       "explanation": "'bữa cơm' là cách viết đúng chính tả."
@@ -4893,12 +4885,12 @@
       "question": "Chọn tiếng có chữ ghi âm đầu là 'g'.",
       "options": {
         "A": "củ",
-        "B": "gió",
+        "B": "gà",
         "C": "cam",
         "D": "nghìn"
       },
       "answer": "B",
-      "explanation": "Tiếng “gió” bắt đầu bằng 'g'.",
+      "explanation": "Tiếng “gà” bắt đầu bằng 'g'.",
       "questionId": "k1_c3_tn_310"
     },
     {
@@ -16797,8 +16789,6 @@
       "answer": "nhau",
       "explanation": "Câu thành ngữ, tục ngữ hoàn chỉnh là: \"Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau\". Khi giao tiếp cần ăn nói lịch thiệp, nhã nhặn và tế nhị."
     },
-   
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -18372,7 +18362,6 @@
       "explanation": "Gà trống có mào đỏ tươi và cất tiếng gáy 'ò ó o' đánh thức bình minh.",
       "questionId": "k1_c3_dt_399"
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -18494,7 +18483,6 @@
       "explanation": "Thuyền di chuyển trên mặt nước.",
       "questionId": "k1_c3_dt_411"
     },
-   
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -23014,7 +23002,6 @@
       "answer": "Ở hiền gặp lành",
       "explanation": "Câu tục ngữ đúng là: 'Ở hiền gặp lành'. Sống hiền hậu, tốt bụng sẽ gặp nhiều điều may mắn, tốt đẹp."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
@@ -24590,7 +24577,6 @@
       "explanation": "Câu đúng là: “Tiên học lễ, hậu học văn.” (Câu khuyên học sinh trước hết phải học lễ phép, đạo đức rồi mới học chữ.)",
       "questionId": "k1_c3_sx_132"
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",

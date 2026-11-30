@@ -2,11 +2,11 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_3",
   "level": "CAP_2_VONG_TRUONG",
-  "totalQuestions": 1500,
+  "totalQuestions": 1072,
   "typeDistribution": {
-    "TN": 850,
-    "CHON": 100,
-    "DT": 350,
+    "TN": 431,
+    "CHON": 99,
+    "DT": 342,
     "SX": 100,
     "NOI": 100
   },
@@ -2496,23 +2496,6 @@
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k3_c1_tn_270",
-      "question": "Từ “cô giáo” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ hoạt động",
-        "B": "Từ chỉ trạng thái",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Từ chỉ sự vật"
-      },
-      "answer": "D",
-      "explanation": "“cô giáo” là từ chỉ sự vật.",
-      "questionNumber": 270
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k3_c1_tn_272",
       "question": "Từ “vui mừng” thuộc nhóm nào?",
       "options": {
@@ -2524,23 +2507,6 @@
       "answer": "B",
       "explanation": "“vui mừng” là từ chỉ trạng thái.",
       "questionNumber": 272
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_273",
-      "question": "Từ “hiền hậu” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ hoạt động",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Từ chỉ trạng thái"
-      },
-      "answer": "C",
-      "explanation": "“hiền hậu” là từ chỉ đặc điểm.",
-      "questionNumber": 273
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2660,23 +2626,6 @@
       "answer": "B",
       "explanation": "“chèo thuyền” là từ chỉ hoạt động.",
       "questionNumber": 299
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_300",
-      "question": "Từ “phấn khởi” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ trạng thái",
-        "B": "Từ chỉ hoạt động",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Từ chỉ sự vật"
-      },
-      "answer": "A",
-      "explanation": "“phấn khởi” là từ chỉ trạng thái.",
-      "questionNumber": 300
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3074,23 +3023,6 @@
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k3_c1_tn_325",
-      "question": "Từ “kiên trì” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ đặc điểm",
-        "B": "Từ chỉ trạng thái",
-        "C": "Từ chỉ sự vật",
-        "D": "Từ chỉ hoạt động"
-      },
-      "answer": "A",
-      "explanation": "“kiên trì” là từ chỉ đặc điểm.",
-      "questionNumber": 325
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k3_c1_tn_326",
       "question": "Từ “ngọn núi” thuộc nhóm nào?",
       "options": {
@@ -3193,23 +3125,6 @@
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k3_c1_tn_332",
-      "question": "Từ “yên tâm” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ đặc điểm",
-        "B": "Từ chỉ trạng thái",
-        "C": "Từ chỉ sự vật",
-        "D": "Từ chỉ hoạt động"
-      },
-      "answer": "B",
-      "explanation": "“yên tâm” là từ chỉ trạng thái.",
-      "questionNumber": 332
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k3_c1_tn_333",
       "question": "Từ “sạch sẽ” thuộc nhóm nào?",
       "options": {
@@ -3238,23 +3153,6 @@
       "answer": "C",
       "explanation": "“trồng cây” là từ chỉ hoạt động.",
       "questionNumber": 334
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_335",
-      "question": "Từ “xúc động” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ đặc điểm",
-        "C": "Từ chỉ trạng thái",
-        "D": "Từ chỉ hoạt động"
-      },
-      "answer": "C",
-      "explanation": "“xúc động” là từ chỉ trạng thái.",
-      "questionNumber": 335
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3431,23 +3329,6 @@
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k3_c1_tn_346",
-      "question": "Từ “đọc sách” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ hoạt động",
-        "B": "Từ chỉ sự vật",
-        "C": "Từ chỉ trạng thái",
-        "D": "Từ chỉ đặc điểm"
-      },
-      "answer": "A",
-      "explanation": "“đọc sách” là từ chỉ hoạt động.",
-      "questionNumber": 346
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k3_c1_tn_348",
       "question": "Từ “chăm chỉ” thuộc nhóm nào?",
       "options": {
@@ -3595,23 +3476,6 @@
       "answer": "B",
       "explanation": "“chim én” là từ chỉ sự vật.",
       "questionNumber": 357
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_358",
-      "question": "Từ “chăm sóc vườn rau” thuộc nhóm nào?",
-      "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ đặc điểm",
-        "C": "Từ chỉ hoạt động",
-        "D": "Từ chỉ trạng thái"
-      },
-      "answer": "C",
-      "explanation": "“chăm sóc vườn rau” là từ chỉ hoạt động.",
-      "questionNumber": 358
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -7386,23 +7250,6 @@
       "answer": "D",
       "explanation": "Câu tục ngữ nhắc nhở: Khuyên mọi người biết yêu thương, giúp đỡ nhau.",
       "questionNumber": 843
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_844",
-      "question": "Câu nào nói về lòng biết ơn?",
-      "options": {
-        "A": "Uống nước nhớ nguồn",
-        "B": "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao",
-        "C": "Thương người như thể thương thân",
-        "D": "Học thầy không tày học bạn"
-      },
-      "answer": "A",
-      "explanation": "“Uống nước nhớ nguồn” nhắc nhở con người biết ơn cội nguồn.",
-      "questionNumber": 844
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -11651,18 +11498,6 @@
       "level": "CAP_2_VONG_TRUONG",
       "questionId": "k3_c1_dt_079",
       "questionNumber": 1029
-    },
-    {
-      "type": "DT",
-      "question": "Điền từ thích hợp vào chỗ trống để hoàn thành câu:\n\"Chân cứng đá (...)\"",
-      "blankAnswer": "mềm",
-      "answer": "mềm",
-      "explanation": "Thành ngữ 'Chân cứng đá mềm' chúc vượt qua mọi gian khó.",
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "questionId": "k3_c1_dt_080",
-      "questionNumber": 1030
     },
     {
       "type": "DT",
@@ -17763,13 +17598,13 @@
         "1": "Bạn Mai đang tưới hoa.",
         "2": "Sân trường rất sạch sẽ.",
         "3": "Bố em là bác sĩ.",
-        "4": "Đàn chim bay qua hồ."
+        "4": "Các em hãy giữ gìn vệ sinh chung!"
       },
       "columnB": {
         "A": "Ai làm gì?",
         "B": "Ai thế nào?",
         "C": "Ai là gì?",
-        "D": "Ai làm gì?"
+        "D": "Câu khiến"
       },
       "answer": {
         "1": "A",
@@ -17777,18 +17612,18 @@
         "3": "C",
         "4": "D"
       },
-      "explanation": "Câu 1 và 4 nêu hoạt động; câu 2 nêu đặc điểm; câu 3 giới thiệu sự vật.",
+      "explanation": "Câu 1 nêu hoạt động; câu 2 nêu đặc điểm; câu 3 giới thiệu; câu 4 là câu khiến.",
       "leftItems": [
         "Bạn Mai đang tưới hoa.",
         "Sân trường rất sạch sẽ.",
         "Bố em là bác sĩ.",
-        "Đàn chim bay qua hồ."
+        "Các em hãy giữ gìn vệ sinh chung!"
       ],
       "rightItems": [
         "Ai làm gì?",
         "Ai thế nào?",
         "Ai là gì?",
-        "Ai làm gì?"
+        "Câu khiến"
       ],
       "questionNumber": 1415
     },

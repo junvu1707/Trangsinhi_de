@@ -5,9 +5,9 @@
   "totalQuestions": 362,
   "typeDistribution": {
     "TN": 160,
+    "NOI": 24,
     "DT": 87,
     "SX": 75,
-    "NOI": 24,
     "CHON": 16
   },
   "knowledgeSource": "Nội dung nhập trực tiếp",
@@ -3949,7 +3949,7 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "DT",
       "questionId": "k2_c3_dt_0064",
-      "question": "Điền âm đầu \"ng\" hoặc \"ngh\" thích hợp vào chỗ trống: \"Một (...)ề cho chín còn hơn chín (...)ề.\"",
+      "question": "Điền âm đầu \"ng\" hoặc \"ngh\" thích hợp vào chỗ trống: \"Một (...)ề cho chín còn hơn chín nghề.\"",
       "blankAnswer": "ngh",
       "answer": "ngh",
       "explanation": "Quy tắc chính tả: Âm ngờ đứng trước các nguyên âm \"i, e, ê\" phải viết là \"ngh\" (nghề nghiệp)."
@@ -4776,8 +4776,7 @@
       "question": "Sắp xếp các từ hoặc cụm từ sau thành câu hoàn chỉnh:",
       "elements": [
         "tấc vàng",
-        "tấc đất",
-        "là"
+        "tấc đất"
       ],
       "answer": "Tấc đất tấc vàng.",
       "explanation": "Câu thành ngữ hoàn chỉnh: \"Tấc đất tấc vàng.\" nói về giá trị quý báu của đất đai."
@@ -5114,6 +5113,7 @@
       "question": "Sắp xếp các từ hoặc cụm từ sau thành câu hoàn chỉnh:",
       "elements": [
         "chí bền",
+        "có",
         "có công"
       ],
       "answer": "Có công có chí bền.",
@@ -5169,8 +5169,8 @@
       "questionId": "k2_c3_sx_0063",
       "question": "Sắp xếp các từ hoặc cụm từ sau thành câu hoàn chỉnh:",
       "elements": [
-        "nhớ tổ",
-        "chim có cội"
+        "nước có nguồn.",
+        "Chim có cội,"
       ],
       "answer": "Chim có cội, nước có nguồn.",
       "explanation": "Thành ngữ hoàn chỉnh: \"Chim có cội, nước có nguồn.\" nhắc nhở con người luôn nhớ về gốc gác."

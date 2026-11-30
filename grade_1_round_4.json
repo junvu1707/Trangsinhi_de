@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_1",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1344,
+  "totalQuestions": 1328,
   "typeDistribution": {
-    "TN": 970,
-    "DT": 139,
-    "SX": 98,
+    "TN": 954,
     "NOI": 73,
-    "CHON": 64
+    "CHON": 64,
+    "DT": 139,
+    "SX": 98
   },
   "targetPercentages": {
     "NOI": "6.67%",
@@ -4350,23 +4350,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0144",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'tr'?",
-      "options": {
-        "C": "tre",
-        "A": "che",
-        "B": "te",
-        "D": "re"
-      },
-      "answer": "C",
-      "explanation": "'tre' là cách viết đúng chính tả tiếng Việt.",
-      "id": 200
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0145",
       "question": "Trong các cụm từ sau, cụm từ nào gọi tên một đồ vật?",
       "options": {
@@ -4446,23 +4429,6 @@
       "answer": "A",
       "explanation": "Tiếng đầu trong 'giỏ cá' bắt đầu bằng âm 'gi'.",
       "id": 205
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0150",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ph'?",
-      "options": {
-        "A": "phở",
-        "B": "thở",
-        "C": "bở",
-        "D": "hở"
-      },
-      "answer": "A",
-      "explanation": "'phở' là cách viết đúng chính tả tiếng Việt.",
-      "id": 206
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5251,23 +5217,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0197",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'q'?",
-      "options": {
-        "B": "quà",
-        "A": "cùa",
-        "C": "bà",
-        "D": "kùa"
-      },
-      "answer": "B",
-      "explanation": "'quà' là cách viết đúng chính tả tiếng Việt.",
-      "id": 253
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0198",
       "question": "Trong các cụm từ sau, cụm từ nào gọi tên một đồ vật?",
       "options": {
@@ -5387,23 +5336,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0205",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ch'?",
-      "options": {
-        "B": "chim",
-        "A": "trim",
-        "C": "sim",
-        "D": "kim"
-      },
-      "answer": "B",
-      "explanation": "'chim' là cách viết đúng chính tả tiếng Việt.",
-      "id": 261
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0206",
       "question": "Trong các cụm từ sau, cụm từ nào gọi tên một đồ vật?",
       "options": {
@@ -5483,23 +5415,6 @@
       "answer": "A",
       "explanation": "Tiếng đầu trong 'quả quýt' bắt đầu bằng âm 'qu'.",
       "id": 266
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0211",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'tr'?",
-      "options": {
-        "C": "tre",
-        "A": "che",
-        "B": "te",
-        "D": "re"
-      },
-      "answer": "C",
-      "explanation": "'tre' là cách viết đúng chính tả tiếng Việt.",
-      "id": 267
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6577,23 +6492,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0275",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ch'?",
-      "options": {
-        "B": "chim",
-        "A": "trim",
-        "C": "sim",
-        "D": "kim"
-      },
-      "answer": "B",
-      "explanation": "'chim' là cách viết đúng chính tả tiếng Việt.",
-      "id": 331
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0276",
       "question": "Trong các cụm từ sau, cụm từ nào gọi tên một đồ vật?",
       "options": {
@@ -6860,23 +6758,6 @@
       "answer": "A",
       "explanation": "Tiếng đầu trong 'giỏ cá' bắt đầu bằng âm 'gi'.",
       "id": 347
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0292",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ph'?",
-      "options": {
-        "A": "phở",
-        "B": "thở",
-        "C": "bở",
-        "D": "hở"
-      },
-      "answer": "A",
-      "explanation": "'phở' là cách viết đúng chính tả tiếng Việt.",
-      "id": 348
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -7727,23 +7608,6 @@
       "answer": "D",
       "explanation": "Tiếng đầu trong 'nhà nhỏ' bắt đầu bằng âm 'nh'.",
       "id": 398
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0343",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'q'?",
-      "options": {
-        "C": "quà",
-        "A": "cùa",
-        "B": "bà",
-        "D": "kùa"
-      },
-      "answer": "C",
-      "explanation": "'quà' là cách viết đúng chính tả tiếng Việt.",
-      "id": 399
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -9025,23 +8889,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0419",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'q'?",
-      "options": {
-        "C": "quà",
-        "A": "cùa",
-        "B": "bà",
-        "D": "kùa"
-      },
-      "answer": "C",
-      "explanation": "'quà' là cách viết đúng chính tả tiếng Việt.",
-      "id": 475
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0420",
       "question": "Trong các cụm từ sau, cụm từ nào gọi tên một đồ vật?",
       "options": {
@@ -9161,23 +9008,6 @@
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k1_c4_tn_0427",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ch'?",
-      "options": {
-        "C": "chim",
-        "A": "trim",
-        "B": "sim",
-        "D": "kim"
-      },
-      "answer": "C",
-      "explanation": "'chim' là cách viết đúng chính tả tiếng Việt.",
-      "id": 483
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k1_c4_tn_0428",
       "question": "Câu tục ngữ nào khuyên chúng ta biết học hỏi kinh nghiệm?",
       "options": {
@@ -9274,23 +9104,6 @@
       "answer": "D",
       "explanation": "Tiếng đầu trong 'quả quýt' bắt đầu bằng âm 'qu'.",
       "id": 489
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0434",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'tr'?",
-      "options": {
-        "C": "tre",
-        "A": "che",
-        "B": "te",
-        "D": "re"
-      },
-      "answer": "C",
-      "explanation": "'tre' là cách viết đúng chính tả tiếng Việt.",
-      "id": 490
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -9410,23 +9223,6 @@
       "answer": "D",
       "explanation": "Tiếng đầu trong 'giỏ cá' bắt đầu bằng âm 'gi'.",
       "id": 497
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0442",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'ph'?",
-      "options": {
-        "C": "phở",
-        "A": "thở",
-        "B": "bở",
-        "D": "hở"
-      },
-      "answer": "C",
-      "explanation": "'phở' là cách viết đúng chính tả tiếng Việt.",
-      "id": 498
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -10328,23 +10124,6 @@
       "answer": "D",
       "explanation": "Tiếng đầu trong 'nhà nhỏ' bắt đầu bằng âm 'nh'.",
       "id": 551
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0496",
-      "question": "Đâu là cách viết đúng của tiếng bắt đầu bằng 'q'?",
-      "options": {
-        "A": "quà",
-        "B": "cùa",
-        "C": "bà",
-        "D": "kùa"
-      },
-      "answer": "A",
-      "explanation": "'quà' là cách viết đúng chính tả tiếng Việt.",
-      "id": 552
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -17984,23 +17763,6 @@
       "id": 952
     },
     {
-      "question": "Hãy chọn câu trả lời đúng: Tiếng nào có âm đầu 'ch'?",
-      "options": {
-        "A": "chim",
-        "B": "sim",
-        "C": "tim",
-        "D": "lim"
-      },
-      "answer": "A",
-      "explanation": "Đáp án đúng là 'chim'.",
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0772",
-      "id": 953
-    },
-    {
       "question": "Hãy chọn câu trả lời đúng: Tiếng nào có âm đầu 'tr'?",
       "options": {
         "A": "trâu",
@@ -18016,23 +17778,6 @@
       "type": "TN",
       "questionId": "k1_c4_tn_0773",
       "id": 954
-    },
-    {
-      "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
-      "options": {
-        "A": "nghĩ ngơi",
-        "B": "ngỉ ngơi",
-        "C": "ngi ngơi",
-        "D": "nghỉ ngơi"
-      },
-      "answer": "D",
-      "explanation": "Đáp án đúng là 'nghỉ ngơi'.",
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0774",
-      "id": 955
     },
     {
       "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
@@ -18713,23 +18458,6 @@
       "type": "TN",
       "questionId": "k1_c4_tn_0814",
       "id": 995
-    },
-    {
-      "question": "Hãy chọn câu trả lời đúng: Câu nào dùng để hỏi?",
-      "options": {
-        "A": "Em đang học bài.",
-        "B": "Bạn tên là gì?",
-        "C": "Hôm nay trời đẹp.",
-        "D": "Em tên là Nam."
-      },
-      "answer": "B",
-      "explanation": "Đáp án đúng là 'Bạn tên là gì?'.",
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k1_c4_tn_0815",
-      "id": 996
     },
     {
       "question": "Em hãy tìm đáp án đúng: Từ nào chỉ đồ vật dùng để viết?",
