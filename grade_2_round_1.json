@@ -667,23 +667,7 @@
       },
       "questionNumber": 34
     },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_1_VONG_LOAI",
-      "type": "TN",
-      "question": "Cách viết nào sau đây là đúng?",
-      "answer": "C",
-      "explanation": "“bảng đen” là cách viết đúng quy tắc chính tả.",
-      "options": {
-        "A": "bản đem",
-        "B": "bản đen",
-        "C": "bảng đen",
-        "D": "bảng đem"
-      },
-      "questionId": "k2_c1_tn_0021",
-      "questionNumber": 35
-    },
+    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
@@ -12015,23 +11999,7 @@
       ],
       "questionNumber": 638
     },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_1_VONG_LOAI",
-      "type": "TN",
-      "question": "Em hãy chọn từ viết đúng.",
-      "answer": "B",
-      "explanation": "“bảng đen” là cách viết đúng quy tắc chính tả.",
-      "options": {
-        "A": "bản đen",
-        "B": "bảng đen",
-        "C": "bảng đem",
-        "D": "bản đem"
-      },
-      "questionId": "k2_c1_tn_0383",
-      "questionNumber": 639
-    },
+    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
@@ -18332,23 +18300,7 @@
       "questionId": "k2_c1_tn_0599",
       "questionNumber": 970
     },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_1_VONG_LOAI",
-      "type": "TN",
-      "question": "Từ nào dưới đây được viết đúng chính tả?",
-      "answer": "A",
-      "explanation": "“bảng đen” là cách viết đúng quy tắc chính tả.",
-      "options": {
-        "A": "bảng đen",
-        "B": "bản đem",
-        "C": "bản đen",
-        "D": "bảng đem"
-      },
-      "questionId": "k2_c1_tn_0600",
-      "questionNumber": 971
-    },
+    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",

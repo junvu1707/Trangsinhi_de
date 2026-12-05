@@ -302,12 +302,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0008",
-      "question": "Trong câu “ánh nắng là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "bảng đen",
+        "A": "hát múa",
         "B": "ánh nắng",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "đánh răng",
+        "D": "ngoan ngoãn"
       },
       "answer": "B",
       "explanation": "“ánh nắng” là từ chỉ sự vật."
@@ -318,11 +318,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0009",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ngoan ngoãn",
+        "B": "xanh biếc",
+        "C": "gấp quần áo",
         "D": "bông phượng"
       },
       "answer": "D",
@@ -382,12 +382,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0013",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "cơn gió",
         "B": "rực rỡ",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "ngủ",
+        "D": "nhặt lá"
       },
       "answer": "B",
       "explanation": "“rực rỡ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -719,12 +719,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0025",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "rực rỡ",
         "B": "chiếc cặp",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "cần cù",
+        "D": "sạch sẽ"
       },
       "answer": "B",
       "explanation": "“chiếc cặp” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -787,12 +787,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0027",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "chạy nhảy",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "mát mẻ",
+        "C": "xinh xắn",
+        "D": "ấm áp"
       },
       "answer": "A",
       "explanation": "“chạy nhảy” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -925,12 +925,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0031",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "giúp đỡ",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ấm áp",
+        "C": "dũng cảm",
+        "D": "đỏ thắm"
       },
       "answer": "A",
       "explanation": "“giúp đỡ” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -1129,12 +1129,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0041",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "rửa tay",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ấm áp",
+        "C": "nhanh nhẹn",
+        "D": "cao vút"
       },
       "answer": "A",
       "explanation": "“rửa tay” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -1177,12 +1177,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0044",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "trò chuyện",
         "B": "con mèo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "bơi lội",
+        "D": "tròn xoe"
       },
       "answer": "B",
       "explanation": "“con mèo” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -1282,12 +1282,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0046",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "chiếc cặp",
         "B": "ngủ",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "chú bộ đội",
+        "D": "học sinh"
       },
       "answer": "B",
       "explanation": "“ngủ” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -1298,11 +1298,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0047",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "gấp quần áo",
+        "B": "dịu dàng",
+        "C": "bơi lội",
         "D": "quyển sách"
       },
       "answer": "D",
@@ -1363,10 +1363,10 @@
       "questionId": "k2_c2_tn_0050",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "bảng đen",
+        "A": "tưới cây",
         "B": "dũng cảm",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "giúp đỡ",
+        "D": "ngọn gió"
       },
       "answer": "B",
       "explanation": "“dũng cảm” là từ chỉ đặc điểm."
@@ -1472,11 +1472,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0054",
-      "question": "Từ nào trong cụm “đọc sách” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "B": "ông bà",
+        "C": "dòng sông",
         "D": "đọc sách"
       },
       "answer": "D",
@@ -1551,12 +1551,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0056",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "sân trường",
         "B": "giảng bài",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "ánh nắng",
+        "D": "yên tĩnh"
       },
       "answer": "B",
       "explanation": "“giảng bài” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -1898,12 +1898,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0065",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
         "A": "yên tĩnh",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "giảng bài",
+        "C": "quét nhà",
+        "D": "chim bồ câu"
       },
       "answer": "A",
       "explanation": "“yên tĩnh” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -2064,12 +2064,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0067",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "đạp xe",
         "B": "đàn chim",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "giảng bài",
+        "D": "rực rỡ"
       },
       "answer": "B",
       "explanation": "“đàn chim” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -2594,9 +2594,9 @@
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "đỏ thắm",
-        "B": "cô giáo",
+        "B": "hát múa",
         "C": "học sinh",
-        "D": "bảng đen"
+        "D": "chăm sóc"
       },
       "answer": "A",
       "explanation": "“đỏ thắm” là từ chỉ đặc điểm."
@@ -2677,12 +2677,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0090",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
-        "D": "quyển sách"
+        "B": "lắng nghe",
+        "C": "xanh biếc",
+        "D": "ấm áp"
       },
       "answer": "A",
       "explanation": "“cô giáo” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -2731,12 +2731,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0092",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "vẽ tranh",
+        "B": "lắng nghe",
         "C": "cao vút",
-        "D": "bảng đen"
+        "D": "ngôi nhà"
       },
       "answer": "C",
       "explanation": "“cao vút” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -3071,11 +3071,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0103",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "bông phượng",
+        "B": "xanh biếc",
+        "C": "sấm chớp",
         "D": "đọc sách"
       },
       "answer": "D",
@@ -3109,11 +3109,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0104",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "sấm chớp",
+        "B": "chăm sóc",
+        "C": "bơi lội",
         "D": "mát mẻ"
       },
       "answer": "D",
@@ -3282,12 +3282,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0109",
-      "question": "Trong câu “buổi sáng là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "buổi sáng",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "giảng bài",
+        "C": "chăm chỉ",
+        "D": "thoáng mát"
       },
       "answer": "A",
       "explanation": "“buổi sáng” là từ chỉ sự vật."
@@ -3373,12 +3373,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0113",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "mát mẻ",
+        "B": "dũng cảm",
         "C": "hát múa",
-        "D": "bảng đen"
+        "D": "chú bộ đội"
       },
       "answer": "C",
       "explanation": "“hát múa” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -3389,12 +3389,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0114",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "bơi lội",
         "B": "nhanh nhẹn",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "giảng bài",
+        "D": "đạp xe"
       },
       "answer": "B",
       "explanation": "“nhanh nhẹn” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -3405,12 +3405,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0115",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "nhút nhát",
+        "B": "dũng cảm",
         "C": "vẽ tranh",
-        "D": "bảng đen"
+        "D": "ông bà"
       },
       "answer": "C",
       "explanation": "“vẽ tranh” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -3507,12 +3507,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0119",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "đạp xe",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "gọn gàng",
+        "C": "dòng sông",
+        "D": "đàn chim"
       },
       "answer": "A",
       "explanation": "“đạp xe” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -3523,12 +3523,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0120",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "sạch sẽ",
+        "B": "hiền hậu",
         "C": "ánh nắng",
-        "D": "bảng đen"
+        "D": "ngoan ngoãn"
       },
       "answer": "C",
       "explanation": "“ánh nắng” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -3650,12 +3650,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0125",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "gọn gàng",
         "B": "đánh răng",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "bông phượng",
+        "D": "ngoan ngoãn"
       },
       "answer": "B",
       "explanation": "“đánh răng” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -3799,12 +3799,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0130",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "rửa tay",
+        "B": "lau dọn",
         "C": "cây bàng",
-        "D": "bảng đen"
+        "D": "chạy nhảy"
       },
       "answer": "C",
       "explanation": "“cây bàng” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -4117,12 +4117,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0139",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "xanh biếc",
         "B": "chăm sóc",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "gọn gàng",
+        "D": "thơm ngát"
       },
       "answer": "B",
       "explanation": "“chăm sóc” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -4386,12 +4386,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0146",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "chiếc thước",
         "B": "bừa bộn",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "vẽ tranh",
+        "D": "nhặt lá"
       },
       "answer": "B",
       "explanation": "“bừa bộn” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -4601,11 +4601,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0151",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "bơi lội",
+        "B": "chạy nhảy",
+        "C": "cá heo",
         "D": "xanh biếc"
       },
       "answer": "D",
@@ -4696,12 +4696,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0153",
-      "question": "Trong câu “ngọn gió là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "ngọn gió",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "hiền hậu",
+        "C": "rửa tay",
+        "D": "hát múa"
       },
       "answer": "A",
       "explanation": "“ngọn gió” là từ chỉ sự vật."
@@ -4712,12 +4712,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0154",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "vui vẻ",
+        "B": "đỏ thắm",
         "C": "bạn bè",
-        "D": "bảng đen"
+        "D": "gọn gàng"
       },
       "answer": "C",
       "explanation": "“bạn bè” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -4771,12 +4771,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0156",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
         "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
-        "D": "quyển sách"
+        "B": "yên tĩnh",
+        "C": "hiền hậu",
+        "D": "ấm áp"
       },
       "answer": "A",
       "explanation": "“cô giáo” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -4915,11 +4915,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0161",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "hiền hậu",
+        "B": "dòng sông",
+        "C": "mát mẻ",
         "D": "lắng nghe"
       },
       "answer": "D",
@@ -4973,12 +4973,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0163",
-      "question": "Từ nào trong cụm “nhặt lá” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "nhặt lá",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ông bà",
+        "C": "thơm ngát",
+        "D": "ngôi nhà"
       },
       "answer": "A",
       "explanation": "“nhặt lá” là từ chỉ hoạt động."
@@ -5036,11 +5036,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0166",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "rực rỡ",
+        "B": "xanh biếc",
+        "C": "ngoan ngoãn",
         "D": "ngọn gió"
       },
       "answer": "D",
@@ -5054,9 +5054,9 @@
       "questionId": "k2_c2_tn_0167",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "viết bài",
+        "B": "chạy nhảy",
+        "C": "ông bà",
         "D": "tròn xoe"
       },
       "answer": "D",
@@ -5126,12 +5126,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0169",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "dũng cảm",
         "B": "cơn mưa",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "nhặt lá",
+        "D": "vẽ tranh"
       },
       "answer": "B",
       "explanation": "“cơn mưa” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -5419,11 +5419,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0177",
-      "question": "Trong câu “dòng sông là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "viết bài",
+        "B": "bơi lội",
+        "C": "chăm sóc",
         "D": "dòng sông"
       },
       "answer": "D",
@@ -5557,12 +5557,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0184",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "lắng nghe",
+        "B": "xanh biếc",
         "C": "bạn bè",
-        "D": "bảng đen"
+        "D": "thơm ngát"
       },
       "answer": "C",
       "explanation": "“bạn bè” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -5616,12 +5616,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0186",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "chăm sóc",
         "B": "bừa bộn",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "gấp quần áo",
+        "D": "giúp đỡ"
       },
       "answer": "B",
       "explanation": "“bừa bộn” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -5702,12 +5702,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0189",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "sấm chớp",
+        "B": "cây đa",
         "C": "quét nhà",
-        "D": "bảng đen"
+        "D": "dòng sông"
       },
       "answer": "C",
       "explanation": "“quét nhà” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -5718,12 +5718,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0190",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "viết bài",
+        "B": "giúp đỡ",
         "C": "chăm chỉ",
-        "D": "bảng đen"
+        "D": "chăm sóc"
       },
       "answer": "C",
       "explanation": "“chăm chỉ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -5969,12 +5969,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0199",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "ngoan ngoãn",
+        "B": "mát mẻ",
         "C": "hạt mưa",
-        "D": "bảng đen"
+        "D": "dũng cảm"
       },
       "answer": "C",
       "explanation": "“hạt mưa” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -6076,12 +6076,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0205",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "sân trường",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "rực rỡ",
+        "C": "xinh xắn",
+        "D": "chăm sóc"
       },
       "answer": "A",
       "explanation": "“sân trường” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -6576,12 +6576,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0222",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
         "A": "ngôi nhà",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "vẽ tranh",
+        "C": "đánh răng",
+        "D": "gọn gàng"
       },
       "answer": "A",
       "explanation": "“ngôi nhà” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -6649,12 +6649,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0223",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "dòng sông",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "gấp quần áo",
+        "C": "dịu dàng",
+        "D": "đỏ thắm"
       },
       "answer": "A",
       "explanation": "“dòng sông” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -6680,11 +6680,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0224",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ấm áp",
+        "B": "ngoan ngoãn",
+        "C": "tưới cây",
         "D": "bông phượng"
       },
       "answer": "D",
@@ -6846,12 +6846,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0231",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
         "A": "chiếc thước",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "dịu dàng",
+        "C": "ngủ",
+        "D": "dũng cảm"
       },
       "answer": "A",
       "explanation": "“chiếc thước” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -7332,12 +7332,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0247",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "xinh xắn",
         "B": "đánh răng",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "cần cù",
+        "D": "chim bồ câu"
       },
       "answer": "B",
       "explanation": "“đánh răng” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -7348,12 +7348,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0248",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "dũng cảm",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "rửa tay",
+        "C": "hạt mưa",
+        "D": "giúp đỡ"
       },
       "answer": "A",
       "explanation": "“dũng cảm” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -7423,12 +7423,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0251",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "rửa tay",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "sấm chớp",
+        "C": "chiếc thước",
+        "D": "cây đa"
       },
       "answer": "A",
       "explanation": "“rửa tay” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -7518,12 +7518,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0256",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "cần cù",
         "B": "chiếc cặp",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "lắng nghe",
+        "D": "dịu dàng"
       },
       "answer": "B",
       "explanation": "“chiếc cặp” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -7607,12 +7607,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0258",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "yên tĩnh",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "bàn ghế",
+        "C": "chiếc cặp",
+        "D": "chao liệng"
       },
       "answer": "A",
       "explanation": "“yên tĩnh” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -7743,12 +7743,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0262",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "nghe giảng",
+        "B": "hát múa",
         "C": "chăm chỉ",
-        "D": "bảng đen"
+        "D": "chiếc cặp"
       },
       "answer": "C",
       "explanation": "“chăm chỉ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -7786,12 +7786,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0263",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "tròn xoe",
         "B": "cơn mưa",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "nhặt lá",
+        "D": "trò chuyện"
       },
       "answer": "B",
       "explanation": "“cơn mưa” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -7802,12 +7802,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0264",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "chiếc thước",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "hát múa",
+        "C": "tròn xoe",
+        "D": "chăm sóc"
       },
       "answer": "A",
       "explanation": "“chiếc thước” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -7888,12 +7888,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0267",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "đạp xe",
         "B": "gọn gàng",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "hát múa",
+        "D": "hạt mưa"
       },
       "answer": "B",
       "explanation": "“gọn gàng” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -7904,12 +7904,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0268",
-      "question": "Từ nào trong cụm “giúp đỡ” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "thơm ngát",
+        "B": "đỏ thắm",
         "C": "giúp đỡ",
-        "D": "cô giáo"
+        "D": "sạch sẽ"
       },
       "answer": "C",
       "explanation": "“giúp đỡ” là từ chỉ hoạt động."
@@ -7953,10 +7953,10 @@
       "questionId": "k2_c2_tn_0270",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "sân trường",
+        "B": "cá heo",
         "C": "vui vẻ",
-        "D": "cô giáo"
+        "D": "bàn ghế"
       },
       "answer": "C",
       "explanation": "“vui vẻ” là từ chỉ đặc điểm."
@@ -8063,12 +8063,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0272",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "chạy nhảy",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ngọn gió",
+        "C": "thơm ngát",
+        "D": "nhanh nhẹn"
       },
       "answer": "A",
       "explanation": "“chạy nhảy” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -8079,12 +8079,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0273",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "ấm áp",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "lắng nghe",
+        "C": "đọc sách",
+        "D": "giúp đỡ"
       },
       "answer": "A",
       "explanation": "“ấm áp” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -8111,12 +8111,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0275",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "viết bài",
         "B": "đỏ thắm",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "xếp hàng",
+        "D": "con mèo"
       },
       "answer": "B",
       "explanation": "“đỏ thắm” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -8127,11 +8127,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0276",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "hiền hậu",
+        "B": "cơn gió",
+        "C": "cần cù",
         "D": "lắng nghe"
       },
       "answer": "D",
@@ -8143,12 +8143,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0277",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "thoáng mát",
+        "B": "lau dọn",
         "C": "bảng đen",
-        "D": "quyển sách"
+        "D": "thơm ngát"
       },
       "answer": "C",
       "explanation": "“bảng đen” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -8175,11 +8175,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0279",
-      "question": "Từ nào trong cụm “chao liệng” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "bảng đen",
+        "A": "vui vẻ",
         "B": "chao liệng",
-        "C": "cô giáo",
+        "C": "dịu dàng",
         "D": "học sinh"
       },
       "answer": "B",
@@ -8191,12 +8191,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0280",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "chiếc cặp",
+        "B": "đàn chim",
         "C": "cao vút",
-        "D": "bảng đen"
+        "D": "trò chuyện"
       },
       "answer": "C",
       "explanation": "“cao vút” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -8254,12 +8254,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0283",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
         "A": "ấm áp",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "cây bàng",
+        "C": "con mèo",
+        "D": "nghe giảng"
       },
       "answer": "A",
       "explanation": "“ấm áp” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -8545,12 +8545,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0291",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "xếp hàng",
         "B": "con mèo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "ngoan ngoãn",
+        "D": "cần cù"
       },
       "answer": "B",
       "explanation": "“con mèo” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -8608,12 +8608,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0294",
-      "question": "Trong khu vườn, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "dịu dàng",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ánh nắng",
+        "C": "cá heo",
+        "D": "gấp quần áo"
       },
       "answer": "A",
       "explanation": "“dịu dàng” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -8672,11 +8672,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0298",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "nhặt lá",
+        "B": "cao vút",
+        "C": "bơi lội",
         "D": "buổi sáng"
       },
       "answer": "D",
@@ -8715,11 +8715,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0300",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "chiếc thước",
+        "B": "ánh nắng",
+        "C": "chim bồ câu",
         "D": "mát mẻ"
       },
       "answer": "D",
@@ -8746,12 +8746,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0301",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "chạy nhảy",
+        "B": "đọc sách",
         "C": "bảng đen",
-        "D": "quyển sách"
+        "D": "xanh biếc"
       },
       "answer": "C",
       "explanation": "“bảng đen” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -8843,12 +8843,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0303",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "đọc sách",
+        "B": "chao liệng",
         "C": "ánh nắng",
-        "D": "bảng đen"
+        "D": "ngoan ngoãn"
       },
       "answer": "C",
       "explanation": "“ánh nắng” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -8950,11 +8950,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0308",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "hiền hậu",
+        "B": "đánh răng",
+        "C": "yên tĩnh",
         "D": "ngọn gió"
       },
       "answer": "D",
@@ -8999,9 +8999,9 @@
       "questionId": "k2_c2_tn_0310",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ngôi nhà",
+        "B": "chao liệng",
+        "C": "ngọn gió",
         "D": "thơm ngát"
       },
       "answer": "D",
@@ -9065,12 +9065,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0312",
-      "question": "Trong câu “bông phượng là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "bông phượng",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "hát múa",
+        "C": "mát mẻ",
+        "D": "gọn gàng"
       },
       "answer": "A",
       "explanation": "“bông phượng” là từ chỉ sự vật."
@@ -9225,11 +9225,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0316",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "sạch sẽ",
+        "B": "tròn xoe",
+        "C": "nghe giảng",
         "D": "ông bà"
       },
       "answer": "D",
@@ -9501,12 +9501,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0326",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "cá heo",
+        "B": "nhanh nhẹn",
         "C": "nở",
-        "D": "bảng đen"
+        "D": "gọn gàng"
       },
       "answer": "C",
       "explanation": "“nở” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -9533,12 +9533,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0328",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "quét nhà",
         "B": "học sinh",
-        "C": "bảng đen",
-        "D": "quyển sách"
+        "C": "dũng cảm",
+        "D": "tròn xoe"
       },
       "answer": "B",
       "explanation": "“học sinh” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -9666,12 +9666,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0332",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "quyển sách",
+        "B": "chăm chỉ",
         "C": "nở",
-        "D": "bảng đen"
+        "D": "nhút nhát"
       },
       "answer": "C",
       "explanation": "“nở” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -9698,11 +9698,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0334",
-      "question": "Từ nào trong cụm “gấp quần áo” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "cơn gió",
+        "B": "tròn xoe",
+        "C": "xanh biếc",
         "D": "gấp quần áo"
       },
       "answer": "D",
@@ -9730,12 +9730,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0336",
-      "question": "Trong câu “con mèo là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "giúp đỡ",
+        "B": "rực rỡ",
         "C": "con mèo",
-        "D": "cô giáo"
+        "D": "chăm chỉ"
       },
       "answer": "C",
       "explanation": "“con mèo” là từ chỉ sự vật."
@@ -9746,12 +9746,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0337",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "bạn bè",
+        "B": "cây đa",
         "C": "quét nhà",
-        "D": "bảng đen"
+        "D": "thoáng mát"
       },
       "answer": "C",
       "explanation": "“quét nhà” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -9853,12 +9853,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0342",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "cây phượng",
         "B": "gọn gàng",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "bạn bè",
+        "D": "rửa tay"
       },
       "answer": "B",
       "explanation": "“gọn gàng” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -9869,12 +9869,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0343",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "hiền hậu",
+        "B": "bảng đen",
         "C": "hát múa",
-        "D": "bảng đen"
+        "D": "cao vút"
       },
       "answer": "C",
       "explanation": "“hát múa” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -9932,11 +9932,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0346",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "đạp xe",
+        "B": "rửa tay",
+        "C": "cây đa",
         "D": "vui vẻ"
       },
       "answer": "D",
@@ -10066,10 +10066,10 @@
       "questionId": "k2_c2_tn_0349",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "chạy nhảy",
+        "B": "vẽ tranh",
         "C": "mát mẻ",
-        "D": "cô giáo"
+        "D": "tưới cây"
       },
       "answer": "C",
       "explanation": "“mát mẻ” là từ chỉ đặc điểm."
@@ -10095,12 +10095,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0350",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "bông phượng",
         "B": "chao liệng",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "con mèo",
+        "D": "thoáng mát"
       },
       "answer": "B",
       "explanation": "“chao liệng” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10111,12 +10111,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0351",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "viết bài",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "gọn gàng",
+        "C": "cô giáo",
+        "D": "con mèo"
       },
       "answer": "A",
       "explanation": "“viết bài” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10127,12 +10127,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0352",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "viết bài",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "cây bàng",
+        "C": "thơm ngát",
+        "D": "cây phượng"
       },
       "answer": "A",
       "explanation": "“viết bài” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10174,12 +10174,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0354",
-      "question": "Từ nào trong cụm “quét nhà” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "quét nhà",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ánh nắng",
+        "C": "hạt mưa",
+        "D": "bừa bộn"
       },
       "answer": "A",
       "explanation": "“quét nhà” là từ chỉ hoạt động."
@@ -10190,12 +10190,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0355",
-      "question": "Ở sân trường, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "hát múa",
         "B": "rực rỡ",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "đàn chim",
+        "D": "chiếc cặp"
       },
       "answer": "B",
       "explanation": "“rực rỡ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -10268,12 +10268,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0357",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "ánh nắng",
         "B": "ngủ",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "ngôi nhà",
+        "D": "cây phượng"
       },
       "answer": "B",
       "explanation": "“ngủ” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10300,12 +10300,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0359",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "đạp xe",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "sân trường",
+        "C": "cây phượng",
+        "D": "dòng sông"
       },
       "answer": "A",
       "explanation": "“đạp xe” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10359,12 +10359,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0361",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "chăm chỉ",
+        "B": "dũng cảm",
         "C": "vẽ tranh",
-        "D": "bảng đen"
+        "D": "ấm áp"
       },
       "answer": "C",
       "explanation": "“vẽ tranh” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -10487,12 +10487,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0364",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "hiền hậu",
-        "B": "cô giáo",
+        "B": "đàn chim",
         "C": "học sinh",
-        "D": "bảng đen"
+        "D": "chăm sóc"
       },
       "answer": "A",
       "explanation": "“hiền hậu” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -10546,12 +10546,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0366",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
         "A": "sân trường",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ngủ",
+        "C": "đánh răng",
+        "D": "nhanh nhẹn"
       },
       "answer": "A",
       "explanation": "“sân trường” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -10562,12 +10562,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0367",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "hiền hậu",
         "B": "học sinh",
-        "C": "bảng đen",
-        "D": "quyển sách"
+        "C": "dịu dàng",
+        "D": "hát múa"
       },
       "answer": "B",
       "explanation": "“học sinh” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -10626,11 +10626,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0371",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "gấp quần áo",
+        "B": "hạt mưa",
+        "C": "chiếc thước",
         "D": "xanh biếc"
       },
       "answer": "D",
@@ -10704,8 +10704,8 @@
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "B": "cơn gió",
+        "C": "bàn ghế",
         "D": "cao vút"
       },
       "answer": "D",
@@ -10733,12 +10733,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0375",
-      "question": "Trong câu “bạn bè là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "bảng đen",
+        "A": "giảng bài",
         "B": "bạn bè",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "gọn gàng",
+        "D": "xanh biếc"
       },
       "answer": "B",
       "explanation": "“bạn bè” là từ chỉ sự vật."
@@ -10808,11 +10808,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0378",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "quyển sách",
+        "B": "đàn chim",
+        "C": "hiền hậu",
         "D": "xếp hàng"
       },
       "answer": "D",
@@ -10994,12 +10994,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0387",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "trò chuyện",
+        "B": "cây phượng",
         "C": "thơm ngát",
-        "D": "bảng đen"
+        "D": "bông phượng"
       },
       "answer": "C",
       "explanation": "“thơm ngát” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -11074,12 +11074,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0391",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "sân trường",
+        "B": "cây bàng",
         "C": "thơm ngát",
-        "D": "bảng đen"
+        "D": "lau dọn"
       },
       "answer": "C",
       "explanation": "“thơm ngát” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -11092,10 +11092,10 @@
       "questionId": "k2_c2_tn_0392",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "tưới cây",
+        "B": "lắng nghe",
         "C": "ngoan ngoãn",
-        "D": "cô giáo"
+        "D": "hát múa"
       },
       "answer": "C",
       "explanation": "“ngoan ngoãn” là từ chỉ đặc điểm."
@@ -11154,12 +11154,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0396",
-      "question": "Từ nào trong cụm “đạp xe” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "cô giáo",
+        "B": "chú bộ đội",
         "C": "đạp xe",
-        "D": "cô giáo"
+        "D": "rực rỡ"
       },
       "answer": "C",
       "explanation": "“đạp xe” là từ chỉ hoạt động."
@@ -11170,12 +11170,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0397",
-      "question": "Trong câu “bảng đen là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "quyển sách",
+        "A": "ấm áp",
         "B": "bảng đen",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "viết bài",
+        "D": "rực rỡ"
       },
       "answer": "B",
       "explanation": "“bảng đen” là từ chỉ sự vật."
@@ -11258,11 +11258,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0399",
-      "question": "Trong giờ ra chơi, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "đạp xe",
+        "B": "lắng nghe",
+        "C": "xếp hàng",
         "D": "ngoan ngoãn"
       },
       "answer": "D",
@@ -11371,12 +11371,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0401",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
         "A": "cô giáo",
         "B": "giảng bài",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "ngoan ngoãn",
+        "D": "học sinh"
       },
       "answer": "B",
       "explanation": "“giảng bài” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -11387,12 +11387,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0402",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
         "A": "hiền hậu",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "lắng nghe",
+        "C": "hạt mưa",
+        "D": "trò chuyện"
       },
       "answer": "A",
       "explanation": "“hiền hậu” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -11577,9 +11577,9 @@
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
         "A": "gọn gàng",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "lau dọn",
+        "C": "con mèo",
+        "D": "chiếc thước"
       },
       "answer": "A",
       "explanation": "“gọn gàng” là từ chỉ đặc điểm."
@@ -11681,11 +11681,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0415",
-      "question": "Sau cơn mưa, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "tưới cây",
+        "B": "gấp quần áo",
+        "C": "dũng cảm",
         "D": "quyển sách"
       },
       "answer": "D",
@@ -11772,12 +11772,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0418",
-      "question": "Từ nào trong cụm “vẽ tranh” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "vẽ tranh",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "cây bàng",
+        "C": "chiếc thước",
+        "D": "tròn xoe"
       },
       "answer": "A",
       "explanation": "“vẽ tranh” là từ chỉ hoạt động."
@@ -11858,12 +11858,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0421",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
+        "A": "chạy nhảy",
         "B": "đàn chim",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "đọc sách",
+        "D": "ngủ"
       },
       "answer": "B",
       "explanation": "“đàn chim” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -11980,11 +11980,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0425",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "rửa tay",
+        "B": "quét nhà",
+        "C": "chiếc thước",
         "D": "nhút nhát"
       },
       "answer": "D",
@@ -12007,11 +12007,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0426",
-      "question": "Trong câu “ngôi nhà là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ngoan ngoãn",
+        "B": "đánh răng",
+        "C": "viết bài",
         "D": "ngôi nhà"
       },
       "answer": "D",
@@ -12055,12 +12055,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0429",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "nhanh nhẹn",
+        "B": "chim bồ câu",
         "C": "nhặt lá",
-        "D": "bảng đen"
+        "D": "học sinh"
       },
       "answer": "C",
       "explanation": "“nhặt lá” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -12071,12 +12071,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0430",
-      "question": "Vào buổi sáng, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "đánh răng",
+        "B": "nghe giảng",
         "C": "hạt mưa",
-        "D": "bảng đen"
+        "D": "tưới cây"
       },
       "answer": "C",
       "explanation": "“hạt mưa” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -12161,11 +12161,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0432",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "dòng sông",
+        "B": "chim bồ câu",
+        "C": "bàn ghế",
         "D": "nhút nhát"
       },
       "answer": "D",
@@ -12375,12 +12375,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0438",
-      "question": "Trong ngày hội, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "cần cù",
+        "B": "tưới cây",
         "C": "cây bàng",
-        "D": "bảng đen"
+        "D": "bơi lội"
       },
       "answer": "C",
       "explanation": "“cây bàng” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -12391,12 +12391,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0439",
-      "question": "Trong lớp học, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "bảng đen",
+        "B": "chiếc thước",
         "C": "tròn xoe",
-        "D": "bảng đen"
+        "D": "cơn mưa"
       },
       "answer": "C",
       "explanation": "“tròn xoe” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -12407,12 +12407,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0440",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
         "A": "dòng sông",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "chao liệng",
+        "C": "xếp hàng",
+        "D": "hát múa"
       },
       "answer": "A",
       "explanation": "“dòng sông” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -12423,12 +12423,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0441",
-      "question": "Trong câu “chiếc cặp là điều em vừa nhắc đến”, từ cần tìm được đặt trong ngữ cảnh học tập. Từ nào thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "học sinh",
-        "B": "bảng đen",
+        "A": "gấp quần áo",
+        "B": "yên tĩnh",
         "C": "chiếc cặp",
-        "D": "cô giáo"
+        "D": "rực rỡ"
       },
       "answer": "C",
       "explanation": "“chiếc cặp” là từ chỉ sự vật."
@@ -12532,11 +12532,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0445",
-      "question": "Bên bờ sông, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ngoan ngoãn",
+        "B": "sân trường",
+        "C": "ngọn gió",
         "D": "gấp quần áo"
       },
       "answer": "D",
@@ -12639,11 +12639,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0450",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "ấm áp",
+        "B": "chăm chỉ",
+        "C": "nhút nhát",
         "D": "xếp hàng"
       },
       "answer": "D",
@@ -12655,11 +12655,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0451",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "sạch sẽ",
+        "B": "thoáng mát",
+        "C": "xanh biếc",
         "D": "đọc sách"
       },
       "answer": "D",
@@ -12855,12 +12855,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0459",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
         "A": "dũng cảm",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "nhặt lá",
+        "C": "bạn bè",
+        "D": "ông bà"
       },
       "answer": "A",
       "explanation": "“dũng cảm” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -12871,12 +12871,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0460",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
         "A": "ngôi nhà",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "đánh răng",
+        "C": "thơm ngát",
+        "D": "quét nhà"
       },
       "answer": "A",
       "explanation": "“ngôi nhà” là từ chỉ sự vật, phù hợp với nhóm từ được hỏi."
@@ -13178,12 +13178,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0473",
-      "question": "Trong khu vườn, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
         "A": "dịu dàng",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ngủ",
+        "C": "chăm sóc",
+        "D": "bơi lội"
       },
       "answer": "A",
       "explanation": "“dịu dàng” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -13194,12 +13194,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0474",
-      "question": "Khi về nhà, từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "tưới cây",
+        "B": "chú bộ đội",
         "C": "sạch sẽ",
-        "D": "bảng đen"
+        "D": "sấm chớp"
       },
       "answer": "C",
       "explanation": "“sạch sẽ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -13210,11 +13210,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0475",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "dịu dàng",
+        "B": "tròn xoe",
+        "C": "dòng sông",
         "D": "gấp quần áo"
       },
       "answer": "D",
@@ -13264,11 +13264,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0476",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "ánh nắng",
         "B": "học sinh",
-        "C": "bảng đen",
+        "C": "sân trường",
         "D": "vui vẻ"
       },
       "answer": "D",
@@ -13644,11 +13644,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0485",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ sự vật?",
+      "question": "Trong các từ sau, từ nào là từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "chạy nhảy",
+        "B": "ấm áp",
+        "C": "dũng cảm",
         "D": "ông bà"
       },
       "answer": "D",
@@ -13893,12 +13893,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0491",
-      "question": "Sau cơn mưa, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "bông phượng",
         "B": "chao liệng",
         "C": "học sinh",
-        "D": "bảng đen"
+        "D": "vui vẻ"
       },
       "answer": "B",
       "explanation": "“chao liệng” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -13909,11 +13909,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0492",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "quyển sách",
         "B": "học sinh",
-        "C": "bảng đen",
+        "C": "xinh xắn",
         "D": "tưới cây"
       },
       "answer": "D",
@@ -13984,12 +13984,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0495",
-      "question": "Trong ngày hội, từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ hoạt động?",
       "options": {
         "A": "giúp đỡ",
-        "B": "cô giáo",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "B": "ấm áp",
+        "C": "chú bộ đội",
+        "D": "ngôi nhà"
       },
       "answer": "A",
       "explanation": "“giúp đỡ” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -14079,12 +14079,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0497",
-      "question": "Bên bờ sông, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "đọc sách",
         "B": "đỏ thắm",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "đàn chim",
+        "D": "ngọn gió"
       },
       "answer": "B",
       "explanation": "“đỏ thắm” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -14138,12 +14138,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0499",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
+        "A": "nghe giảng",
         "B": "nhanh nhẹn",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "bông phượng",
+        "D": "hát múa"
       },
       "answer": "B",
       "explanation": "“nhanh nhẹn” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -14202,11 +14202,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0503",
-      "question": "Từ nào trong cụm “lắng nghe” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "quyển sách",
+        "B": "cây đa",
+        "C": "mát mẻ",
         "D": "lắng nghe"
       },
       "answer": "D",
@@ -14496,8 +14496,8 @@
       "options": {
         "A": "bảng đen",
         "B": "dịu dàng",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "xếp hàng",
+        "D": "chú bộ đội"
       },
       "answer": "B",
       "explanation": "“dịu dàng” là từ chỉ đặc điểm."
@@ -14578,12 +14578,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0515",
-      "question": "Từ nào trong cụm “đánh răng” thuộc nhóm từ chỉ hoạt động? Từ nào thuộc nhóm từ chỉ hoạt động?",
+      "question": "Từ nào thuộc nhóm từ chỉ hoạt động?",
       "options": {
-        "A": "bảng đen",
+        "A": "cây bàng",
         "B": "đánh răng",
-        "C": "cô giáo",
-        "D": "học sinh"
+        "C": "rực rỡ",
+        "D": "chú bộ đội"
       },
       "answer": "B",
       "explanation": "“đánh răng” là từ chỉ hoạt động."
@@ -14594,12 +14594,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0516",
-      "question": "Vào buổi sáng, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "chú bộ đội",
+        "B": "bạn bè",
         "C": "nhặt lá",
-        "D": "bảng đen"
+        "D": "con mèo"
       },
       "answer": "C",
       "explanation": "“nhặt lá” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -14669,11 +14669,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0519",
-      "question": "Trong giờ ra chơi, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "gấp quần áo",
+        "B": "sân trường",
+        "C": "ngủ",
         "D": "ngoan ngoãn"
       },
       "answer": "D",
@@ -14685,11 +14685,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0520",
-      "question": "Trên đường đến trường, từ nào sau đây thuộc nhóm từ chỉ sự vật?",
+      "question": "Từ nào sau đây thuộc nhóm từ chỉ sự vật?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "xanh biếc",
+        "B": "xếp hàng",
+        "C": "chao liệng",
         "D": "buổi sáng"
       },
       "answer": "D",
@@ -14717,12 +14717,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0522",
-      "question": "Khi về nhà, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "bơi lội",
+        "B": "nghe giảng",
         "C": "sạch sẽ",
-        "D": "bảng đen"
+        "D": "con mèo"
       },
       "answer": "C",
       "explanation": "“sạch sẽ” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -14765,12 +14765,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0525",
-      "question": "Trong lớp học, trong các từ sau, từ nào là từ chỉ đặc điểm?",
+      "question": "Trong các từ sau, từ nào là từ chỉ đặc điểm?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
+        "A": "sân trường",
+        "B": "đàn chim",
         "C": "tròn xoe",
-        "D": "bảng đen"
+        "D": "ánh nắng"
       },
       "answer": "C",
       "explanation": "“tròn xoe” là từ chỉ đặc điểm, phù hợp với nhóm từ được hỏi."
@@ -14812,12 +14812,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0527",
-      "question": "Ở sân trường, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
+        "A": "ánh nắng",
         "B": "chăm sóc",
-        "C": "học sinh",
-        "D": "bảng đen"
+        "C": "cơn mưa",
+        "D": "ấm áp"
       },
       "answer": "B",
       "explanation": "“chăm sóc” là từ chỉ hoạt động, phù hợp với nhóm từ được hỏi."
@@ -14892,11 +14892,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0531",
-      "question": "Trên đường đến trường, trong các từ sau, từ nào là từ chỉ hoạt động?",
+      "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
-        "A": "cô giáo",
-        "B": "học sinh",
-        "C": "bảng đen",
+        "A": "đàn chim",
+        "B": "thơm ngát",
+        "C": "cơn gió",
         "D": "tưới cây"
       },
       "answer": "D",

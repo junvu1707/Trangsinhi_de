@@ -4,9 +4,9 @@
   "level": "CAP_2_VONG_TRUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1632,
+  "totalQuestions": 1671,
   "typeDistribution": {
-    "TN": 923,
+    "TN": 962,
     "SX": 66,
     "NOI": 220,
     "DT": 275,
@@ -10573,12 +10573,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_392",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Đinh Bộ Lĩnh gắn liền với nội dung nào?",
+      "question": "Đinh Bộ Lĩnh gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với lãnh đạo kháng chiến chống quân Nguyên",
-        "B": "là nhân vật/địa danh gắn với là nhà thơ, nhà giáo và nhà tư tưởng",
+        "A": "lãnh đạo kháng chiến chống quân Nguyên",
+        "B": "là nhà thơ, nhà giáo và nhà tư tưởng",
         "C": "lên ngôi hoàng đế, lập nước Đại Cồ Việt",
-        "D": "là nhân vật/địa danh gắn với được tôn vinh là người thầy mẫu mực"
+        "D": "được tôn vinh là người thầy mẫu mực"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Đinh Bộ Lĩnh – dẹp loạn 12 sứ quân; lên ngôi hoàng đế, lập nước Đại Cồ Việt."
@@ -10637,12 +10637,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_396",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Hội nghị Diên Hồng gắn liền với nội dung nào?",
+      "question": "Hội nghị Diên Hồng gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với gắn với phòng tuyến chống quân Tống",
-        "B": "là nhân vật/địa danh gắn với được tôn vinh là người thầy mẫu mực",
+        "A": "gắn với phòng tuyến chống quân Tống",
+        "B": "được tôn vinh là người thầy mẫu mực",
         "C": "thể hiện quyết tâm chống quân Nguyên",
-        "D": "là nhân vật/địa danh gắn với là nhà thơ, nhà giáo và nhà tư tưởng"
+        "D": "là nhà thơ, nhà giáo và nhà tư tưởng"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Hội nghị Diên Hồng – thời Trần; thể hiện quyết tâm chống quân Nguyên."
@@ -10703,10 +10703,10 @@
       "questionId": "k4_c2_tn_400",
       "question": " Trong mạch chuyện lịch sử dân tộc, Nguyễn Trãi gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với được xây dựng gắn với An Dương Vương",
-        "B": "là nhân vật/địa danh gắn với là nhà thơ, nhà giáo và nhà tư tưởng",
+        "A": "được xây dựng gắn với An Dương Vương",
+        "B": "là nhà thơ, nhà giáo và nhà tư tưởng",
         "C": "là tác giả áng văn chính luận nổi tiếng",
-        "D": "là nhân vật/địa danh gắn với gắn với phòng tuyến chống quân Tống"
+        "D": "gắn với phòng tuyến chống quân Tống"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Nguyễn Trãi – Bình Ngô đại cáo; là tác giả áng văn chính luận nổi tiếng."
@@ -10767,10 +10767,10 @@
       "questionId": "k4_c2_tn_404",
       "question": " Trong mạch chuyện lịch sử dân tộc, Mạc Đĩnh Chi gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với được xây dựng gắn với An Dương Vương",
-        "B": "là nhân vật/địa danh gắn với lên ngôi hoàng đế, lập nước Đại Cồ Việt",
+        "A": "được xây dựng gắn với An Dương Vương",
+        "B": "lên ngôi hoàng đế, lập nước Đại Cồ Việt",
         "C": "là danh sĩ nổi tiếng tài văn chương",
-        "D": "là nhân vật/địa danh gắn với gắn với phòng tuyến chống quân Tống"
+        "D": "gắn với phòng tuyến chống quân Tống"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Mạc Đĩnh Chi – Lưỡng quốc Trạng nguyên; là danh sĩ nổi tiếng tài văn chương."
@@ -10832,9 +10832,9 @@
       "question": ". Trong mạch chuyện lịch sử dân tộc, Cố đô Hoa Lư gắn liền với nội dung nào?",
       "options": {
         "A": "là kinh đô của nhà Đinh và Tiền Lê",
-        "B": "là nhân vật/địa danh gắn với lên ngôi hoàng đế, lập nước Đại Cồ Việt",
-        "C": "là nhân vật/địa danh gắn với được xây dựng gắn với An Dương Vương",
-        "D": "là nhân vật/địa danh gắn với thể hiện quyết tâm chống quân Nguyên"
+        "B": "lên ngôi hoàng đế, lập nước Đại Cồ Việt",
+        "C": "được xây dựng gắn với An Dương Vương",
+        "D": "thể hiện quyết tâm chống quân Nguyên"
       },
       "answer": "A",
       "explanation": "Thông tin đúng: Cố đô Hoa Lư – Ninh Bình; là kinh đô của nhà Đinh và Tiền Lê."
@@ -10893,11 +10893,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_412",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Trần Quốc Tuấn gắn liền với nội dung nào?",
+      "question": "Trần Quốc Tuấn gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với thể hiện quyết tâm chống quân Nguyên",
-        "B": "là nhân vật/địa danh gắn với lên ngôi hoàng đế, lập nước Đại Cồ Việt",
-        "C": "là nhân vật/địa danh gắn với là tác giả áng văn chính luận nổi tiếng",
+        "A": "thể hiện quyết tâm chống quân Nguyên",
+        "B": "lên ngôi hoàng đế, lập nước Đại Cồ Việt",
+        "C": "là tác giả áng văn chính luận nổi tiếng",
         "D": "khích lệ tướng sĩ rèn lòng yêu nước"
       },
       "answer": "D",
@@ -10959,10 +10959,10 @@
       "questionId": "k4_c2_tn_416",
       "question": " Trong mạch chuyện lịch sử dân tộc, Ngô Quyền gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với là tác giả áng văn chính luận nổi tiếng",
-        "B": "là nhân vật/địa danh gắn với thể hiện quyết tâm chống quân Nguyên",
+        "A": "là tác giả áng văn chính luận nổi tiếng",
+        "B": "thể hiện quyết tâm chống quân Nguyên",
         "C": "đánh bại quân Nam Hán",
-        "D": "là nhân vật/địa danh gắn với là danh sĩ nổi tiếng tài văn chương"
+        "D": "là danh sĩ nổi tiếng tài văn chương"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Ngô Quyền – trận Bạch Đằng năm 938; đánh bại quân Nam Hán."
@@ -11021,12 +11021,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_420",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Lý Thường Kiệt gắn liền với nội dung nào?",
+      "question": "Lý Thường Kiệt gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với là kinh đô của nhà Đinh và Tiền Lê",
-        "B": "là nhân vật/địa danh gắn với là danh sĩ nổi tiếng tài văn chương",
+        "A": "là kinh đô của nhà Đinh và Tiền Lê",
+        "B": "là danh sĩ nổi tiếng tài văn chương",
         "C": "gắn với bài thơ Nam quốc sơn hà",
-        "D": "là nhân vật/địa danh gắn với là tác giả áng văn chính luận nổi tiếng"
+        "D": "là tác giả áng văn chính luận nổi tiếng"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Lý Thường Kiệt – phòng tuyến sông Như Nguyệt; gắn với bài thơ Nam quốc sơn hà."
@@ -11085,11 +11085,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_424",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Lê Lợi gắn liền với nội dung nào?",
+      "question": "Lê Lợi gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với là kinh đô của nhà Đinh và Tiền Lê",
-        "B": "là nhân vật/địa danh gắn với khích lệ tướng sĩ rèn lòng yêu nước",
-        "C": "là nhân vật/địa danh gắn với là danh sĩ nổi tiếng tài văn chương",
+        "A": "là kinh đô của nhà Đinh và Tiền Lê",
+        "B": "khích lệ tướng sĩ rèn lòng yêu nước",
+        "C": "là danh sĩ nổi tiếng tài văn chương",
         "D": "lãnh đạo cuộc khởi nghĩa kéo dài mười năm"
       },
       "answer": "D",
@@ -11149,12 +11149,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_428",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Lương Thế Vinh gắn liền với nội dung nào?",
+      "question": "Lương Thế Vinh gắn liền với nội dung nào?",
       "options": {
         "A": "nổi tiếng về tài toán học và đo lường",
-        "B": "là nhân vật/địa danh gắn với là kinh đô của nhà Đinh và Tiền Lê",
-        "C": "là nhân vật/địa danh gắn với đánh bại quân Nam Hán",
-        "D": "là nhân vật/địa danh gắn với khích lệ tướng sĩ rèn lòng yêu nước"
+        "B": "là kinh đô của nhà Đinh và Tiền Lê",
+        "C": "đánh bại quân Nam Hán",
+        "D": "khích lệ tướng sĩ rèn lòng yêu nước"
       },
       "answer": "A",
       "explanation": "Thông tin đúng: Lương Thế Vinh – Trạng Lường; nổi tiếng về tài toán học và đo lường."
@@ -11213,12 +11213,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_432",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Ải Chi Lăng gắn liền với nội dung nào?",
+      "question": "Ải Chi Lăng gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với khích lệ tướng sĩ rèn lòng yêu nước",
+        "A": "khích lệ tướng sĩ rèn lòng yêu nước",
         "B": "là địa danh gắn với chiến công chống ngoại xâm",
-        "C": "là nhân vật/địa danh gắn với gắn với bài thơ Nam quốc sơn hà",
-        "D": "là nhân vật/địa danh gắn với đánh bại quân Nam Hán"
+        "C": "gắn với bài thơ Nam quốc sơn hà",
+        "D": "đánh bại quân Nam Hán"
       },
       "answer": "B",
       "explanation": "Thông tin đúng: Ải Chi Lăng – Lạng Sơn; là địa danh gắn với chiến công chống ngoại xâm."
@@ -11277,12 +11277,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_436",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Trần Thủ Độ gắn liền với nội dung nào?",
+      "question": "Trần Thủ Độ gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với gắn với bài thơ Nam quốc sơn hà",
+        "A": "gắn với bài thơ Nam quốc sơn hà",
         "B": "có câu nói thể hiện quyết tâm bảo vệ xã tắc",
-        "C": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
-        "D": "là nhân vật/địa danh gắn với đánh bại quân Nam Hán"
+        "C": "lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
+        "D": "đánh bại quân Nam Hán"
       },
       "answer": "B",
       "explanation": "Thông tin đúng: Trần Thủ Độ – nhà Trần; có câu nói thể hiện quyết tâm bảo vệ xã tắc."
@@ -11341,11 +11341,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_440",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Bà Triệu gắn liền với nội dung nào?",
+      "question": "Bà Triệu gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
-        "B": "là nhân vật/địa danh gắn với nổi tiếng về tài toán học và đo lường",
-        "C": "là nhân vật/địa danh gắn với gắn với bài thơ Nam quốc sơn hà",
+        "A": "lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
+        "B": "nổi tiếng về tài toán học và đo lường",
+        "C": "gắn với bài thơ Nam quốc sơn hà",
         "D": "lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa"
       },
       "answer": "D",
@@ -11405,11 +11405,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_444",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Lý Công Uẩn gắn liền với nội dung nào?",
+      "question": "Lý Công Uẩn gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với là địa danh gắn với chiến công chống ngoại xâm",
-        "B": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
-        "C": "là nhân vật/địa danh gắn với nổi tiếng về tài toán học và đo lường",
+        "A": "là địa danh gắn với chiến công chống ngoại xâm",
+        "B": "lãnh đạo cuộc khởi nghĩa kéo dài mười năm",
+        "C": "nổi tiếng về tài toán học và đo lường",
         "D": "dời đô từ Hoa Lư ra Thăng Long"
       },
       "answer": "D",
@@ -11469,12 +11469,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_448",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Yết Kiêu gắn liền với nội dung nào?",
+      "question": "Yết Kiêu gắn liền với nội dung nào?",
       "options": {
         "A": "nổi tiếng với tài bơi lặn và phá thuyền địch",
-        "B": "là nhân vật/địa danh gắn với là địa danh gắn với chiến công chống ngoại xâm",
-        "C": "là nhân vật/địa danh gắn với nổi tiếng về tài toán học và đo lường",
-        "D": "là nhân vật/địa danh gắn với có câu nói thể hiện quyết tâm bảo vệ xã tắc"
+        "B": "là địa danh gắn với chiến công chống ngoại xâm",
+        "C": "nổi tiếng về tài toán học và đo lường",
+        "D": "có câu nói thể hiện quyết tâm bảo vệ xã tắc"
       },
       "answer": "A",
       "explanation": "Thông tin đúng: Yết Kiêu – nhà Trần; nổi tiếng với tài bơi lặn và phá thuyền địch."
@@ -11533,12 +11533,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_452",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Nguyễn Hiền gắn liền với nội dung nào?",
+      "question": "Nguyễn Hiền gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với có câu nói thể hiện quyết tâm bảo vệ xã tắc",
-        "B": "là nhân vật/địa danh gắn với là địa danh gắn với chiến công chống ngoại xâm",
+        "A": "có câu nói thể hiện quyết tâm bảo vệ xã tắc",
+        "B": "là địa danh gắn với chiến công chống ngoại xâm",
         "C": "đỗ trạng nguyên khi tuổi đời còn rất trẻ",
-        "D": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa"
+        "D": "lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Nguyễn Hiền – Trạng nguyên; đỗ trạng nguyên khi tuổi đời còn rất trẻ."
@@ -11597,12 +11597,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_456",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Văn Miếu – Quốc Tử Giám gắn liền với nội dung nào?",
+      "question": "Văn Miếu – Quốc Tử Giám gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với dời đô từ Hoa Lư ra Thăng Long",
+        "A": "dời đô từ Hoa Lư ra Thăng Long",
         "B": "là trung tâm giáo dục lớn thời phong kiến",
-        "C": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa",
-        "D": "là nhân vật/địa danh gắn với có câu nói thể hiện quyết tâm bảo vệ xã tắc"
+        "C": "lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa",
+        "D": "có câu nói thể hiện quyết tâm bảo vệ xã tắc"
       },
       "answer": "B",
       "explanation": "Thông tin đúng: Văn Miếu – Quốc Tử Giám – Thăng Long xưa; là trung tâm giáo dục lớn thời phong kiến."
@@ -11661,12 +11661,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_460",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Hồ Hoàn Kiếm gắn liền với nội dung nào?",
+      "question": "Hồ Hoàn Kiếm gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa",
-        "B": "là nhân vật/địa danh gắn với nổi tiếng với tài bơi lặn và phá thuyền địch",
+        "A": "lãnh đạo cuộc khởi nghĩa ở vùng Thanh Hóa",
+        "B": "nổi tiếng với tài bơi lặn và phá thuyền địch",
         "C": "gắn với truyền thuyết trả gươm",
-        "D": "là nhân vật/địa danh gắn với dời đô từ Hoa Lư ra Thăng Long"
+        "D": "dời đô từ Hoa Lư ra Thăng Long"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Hồ Hoàn Kiếm – Lê Lợi; gắn với truyền thuyết trả gươm."
@@ -11725,11 +11725,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_464",
-      "question": "Trong mạch chuyện lịch sử dân tộc, nỏ thần gắn liền với nội dung nào?",
+      "question": "Nỏ thần gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với đỗ trạng nguyên khi tuổi đời còn rất trẻ",
-        "B": "là nhân vật/địa danh gắn với nổi tiếng với tài bơi lặn và phá thuyền địch",
-        "C": "là nhân vật/địa danh gắn với dời đô từ Hoa Lư ra Thăng Long",
+        "A": "đỗ trạng nguyên khi tuổi đời còn rất trẻ",
+        "B": "nổi tiếng với tài bơi lặn và phá thuyền địch",
+        "C": "dời đô từ Hoa Lư ra Thăng Long",
         "D": "gắn với nhân vật thần Kim Quy"
       },
       "answer": "D",
@@ -11789,11 +11789,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_468",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Lê Hoàn gắn liền với nội dung nào?",
+      "question": "Lê Hoàn gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với là trung tâm giáo dục lớn thời phong kiến",
-        "B": "là nhân vật/địa danh gắn với đỗ trạng nguyên khi tuổi đời còn rất trẻ",
-        "C": "là nhân vật/địa danh gắn với nổi tiếng với tài bơi lặn và phá thuyền địch",
+        "A": "là trung tâm giáo dục lớn thời phong kiến",
+        "B": "đỗ trạng nguyên khi tuổi đời còn rất trẻ",
+        "C": "nổi tiếng với tài bơi lặn và phá thuyền địch",
         "D": "lãnh đạo kháng chiến chống quân Tống"
       },
       "answer": "D",
@@ -11853,12 +11853,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_472",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Trần Hưng Đạo gắn liền với nội dung nào?",
+      "question": "Trần Hưng Đạo gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với gắn với truyền thuyết trả gươm",
-        "B": "là nhân vật/địa danh gắn với là trung tâm giáo dục lớn thời phong kiến",
+        "A": "gắn với truyền thuyết trả gươm",
+        "B": "là trung tâm giáo dục lớn thời phong kiến",
         "C": "lãnh đạo kháng chiến chống quân Nguyên",
-        "D": "là nhân vật/địa danh gắn với đỗ trạng nguyên khi tuổi đời còn rất trẻ"
+        "D": "đỗ trạng nguyên khi tuổi đời còn rất trẻ"
       },
       "answer": "C",
       "explanation": "Thông tin đúng: Trần Hưng Đạo – trận Bạch Đằng năm 1288; lãnh đạo kháng chiến chống quân Nguyên."
@@ -11920,9 +11920,9 @@
       "question": " Trong mạch chuyện lịch sử dân tộc, Chu Văn An gắn liền với nội dung nào?",
       "options": {
         "A": "được tôn vinh là người thầy mẫu mực",
-        "B": "là nhân vật/địa danh gắn với gắn với nhân vật thần Kim Quy",
-        "C": "là nhân vật/địa danh gắn với là trung tâm giáo dục lớn thời phong kiến",
-        "D": "là nhân vật/địa danh gắn với gắn với truyền thuyết trả gươm"
+        "B": "gắn với nhân vật thần Kim Quy",
+        "C": "là trung tâm giáo dục lớn thời phong kiến",
+        "D": "gắn với truyền thuyết trả gươm"
       },
       "answer": "A",
       "explanation": "Thông tin đúng: Chu Văn An – Quốc Tử Giám; được tôn vinh là người thầy mẫu mực."
@@ -11981,11 +11981,11 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_480",
-      "question": "Trong mạch chuyện lịch sử dân tộc, Nguyễn Bỉnh Khiêm gắn liền với nội dung nào?",
+      "question": "Nguyễn Bỉnh Khiêm gắn liền với nội dung nào?",
       "options": {
-        "A": "là nhân vật/địa danh gắn với lãnh đạo kháng chiến chống quân Tống",
-        "B": "là nhân vật/địa danh gắn với gắn với nhân vật thần Kim Quy",
-        "C": "là nhân vật/địa danh gắn với gắn với truyền thuyết trả gươm",
+        "A": "lãnh đạo kháng chiến chống quân Tống",
+        "B": "gắn với nhân vật thần Kim Quy",
+        "C": "gắn với truyền thuyết trả gươm",
         "D": "là nhà thơ, nhà giáo và nhà tư tưởng"
       },
       "answer": "D",
@@ -12045,12 +12045,12 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_484",
-      "question": "Trong mạch chuyện lịch sử dân tộc, sông Như Nguyệt gắn liền với nội dung nào?",
+      "question": "Sông Như Nguyệt gắn liền với nội dung nào?",
       "options": {
         "A": "gắn với phòng tuyến chống quân Tống",
-        "B": "là nhân vật/địa danh gắn với lãnh đạo kháng chiến chống quân Tống",
-        "C": "là nhân vật/địa danh gắn với lãnh đạo kháng chiến chống quân Nguyên",
-        "D": "là nhân vật/địa danh gắn với gắn với nhân vật thần Kim Quy"
+        "B": "lãnh đạo kháng chiến chống quân Tống",
+        "C": "lãnh đạo kháng chiến chống quân Nguyên",
+        "D": "gắn với nhân vật thần Kim Quy"
       },
       "answer": "A",
       "explanation": "Thông tin đúng: sông Như Nguyệt – sông Cầu; gắn với phòng tuyến chống quân Tống."
@@ -30081,6 +30081,630 @@
       },
       "answer": "D",
       "explanation": "Các tên phố Hàng Thùng, Hàng Tre, Hàng Giấy, Hàng Da thuộc khu phố cổ Hà Nội."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_924",
+      "question": "Đọc câu “Dưới ánh trăng dịu dàng, dòng sông lặng lẽ ôm lấy xóm làng đang say ngủ”. Từ “ôm” trong câu mang ý nghĩa gì?",
+      "options": {
+        "A": "Nghĩa chuyển, gợi sự bao bọc",
+        "B": "Nghĩa gốc, chỉ động tác bằng tay",
+        "C": "Nghĩa chuyển, chỉ sự vội vã",
+        "D": "Nghĩa gốc, chỉ việc cầm nắm"
+      },
+      "answer": "A",
+      "explanation": "“Ôm” dùng theo nghĩa chuyển để miêu tả dòng sông uốn quanh, bao bọc xóm làng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_925",
+      "question": "Xác định chức vụ của bộ phận in đậm trong câu: “**Nhờ sự kiên trì luyện tập**, Minh đã tiến bộ vượt bậc.”",
+      "options": {
+        "A": "Trạng ngữ chỉ nguyên nhân",
+        "B": "Trạng ngữ chỉ nơi chốn",
+        "C": "Chủ ngữ của câu",
+        "D": "Vị ngữ của câu"
+      },
+      "answer": "A",
+      "explanation": "Cụm từ mở đầu bằng “Nhờ...” trả lời cho câu hỏi “Vì sao?” nên là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_926",
+      "question": "Trong các câu sau, câu nào có từ “đường” là từ đồng âm khác nghĩa với “con đường”?",
+      "options": {
+        "A": "Đường trong bát chè rất ngọt.",
+        "B": "Đường về quê ngoại thật rợp bóng mát.",
+        "C": "Em đi trên con đường quen thuộc.",
+        "D": "Đoạn đường trước cổng trường rất sạch sẽ."
+      },
+      "answer": "A",
+      "explanation": "“Đường” (gia vị ngọt) đồng âm khác nghĩa với “đường” (lối đi)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_927",
+      "question": "Dòng nào vừa sử dụng biện pháp nhân hóa vừa sử dụng biện pháp so sánh?",
+      "options": {
+        "A": "Những chú chim hót líu lo trên cành.",
+        "B": "Chị trăng mỉm cười như một người bạn hiền.",
+        "C": "Cánh đồng lúa chín vàng óng ả.",
+        "D": "Ông mặt trời thức dậy từ sáng sớm."
+      },
+      "answer": "B",
+      "explanation": "Câu kết hợp nhân hóa (“Chị trăng mỉm cười”) và so sánh (“như một người bạn hiền”)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_928",
+      "question": "Để khen ngợi bạn nhỏ thông minh, ham học hỏi và biết vận dụng kiến thức sâu rộng, ta dùng thành ngữ nào?",
+      "options": {
+        "A": "Học một biết mười",
+        "B": "Đẽo cày giữa đường",
+        "C": "Ăn cháo đá bát",
+        "D": "Bắt cá hai tay"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ “Học một biết mười” nói về người học nhanh, hiểu sâu rộng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_929",
+      "question": "Trong các câu dưới đây, câu nào có trạng ngữ chỉ nguyên nhân?",
+      "options": {
+        "A": "Vì chăm chỉ, Lan đạt kết quả cao.",
+        "B": "Lan là học sinh lớp Bốn.",
+        "C": "Đàn chim đang bay về tổ.",
+        "D": "Cây phượng nở hoa đỏ rực."
+      },
+      "answer": "A",
+      "explanation": "“Vì chăm chỉ” là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_930",
+      "question": "Chọn dòng viết đúng chính tả cả ba từ.",
+      "options": {
+        "A": "Trung sức, trung thành, chở che",
+        "B": "Chung sức, trung thành, chở che",
+        "C": "Chung sức, chung thành, chở che",
+        "D": "Chung sức, trung thành, trở che"
+      },
+      "answer": "B",
+      "explanation": "Các từ viết đúng là: chung sức, trung thành, chở che."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_931",
+      "question": "Nhận xét nào đúng về câu “Mặc dù trời đã tối nhưng các bạn vẫn miệt mài đọc sách”?",
+      "options": {
+        "A": "Hai vế câu thể hiện quan hệ tương phản.",
+        "B": "Hai vế câu thể hiện quan hệ nguyên nhân – kết quả.",
+        "C": "Hai vế câu thể hiện quan hệ giả thiết.",
+        "D": "Câu chỉ có một vế đơn giản."
+      },
+      "answer": "A",
+      "explanation": "Cặp quan hệ từ “Mặc dù… nhưng…” nối hai vế có ý nghĩa tương phản nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_932",
+      "question": "Đọc đoạn văn: “Ông Hai thường ngồi bên hiên nhà mỗi buổi chiều. Ông kể cho lũ trẻ nghe chuyện làng xưa, chuyện những mùa lúa chín vàng. Lũ trẻ chăm chú lắng nghe, còn ông thì ánh mắt ánh lên niềm vui.” Đoạn văn thể hiện nét đẹp nào của ông Hai?",
+      "options": {
+        "A": "Ông yêu quý quê hương và thích chia sẻ kỉ niệm với trẻ nhỏ.",
+        "B": "Ông thích đi du lịch đến nhiều nơi xa lạ.",
+        "C": "Ông thường nghiêm khắc nhắc nhở lũ trẻ.",
+        "D": "Ông ít khi ra khỏi nhà vào buổi chiều."
+      },
+      "answer": "A",
+      "explanation": "Ông Hai luôn vui vẻ kể chuyện làng xưa cho lũ trẻ, thể hiện tình yêu quê và sự gần gũi với trẻ nhỏ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_933",
+      "question": "Trong đoạn văn tả khu vườn sau cơn mưa (“Cơn mưa đi qua, khu vườn như được khoác chiếc áo mới...”), hình ảnh nào cho thấy khu vườn trở nên tươi tắn, sinh động?",
+      "options": {
+        "A": "Lá cây xanh mướt, giọt nước lấp lánh và đàn bướm bay giữa khóm hoa.",
+        "B": "Những đám mây đen kéo đến kín bầu trời.",
+        "C": "Tiếng sấm rền vang khắp khu vườn.",
+        "D": "Cây cối rụng hết lá sau cơn mưa lớn."
+      },
+      "answer": "A",
+      "explanation": "Sau mưa, khu vườn tươi mới với lá xanh mướt, giọt nước lấp lánh và đàn bướm bay lượn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_934",
+      "question": "Từ hành động của bác bảo vệ trong đoạn văn (“Sáng nào, bác bảo vệ cũng mở cổng trường từ rất sớm. Hôm ấy trời mưa, bác vẫn đứng bên cổng, nhắc từng học sinh đi chậm...”), em rút ra nhận xét gì?",
+      "options": {
+        "A": "Bác làm việc có trách nhiệm và quan tâm học sinh.",
+        "B": "Bác chỉ chú ý đến việc đóng mở cổng trường.",
+        "C": "Bác ngại đứng ngoài trời khi có mưa.",
+        "D": "Bác làm việc vội vàng cho xong chuyện."
+      },
+      "answer": "A",
+      "explanation": "Bác bảo vệ tận tụy với công việc và luôn lo lắng cho sự an toàn của học sinh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_935",
+      "question": "Xác định bộ phận trạng ngữ trong câu: “Trên mái ngói cũ, những giọt mưa tí tách rơi xuống sân.”",
+      "options": {
+        "A": "Trên mái ngói cũ",
+        "B": "Những giọt mưa tí tách",
+        "C": "Rơi xuống sân",
+        "D": "Những giọt mưa"
+      },
+      "answer": "A",
+      "explanation": "“Trên mái ngói cũ” đứng đầu câu, ngăn cách bằng dấu phẩy và chỉ địa điểm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_936",
+      "question": "Từ “sửa” trong câu “Bố em thường sửa lại những chiếc ghế gãy cho nhà văn hóa” là từ loại gì?",
+      "options": {
+        "A": "Động từ",
+        "B": "Danh từ",
+        "C": "Tính từ",
+        "D": "Đại từ"
+      },
+      "answer": "A",
+      "explanation": "“Sửa” biểu thị hoạt động của con người nên thuộc nhóm động từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_937",
+      "question": "Xét câu: “Vì con đường ngập nước, chúng em đến trường muộn hơn thường lệ.” Bộ phận “chúng em” giữ chức vụ gì?",
+      "options": {
+        "A": "Chủ ngữ của câu",
+        "B": "Trạng ngữ chỉ nguyên nhân",
+        "C": "Vị ngữ của câu",
+        "D": "Trạng ngữ chỉ thời gian"
+      },
+      "answer": "A",
+      "explanation": "“Chúng em” trả lời cho câu hỏi “Ai?” nên là chủ ngữ của câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_938",
+      "question": "Xác định từ loại của từ “vàng” trong câu: “Những cánh đồng lúa chín vàng trải dài đến tận chân trời.”",
+      "options": {
+        "A": "Tính từ",
+        "B": "Động từ",
+        "C": "Danh từ",
+        "D": "Đại từ"
+      },
+      "answer": "A",
+      "explanation": "“Vàng” miêu tả đặc điểm màu sắc nên là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_939",
+      "question": "Khi cả nhóm bạn cùng chung sức hỗ trợ một thành viên giải quyết bài tập khó, thành ngữ nào diễn tả đúng nhất tinh thần đó?",
+      "options": {
+        "A": "Kề vai sát cánh",
+        "B": "Đánh trống bỏ dùi",
+        "C": "Cháy nhà ra mặt chuột",
+        "D": "Vắt cổ chày ra nước"
+      },
+      "answer": "A",
+      "explanation": "“Kề vai sát cánh” nói về sự đồng lòng, gắn bó giúp đỡ lẫn nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_940",
+      "question": "Câu văn “Mặt hồ im lìm như tấm gương khổng lồ giữa núi rừng” sử dụng biện pháp nghệ thuật nào?",
+      "options": {
+        "A": "So sánh",
+        "B": "Nhân hóa",
+        "C": "Điệp từ",
+        "D": "Ẩn dụ"
+      },
+      "answer": "A",
+      "explanation": "Biện pháp so sánh được thể hiện rõ qua từ “như” nối hai sự vật có nét tương đồng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_941",
+      "question": "Nhận xét nào đúng về cặp quan hệ từ “Tuy… nhưng…” trong câu “Tuy trời trở lạnh nhưng đàn chim vẫn bay về tổ”?",
+      "options": {
+        "A": "Biểu thị quan hệ tương phản.",
+        "B": "Biểu thị quan hệ nguyên nhân – kết quả.",
+        "C": "Biểu thị quan hệ giả thiết – kết quả.",
+        "D": "Biểu thị quan hệ mục đích."
+      },
+      "answer": "A",
+      "explanation": "“Tuy… nhưng…” luôn dùng để biểu thị quan hệ tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_942",
+      "question": "Đọc câu chuyện về An tự làm tấm thiệp sinh nhật tặng bà dưới sự hướng dẫn của chị gái. Điều gì khiến An nâng niu tấm thiệp hơn mọi món quà khác?",
+      "options": {
+        "A": "Vì An đã tự cố gắng làm bằng sự hướng dẫn của chị.",
+        "B": "Vì bà không thích những món quà mua sẵn.",
+        "C": "Vì bạn bè khen tấm thiệp rất đẹp.",
+        "D": "Vì chị gái đã cắt dán giúp An mọi chi tiết."
+      },
+      "answer": "A",
+      "explanation": "Giá trị của tấm thiệp nằm ở công sức tự làm và tình cảm An gửi gắm vào đó."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_943",
+      "question": "Qua những hành động như quét sạch lối đi chung và đặt chiếc áo mưa nhỏ cho người qua đường, nhân vật người bà hiện lên là người như thế nào?",
+      "options": {
+        "A": "Bà sống chu đáo, biết quan tâm cộng đồng.",
+        "B": "Bà nghiêm khắc và ít nói.",
+        "C": "Bà chỉ quan tâm đến con cháu trong nhà.",
+        "D": "Bà thích sự ồn ào nơi đầu ngõ."
+      },
+      "answer": "A",
+      "explanation": "Bà không chỉ thương con cháu mà còn âm thầm giúp đỡ mọi người xung quanh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_944",
+      "question": "Xác định chủ ngữ của câu: “Những hàng phượng già bên sân trường đã thay chiếc áo xanh bằng màu lá đỏ.”",
+      "options": {
+        "A": "Những hàng phượng già bên sân trường",
+        "B": "Bên sân trường",
+        "C": "Chiếc áo xanh",
+        "D": "Màu lá đỏ"
+      },
+      "answer": "A",
+      "explanation": "Chủ ngữ là “Những hàng phượng già bên sân trường”; vị ngữ là “đã thay chiếc áo xanh bằng màu lá đỏ”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_945",
+      "question": "Từ “đường” trong câu “Sau cơn mưa, con đường làng trở nên sạch sẽ và thoáng đãng” là từ loại gì?",
+      "options": {
+        "A": "Danh từ",
+        "B": "Tính từ",
+        "C": "Động từ",
+        "D": "Đại từ"
+      },
+      "answer": "A",
+      "explanation": "“Đường” là danh từ chỉ sự vật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_946",
+      "question": "Chọn dòng viết đúng chính tả cả ba từ.",
+      "options": {
+        "A": "Chín chắn – trau chuốt – dồi dào",
+        "B": "Chín chắn – chau chuốt – dồi dào",
+        "C": "Chín chắn – trau chuốt – rồi rào",
+        "D": "Chín trắn – trau chuốt – dồi dào"
+      },
+      "answer": "A",
+      "explanation": "Các từ viết đúng là: chín chắn, trau chuốt, dồi dào."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_947",
+      "question": "Để nhắc nhở người hay trì hoãn công việc, đợi đến sát lúc cần mới vội vã thực hiện, ta dùng thành ngữ nào?",
+      "options": {
+        "A": "Nước đến chân mới nhảy",
+        "B": "Kề vai sát cánh",
+        "C": "Chậm mà chắc",
+        "D": "Mưa dầm thấm lâu"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ “Nước đến chân mới nhảy” chỉ việc bị động, sát hạn mới làm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_948",
+      "question": "Dòng nào dưới đây có sử dụng biện pháp ẩn dụ?",
+      "options": {
+        "A": "Tuổi thơ em là cánh diều no gió.",
+        "B": "Cánh diều bay cao trên bầu trời.",
+        "C": "Bạn Lan hát rất hay.",
+        "D": "Ngoài sân, lá bàng rơi lác đác."
+      },
+      "answer": "A",
+      "explanation": "Câu gọi “tuổi thơ” bằng hình ảnh giàu sức gợi “cánh diều no gió” là phép ẩn dụ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_949",
+      "question": "Xét câu: “Mỗi khi tiếng trống trường vang lên, học sinh nhanh chóng xếp hàng và thầy cô bước ra sân.” Trong vế sau từ “và”, bộ phận “thầy cô” giữ chức vụ gì?",
+      "options": {
+        "A": "Chủ ngữ của một vế câu",
+        "B": "Trạng ngữ chỉ thời gian",
+        "C": "Vị ngữ của câu",
+        "D": "Quan hệ từ"
+      },
+      "answer": "A",
+      "explanation": "“Thầy cô” là chủ ngữ của vế câu “thầy cô bước ra sân”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_950",
+      "question": "Câu nào dưới đây có từ “chân” được dùng theo nghĩa chuyển?",
+      "options": {
+        "A": "Chiếc bàn có bốn chân gỗ chắc chắn.",
+        "B": "Bác nông dân rửa chân sau khi làm đồng.",
+        "C": "Chân của chú chó nhỏ bị trầy nhẹ.",
+        "D": "Em đi tất ấm để giữ ấm đôi chân."
+      },
+      "answer": "A",
+      "explanation": "“Chân bàn” chỉ bộ phận nâng đỡ của đồ vật, là nghĩa chuyển của từ “chân”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_951",
+      "question": "Cặp quan hệ từ “Không những… mà còn…” trong câu “Không những Mai đọc sách chăm chỉ mà bạn ấy còn thường xuyên ghi lại những điều thú vị” thể hiện mối quan hệ nào?",
+      "options": {
+        "A": "Quan hệ tăng tiến",
+        "B": "Quan hệ tương phản",
+        "C": "Quan hệ nguyên nhân – kết quả",
+        "D": "Quan hệ giả thiết"
+      },
+      "answer": "A",
+      "explanation": "“Không những… mà còn…” dùng để nối hai vế câu có quan hệ tăng tiến."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_952",
+      "question": "Nhận xét nào đúng về từ “ríu rít” trong câu “Tiếng chim ríu rít gọi bình minh”?",
+      "options": {
+        "A": "Là tính từ miêu tả đặc điểm âm thanh.",
+        "B": "Là danh từ gọi tên loài chim.",
+        "C": "Là danh từ gọi tên âm thanh.",
+        "D": "Là quan hệ từ nối các vế câu."
+      },
+      "answer": "A",
+      "explanation": "“Ríu rít” là tính từ miêu tả tính chất âm thanh vui tai, liên tiếp, không phải danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_953",
+      "question": "Qua câu chuyện Huy tự giác tưới thêm luống rau cuối vườn dù đã hoàn thành phần việc của mình, phẩm chất nổi bật nhất của Huy là gì?",
+      "options": {
+        "A": "Huy có tinh thần trách nhiệm và biết chủ động.",
+        "B": "Huy thích làm việc một mình nơi cuối vườn.",
+        "C": "Huy hay làm thay công việc của bạn khác.",
+        "D": "Huy không thích nghỉ ngơi sau giờ lao động."
+      },
+      "answer": "A",
+      "explanation": "Hành động lặng lẽ giúp đỡ việc chung thể hiện tinh thần trách nhiệm và tính chủ động đáng khen."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_954",
+      "question": "Trong câu “Nếu những người thợ không kiên trì sửa chữa, cây cầu cũ đã chẳng thể nối hai bờ sông”, bộ phận “Nếu những người thợ không kiên trì sửa chữa” là gì?",
+      "options": {
+        "A": "Trạng ngữ chỉ điều kiện",
+        "B": "Trạng ngữ chỉ nơi chốn",
+        "C": "Chủ ngữ chính",
+        "D": "Trạng ngữ chỉ thời gian"
+      },
+      "answer": "A",
+      "explanation": "“Nếu...” là dấu hiệu của trạng ngữ chỉ điều kiện (giả thiết)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_955",
+      "question": "Từ “hi vọng” trong câu “Dù thất bại lần đầu, cô bé vẫn nuôi hi vọng chinh phục cuộc thi” thuộc từ loại nào?",
+      "options": {
+        "A": "Danh từ",
+        "B": "Động từ",
+        "C": "Tính từ",
+        "D": "Đại từ"
+      },
+      "answer": "A",
+      "explanation": "“Hi vọng” ở đây là danh từ (khác với động từ trong “em hi vọng…”)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_956",
+      "question": "Dòng nào viết đúng chính tả toàn bộ các từ?",
+      "options": {
+        "A": "Ngoằn ngoèo – nghuệch ngoạc – ngoan ngoãn",
+        "B": "Ngoằn ngoèo – nguệch ngoạc – ngoan ngoãn",
+        "C": "Ngoằn ngoèo – nguệch ngoạc – ngoan ngoản",
+        "D": "Ngoằng ngoèo – nguệch ngoạc – ngoan ngoãn"
+      },
+      "answer": "B",
+      "explanation": "Các từ đúng chính tả là: ngoằn ngoèo, nguệch ngoạc, ngoan ngoãn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_957",
+      "question": "Để phê phán người hay né tránh sự thật, không dám đối diện với thiếu sót của mình, ta dùng thành ngữ nào?",
+      "options": {
+        "A": "Đánh trống lảng",
+        "B": "Kề vai sát cánh",
+        "C": "Học một biết mười",
+        "D": "Chịu thương chịu khó"
+      },
+      "answer": "A",
+      "explanation": "“Đánh trống lảng” diễn tả hành động lảng tránh, không đi thẳng vào khuyết điểm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_958",
+      "question": "Trong các câu sau, câu nào có sử dụng biện pháp nói quá?",
+      "options": {
+        "A": "Bạn ấy chờ lâu đến mức hóa thành pho tượng.",
+        "B": "Mặt trời lặn dần sau dãy núi.",
+        "C": "Gió thổi nhè nhẹ qua hàng tre.",
+        "D": "Em đi học từ sáng sớm."
+      },
+      "answer": "A",
+      "explanation": "Câu phóng đại việc chờ lâu thành “hóa thành pho tượng” để nhấn mạnh cảm giác sốt ruột."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_959",
+      "question": "Xét câu: “Khi tiếng ve bắt đầu ngân, những chùm phượng đỏ rực nở đầy sân và lũ học trò háo hức đón hè.” Bộ phận “lũ học trò” giữ chức vụ gì?",
+      "options": {
+        "A": "Chủ ngữ của vế câu cuối",
+        "B": "Trạng ngữ chỉ thời gian",
+        "C": "Vị ngữ của câu",
+        "D": "Trạng ngữ chỉ nguyên nhân"
+      },
+      "answer": "A",
+      "explanation": "“Lũ học trò” là chủ ngữ của vế câu “lũ học trò háo hức đón hè”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_960",
+      "question": "Câu nào có từ “mầm” mang nghĩa chuyển?",
+      "options": {
+        "A": "Cô giáo nhận ra mầm tài năng trong cậu học trò nhỏ.",
+        "B": "Mầm tre mọc lên từ đất ẩm.",
+        "C": "Bé tưới nước cho những mầm rau mới nhú.",
+        "D": "Trên cành cây có nhiều mầm lá non."
+      },
+      "answer": "A",
+      "explanation": "“Mầm tài năng” dùng “mầm” theo nghĩa chuyển, chỉ khả năng tiềm ẩn mới chớm nở."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_961",
+      "question": "Cặp quan hệ từ “Vì… nên…” trong câu “Vì trời mưa lớn nên trận đấu phải hoãn lại” nối hai vế theo quan hệ nào?",
+      "options": {
+        "A": "Nguyên nhân – kết quả",
+        "B": "Tương phản",
+        "C": "Tăng tiến",
+        "D": "Giả thiết"
+      },
+      "answer": "A",
+      "explanation": "“Vì trời mưa lớn” là nguyên nhân, “trận đấu phải hoãn lại” là kết quả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "questionId": "k4_c2_tn_962",
+      "question": "Nhận xét nào đúng về từ “dõi theo” trong câu “Những ánh mắt trẻ thơ dõi theo cánh diều”?",
+      "options": {
+        "A": "Là động từ chỉ hoạt động nhìn theo.",
+        "B": "Là tính từ diễn tả trạng thái.",
+        "C": "Là danh từ chỉ sự vật.",
+        "D": "Là đại từ xưng hô."
+      },
+      "answer": "A",
+      "explanation": "“Dõi theo” biểu thị hành động hướng mắt theo một vật chuyển động nên là động từ."
     }
   ]
 }

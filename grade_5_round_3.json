@@ -4,11 +4,11 @@
   "level": "CAP_3_VONG_PHUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 745,
+  "totalQuestions": 795,
   "typeDistribution": {
     "NOI": 75,
     "CHON": 16,
-    "TN": 519,
+    "TN": 569,
     "DT": 103,
     "SX": 32
   },
@@ -12541,6 +12541,806 @@
       ],
       "answer": "Chúng em cùng nhau chăm sóc vườn rau xanh.",
       "explanation": "Câu hoàn chỉnh: “Chúng em chăm sóc vườn rau xanh.”"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0611",
+      "question": "Đọc đoạn văn: “Trong giờ ra chơi, thấy vòi nước ở cuối sân vẫn chảy, dù không phải lượt trực nhật của mình, Mai liền khóa vòi rồi báo với bác bảo vệ.” Nhận xét nào phù hợp nhất về Mai?",
+      "options": {
+        "A": "Mai hay để ý lỗi của các bạn trực nhật.",
+        "B": "Mai chỉ làm việc khi có người nhắc nhở.",
+        "C": "Mai có ý thức tiết kiệm và trách nhiệm với việc chung.",
+        "D": "Mai muốn được cô giáo tuyên dương."
+      },
+      "answer": "C",
+      "explanation": "Mai chủ động xử lí sự cố nước chảy lãng phí vì lợi ích chung của trường."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0612",
+      "question": "Trong câu “Nhờ sự phối hợp nhịp nhàng của các bạn, tiết mục văn nghệ đạt giải Nhất”, bộ phận “Nhờ sự phối hợp nhịp nhàng của các bạn” giữ chức vụ gì?",
+      "options": {
+        "A": "Chủ ngữ",
+        "B": "Trạng ngữ chỉ nguyên nhân",
+        "C": "Trạng ngữ chỉ phương tiện",
+        "D": "Vị ngữ"
+      },
+      "answer": "B",
+      "explanation": "Bộ phận này nêu nguyên nhân giúp tiết mục đạt giải Nhất, là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0613",
+      "question": "Trong câu “Lời động viên của thầy là động lực giúp cả lớp vượt qua kì thi”, từ “động lực” là từ loại gì?",
+      "options": {
+        "A": "Tính từ",
+        "B": "Động từ",
+        "C": "Danh từ",
+        "D": "Số từ"
+      },
+      "answer": "C",
+      "explanation": "“Động lực” gọi tên khái niệm tinh thần nên thuộc nhóm danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0614",
+      "question": "Dòng nào dưới đây không có từ viết sai chính tả?",
+      "options": {
+        "A": "Sơ xuất – suất sắc – xum xuê",
+        "B": "Sơ suất – xuất sắc – sum suê",
+        "C": "Sơ suất – suất sắc – xum xuê",
+        "D": "Sơ xuất – xuất sắc – sum suê"
+      },
+      "answer": "B",
+      "explanation": "Cả ba từ “sơ suất”, “xuất sắc”, “sum suê” đều đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0615",
+      "question": "Để động viên một bạn không bỏ cuộc khi luyện tập một kĩ năng khó, câu nào phù hợp nhất?",
+      "options": {
+        "A": "Nước đến chân mới nhảy",
+        "B": "Ăn quả nhớ kẻ trồng cây",
+        "C": "Có công mài sắt, có ngày nên kim",
+        "D": "Đứng núi này trông núi nọ"
+      },
+      "answer": "C",
+      "explanation": "Câu tục ngữ khuyên cứ kiên trì rèn luyện thì việc khó cũng thành công."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0616",
+      "question": "Trong các câu sau, câu nào dùng phép so sánh?",
+      "options": {
+        "A": "Ngọn đèn thức suốt đêm thâu.",
+        "B": "Dòng sông uốn lượn mềm mại như dải lụa đào.",
+        "C": "Tiếng chim hót ríu rít trong vòm lá.",
+        "D": "Những bông hoa cúc khoe sắc vàng."
+      },
+      "answer": "B",
+      "explanation": "Dòng sông được so sánh với “dải lụa đào” qua từ “như”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0617",
+      "question": "Xét câu: “Vào buổi sớm, khi sương còn phủ kín cánh đồng, những bác nông dân đã ra đồng làm việc.” Nhận xét nào đúng?",
+      "options": {
+        "A": "“Cánh đồng” là chủ ngữ của câu chính.",
+        "B": "“Vào buổi sớm” là trạng ngữ chỉ thời gian; “những bác nông dân” là chủ ngữ.",
+        "C": "Câu không có bộ phận vị ngữ.",
+        "D": "“Ra đồng” là trạng ngữ chỉ nơi chốn."
+      },
+      "answer": "B",
+      "explanation": "Câu có trạng ngữ chỉ thời gian, chủ ngữ “những bác nông dân” và vị ngữ “đã ra đồng làm việc”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0618",
+      "question": "Nhận xét nào đúng về nghĩa của từ “hạt mầm” trong câu “Cô giáo đã gieo vào lòng chúng em những hạt mầm yêu thương”?",
+      "options": {
+        "A": "Dùng theo nghĩa gốc chỉ hạt giống",
+        "B": "Dùng theo nghĩa chuyển chỉ vật dụng học tập",
+        "C": "Dùng theo nghĩa chuyển chỉ những điều tốt đẹp được khơi gợi và nuôi dưỡng",
+        "D": "Dùng theo nghĩa gốc chỉ cây non"
+      },
+      "answer": "C",
+      "explanation": "Đây là nghĩa chuyển giàu hình ảnh của từ “hạt mầm”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0619",
+      "question": "Xét câu ghép: “Trời vừa hửng sáng, những người đi chợ đã tấp nập trên đường.” Cách nối hai vế câu ở đây là gì?",
+      "options": {
+        "A": "Nối bằng cặp quan hệ từ hô ứng",
+        "B": "Nối bằng quan hệ từ “và”",
+        "C": "Nối trực tiếp bằng dấu phẩy",
+        "D": "Nối bằng dấu chấm phẩy"
+      },
+      "answer": "C",
+      "explanation": "Giữa hai vế câu ghép không dùng quan hệ từ mà nối trực tiếp bằng dấu phẩy."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0620",
+      "question": "Đọc đoạn văn kể về việc Linh lau khô ghế đá cho bà cụ ngồi sau cơn mưa. Phẩm chất đáng quý nhất của Linh là gì?",
+      "options": {
+        "A": "Chăm chỉ làm việc nhà",
+        "B": "Giữ gìn vệ sinh sân trường",
+        "C": "Quan sát tinh tế và biết quan tâm người khác",
+        "D": "Nhanh nhẹn khi trời sắp mưa"
+      },
+      "answer": "C",
+      "explanation": "Linh nhận ra sự bất tiện của bà cụ và chủ động giúp đỡ một cách lịch sự, chu đáo."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0621",
+      "question": "Xác định từ loại của từ “quyết tâm” trong câu: “Đội bóng của trường quyết tâm giành chiến thắng ở trận chung kết.”",
+      "options": {
+        "A": "Tính từ",
+        "B": "Danh từ",
+        "C": "Động từ",
+        "D": "Số từ"
+      },
+      "answer": "C",
+      "explanation": "“Quyết tâm” kết hợp với “giành chiến thắng” biểu thị động thái ý chí, giữ vai trò động từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0622",
+      "question": "Dòng nào không mắc lỗi chính tả?",
+      "options": {
+        "A": "Dành dụm – dành giật – rành mạch",
+        "B": "Giành dụm – dành giật – dành mạch",
+        "C": "Dành dụm – giành giật – rành mạch",
+        "D": "Giành dụm – giành giật – dành mạch"
+      },
+      "answer": "C",
+      "explanation": "“Dành dụm – giành giật – rành mạch” là phương án đúng hoàn toàn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0623",
+      "question": "Thành ngữ nào mang ý nghĩa mọi người gắn bó, cùng nhau gánh vác công việc khó khăn?",
+      "options": {
+        "A": "Cháy nhà ra mặt chuột",
+        "B": "Vắt cổ chày ra nước",
+        "C": "Chung lưng đấu cật",
+        "D": "Chậm như rùa"
+      },
+      "answer": "C",
+      "explanation": "“Chung lưng đấu cật” nói về sự hợp lực, sát cánh bên nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0624",
+      "question": "Biện pháp tu từ nào giúp dòng sông trở nên gần gũi, có tình cảm trong câu “Dòng sông quê hương dang rộng vòng tay ôm lấy xóm nhỏ”?",
+      "options": {
+        "A": "Điệp từ",
+        "B": "So sánh",
+        "C": "Nhân hóa",
+        "D": "Nói quá"
+      },
+      "answer": "C",
+      "explanation": "Nhờ phép nhân hóa, dòng sông hiện lên như người mẹ hiền ôm ấp xóm làng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0625",
+      "question": "Chọn câu KHÔNG biểu thị quan hệ tương phản.",
+      "options": {
+        "A": "Tuy trời mưa nhưng trận đấu vẫn diễn ra.",
+        "B": "Mặc dù đường xa nhưng các bạn vẫn đến đúng giờ.",
+        "C": "Vì chăm chỉ nên Hà tiến bộ rõ rệt.",
+        "D": "Dù khó khăn nhưng cả đội vẫn quyết tâm."
+      },
+      "answer": "C",
+      "explanation": "“Vì… nên…” biểu thị quan hệ nguyên nhân – kết quả, không phải tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0626",
+      "question": "Bộ phận nào giữ chức vụ vị ngữ trong câu “Những cánh chim nhỏ chao liệng trên nền trời xanh thẳm”?",
+      "options": {
+        "A": "Những cánh chim nhỏ",
+        "B": "Nền trời xanh thẳm",
+        "C": "Chao liệng trên nền trời xanh thẳm",
+        "D": "Cánh chim nhỏ chao liệng"
+      },
+      "answer": "C",
+      "explanation": "Cụm động từ “chao liệng trên nền trời xanh thẳm” là vị ngữ của câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0627",
+      "question": "Chọn câu có từ “mũi” KHÔNG mang nghĩa gốc (bộ phận cơ thể).",
+      "options": {
+        "A": "Em bị muỗi đốt ở mũi.",
+        "B": "Chú mèo có chiếc mũi màu hồng.",
+        "C": "Chiếc thuyền hướng mũi ra khơi.",
+        "D": "Bạn nhỏ rửa sạch mũi sau khi chơi."
+      },
+      "answer": "C",
+      "explanation": "“Mũi thuyền” là nghĩa chuyển, chỉ phần đầu của chiếc thuyền."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0628",
+      "question": "Trong câu “Con đường làng ngoằn ngoèo uốn lượn qua cánh đồng”, từ nào viết đúng để điền vào chỗ trống thay thế cho cách viết sai?",
+      "options": {
+        "A": "ngoằng nghèo",
+        "B": "ngoằn ngèo",
+        "C": "ngoằn ngoèo",
+        "D": "ngoằn nghèo"
+      },
+      "answer": "C",
+      "explanation": "“Ngoằn ngoèo” mới là từ viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0629",
+      "question": "Đọc đoạn văn về Khánh và tấm giấy khen. Chi tiết Khánh kể rằng ông đã giúp em luyện đọc mỗi tối cho thấy điều gì?",
+      "options": {
+        "A": "Khánh không tự học được nếu thiếu ông.",
+        "B": "Khánh muốn mọi người biết mình học rất giỏi.",
+        "C": "Khánh biết trân trọng sự giúp đỡ và chia sẻ niềm vui với ông.",
+        "D": "Khánh định tặng luôn giấy khen cho ông."
+      },
+      "answer": "C",
+      "explanation": "Khánh hiểu rằng thành tích của mình có sự góp sức của ông và bày tỏ lòng biết ơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0630",
+      "question": "Từ nào trong câu “Cả lớp im lặng lắng nghe lời cô kể” là tính từ?",
+      "options": {
+        "A": "cả lớp",
+        "B": "lắng nghe",
+        "C": "im lặng",
+        "D": "lời cô"
+      },
+      "answer": "C",
+      "explanation": "“Im lặng” là tính từ; “lắng nghe” là động từ; “cả lớp”, “lời cô” là danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0631",
+      "question": "Để khuyên bạn không nên cẩu thả với những lỗi nhỏ khi tính toán hoặc làm việc, ta dùng câu nào?",
+      "options": {
+        "A": "Ở hiền gặp lành",
+        "B": "Tốt gỗ hơn tốt nước sơn",
+        "C": "Sai một li, đi một dặm",
+        "D": "Chậm mà chắc"
+      },
+      "answer": "C",
+      "explanation": "“Sai một li, đi một dặm” nhấn mạnh tầm quan trọng của sự chính xác, cẩn trọng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0632",
+      "question": "Trong các câu sau, câu nào có hình ảnh ẩn dụ?",
+      "options": {
+        "A": "Cơn gió mát thổi qua cánh đồng.",
+        "B": "Bông hoa cúc nở vàng rực.",
+        "C": "Những trang sách mở ra chân trời tri thức.",
+        "D": "Bạn Nam chạy rất nhanh."
+      },
+      "answer": "C",
+      "explanation": "Cách gọi “chân trời tri thức” là phép ẩn dụ giàu sức gợi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0633",
+      "question": "Trong câu “Khi tiếng còi báo hiệu vang lên, các cầu thủ nhanh chóng trở về vị trí và trọng tài quan sát toàn sân.”, nhận xét nào đúng?",
+      "options": {
+        "A": "“Tiếng còi” là chủ ngữ chính của cả câu.",
+        "B": "“Khi tiếng còi báo hiệu vang lên” là trạng ngữ chỉ thời gian; “các cầu thủ” là chủ ngữ vế thứ nhất.",
+        "C": "Câu không có trạng ngữ.",
+        "D": "“Quan sát toàn sân” là chủ ngữ."
+      },
+      "answer": "B",
+      "explanation": "Bộ phận đầu câu chỉ thời điểm, hai vế sau có chủ ngữ lần lượt là “các cầu thủ” và “trọng tài”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0634",
+      "question": "Xác định từ loại của từ “trong trẻo” trong câu: “Giọng hát trong trẻo của bạn nhỏ vang lên giữa sân trường.”",
+      "options": {
+        "A": "Động từ",
+        "B": "Tính từ",
+        "C": "Danh từ",
+        "D": "Số từ"
+      },
+      "answer": "B",
+      "explanation": "“Trong trẻo” miêu tả đặc điểm âm thanh nên là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0635",
+      "question": "Dòng nào dưới đây không có từ sai chính tả?",
+      "options": {
+        "A": "Trân trọng – lộng lẩy – chập chửng",
+        "B": "Chân trọng – lộng lẫy – chập chững",
+        "C": "Trân trọng – lộng lẫy – chập chững",
+        "D": "Chân trọng – lộng lẩy – chập chững"
+      },
+      "answer": "C",
+      "explanation": "Phân biệt đúng tr/ch và dấu hỏi/ngã: trân trọng, lộng lẫy, chập chững."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0636",
+      "question": "Đọc đoạn văn về buổi họp nhóm của Ngọc. Việc đề nghị ghi ra ưu điểm của từng ý tưởng rồi cùng chọn phương án phù hợp nhất thể hiện điều gì?",
+      "options": {
+        "A": "Ngọc không có ý tưởng riêng.",
+        "B": "Ngọc muốn kéo dài thêm cuộc tranh luận.",
+        "C": "Ngọc biết lắng nghe, hợp tác và giải quyết vấn đề.",
+        "D": "Ngọc chỉ ủng hộ ý tưởng của bạn thân."
+      },
+      "answer": "C",
+      "explanation": "Đó là kĩ năng hợp tác và giải quyết vấn đề rất hiệu quả trong làm việc nhóm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0637",
+      "question": "Từ nào điền vào chỗ trống để tạo câu ghép có quan hệ tương phản: “…… đường đèo rất dốc, đoàn xe vẫn băng băng tiến lên.”",
+      "options": {
+        "A": "Vì",
+        "B": "Nếu",
+        "C": "Tuy",
+        "D": "Nhờ"
+      },
+      "answer": "C",
+      "explanation": "“Tuy… vẫn…” biểu thị quan hệ tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0638",
+      "question": "Vì sao nói câu “Cây bàng già dang tay che mát sân trường” có sử dụng phép nhân hóa?",
+      "options": {
+        "A": "Vì câu so sánh cây bàng với mái nhà",
+        "B": "Vì câu lặp lại từ “cây bàng”",
+        "C": "Vì cây bàng được gọi và tả bằng hành động “dang tay” như con người",
+        "D": "Vì câu phóng đại kích thước tán lá"
+      },
+      "answer": "C",
+      "explanation": "Gán hành động của con người (“dang tay”) cho sự vật là phép nhân hóa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0639",
+      "question": "Để khuyên bạn mạnh dạn tham gia các chuyến trải nghiệm để học hỏi thêm nhiều điều hay, ta dùng câu nào?",
+      "options": {
+        "A": "Đứng núi này trông núi nọ",
+        "B": "Cưỡi ngựa xem hoa",
+        "C": "Đi một ngày đàng, học một sàng khôn",
+        "D": "Đánh trống bỏ dùi"
+      },
+      "answer": "C",
+      "explanation": "“Đi một ngày đàng, học một sàng khôn” nói về giá trị của việc đi và học hỏi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0640",
+      "question": "Chọn câu ghép trong các câu sau.",
+      "options": {
+        "A": "Trên bầu trời xanh, những đám mây trắng trôi lững lờ.",
+        "B": "Cơn gió thu thổi nhẹ qua hàng cây ven đường.",
+        "C": "Mặt trời vừa lên, sương sớm đã tan dần.",
+        "D": "Em cùng các bạn đi dạo quanh công viên."
+      },
+      "answer": "C",
+      "explanation": "“Mặt trời vừa lên” (C1–V1) và “sương sớm đã tan dần” (C2–V2) tạo thành câu ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0641",
+      "question": "Nhận xét nào đúng về nghĩa của từ “điểm tựa” trong câu “Bố luôn là điểm tựa vững chắc của gia đình”?",
+      "options": {
+        "A": "Mang nghĩa gốc chỉ đồ vật nâng đỡ",
+        "B": "Mang nghĩa gốc chỉ vị trí đứng",
+        "C": "Mang nghĩa chuyển chỉ người đem lại sự nâng đỡ tinh thần",
+        "D": "Mang nghĩa chuyển chỉ ngôi nhà kiên cố"
+      },
+      "answer": "C",
+      "explanation": "Trong ngữ cảnh gia đình, “điểm tựa” chỉ chỗ dựa tinh thần vững chắc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0642",
+      "question": "Dòng nào không có từ viết sai chính tả?",
+      "options": {
+        "A": "Sát nhập – sắp xếp",
+        "B": "Sáp nhập – xắp xếp",
+        "C": "Sáp nhập – sắp xếp",
+        "D": "Sát nhập – xắp xếp"
+      },
+      "answer": "C",
+      "explanation": "Phân biệt đúng “sáp nhập” (không phải sát nhập) và “sắp xếp”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0643",
+      "question": "Qua hành động nhặt giấy vụn ở con ngõ nhỏ bỏ vào thùng rác, Tuấn thể hiện điều gì đáng khen?",
+      "options": {
+        "A": "Làm việc theo yêu cầu của cô giáo",
+        "B": "Chỉ quan tâm đến việc dọn dẹp nhà cửa",
+        "C": "Có ý thức giữ gìn môi trường chung",
+        "D": "Thích sưu tầm các vật dụng bỏ đi"
+      },
+      "answer": "C",
+      "explanation": "Tuấn tự giác giữ sạch không gian chung dù không ai yêu cầu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0644",
+      "question": "Nhận xét nào đúng về cách dùng từ “bừng sáng” trong câu “Tiếng cười của các bạn làm bừng sáng cả căn phòng”?",
+      "options": {
+        "A": "Dùng theo nghĩa gốc chỉ ánh sáng đèn điện",
+        "B": "Dùng để so sánh âm thanh với màu sắc",
+        "C": "Là cách nói ẩn dụ gợi không khí vui vẻ, rộn ràng",
+        "D": "Là cách nói liệt kê các hoạt động"
+      },
+      "answer": "C",
+      "explanation": "Tiếng cười không phát ra ánh sáng thật mà làm không gian trở nên tươi vui (ẩn dụ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0645",
+      "question": "Trong câu ghép “Mưa đã ngớt nhưng mặt đường vẫn còn trơn”, hai vế câu được nối với nhau bằng gì?",
+      "options": {
+        "A": "Dấu phẩy",
+        "B": "Cặp quan hệ từ “Tuy… nhưng…”",
+        "C": "Quan hệ từ “nhưng”",
+        "D": "Dấu hai chấm"
+      },
+      "answer": "C",
+      "explanation": "Quan hệ từ “nhưng” đứng giữa để nối hai vế câu có ý nghĩa đối lập."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0646",
+      "question": "Từ “mong ước” trong câu “Bạn nhỏ luôn mong ước trở thành kĩ sư” thuộc nhóm từ nào?",
+      "options": {
+        "A": "Tính từ",
+        "B": "Danh từ",
+        "C": "Động từ",
+        "D": "Đại từ"
+      },
+      "answer": "C",
+      "explanation": "“Mong ước” là động từ chỉ trạng thái mong muốn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0647",
+      "question": "Câu nào sau đây mang thông điệp đề cao việc học hỏi liên tục?",
+      "options": {
+        "A": "Thẳng như ruột ngựa",
+        "B": "Học, học nữa, học mãi",
+        "C": "Đầu voi đuôi chuột",
+        "D": "Chậm như rùa"
+      },
+      "answer": "B",
+      "explanation": "“Học, học nữa, học mãi” khuyên mỗi người không tự mãn mà luôn học thêm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0648",
+      "question": "Trong các từ sau, từ nào không mắc lỗi chính tả?",
+      "options": {
+        "A": "dằn vật",
+        "B": "giằn vặt",
+        "C": "dằn vặt",
+        "D": "rằn vật"
+      },
+      "answer": "C",
+      "explanation": "Cách viết đúng là “dằn vặt”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0649",
+      "question": "Đọc đoạn văn về bài thuyết trình của Vy. Phẩm chất đáng quý nhất của Vy là gì?",
+      "options": {
+        "A": "Nói chuyện rất hài hước",
+        "B": "Thích ghi chép mọi thứ",
+        "C": "Cầu tiến, biết tiếp thu góp ý để sửa mình",
+        "D": "Luôn chuẩn bị bài nhanh nhất lớp"
+      },
+      "answer": "C",
+      "explanation": "Vy không tự ái khi bị góp ý mà coi đó là cơ hội để làm tốt hơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0650",
+      "question": "Chọn câu KHÔNG dùng từ “sáng” làm tính từ.",
+      "options": {
+        "A": "Mặt trời sáng rực phía chân trời.",
+        "B": "Bạn Lan có khuôn mặt sáng và nụ cười hiền.",
+        "C": "Sáng mai, lớp em đi tham quan.",
+        "D": "Ngọn đèn tỏa ánh sáng dịu nhẹ trong phòng."
+      },
+      "answer": "C",
+      "explanation": "“Sáng mai” chỉ thời gian buổi sáng (danh từ), không phải tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0651",
+      "question": "Bộ phận “Bằng giọng kể truyền cảm” trong câu “Bằng giọng kể truyền cảm, bà đưa chúng em trở về với những câu chuyện cổ tích” giữ chức vụ gì?",
+      "options": {
+        "A": "Chủ ngữ",
+        "B": "Vị ngữ",
+        "C": "Trạng ngữ",
+        "D": "Quan hệ từ"
+      },
+      "answer": "C",
+      "explanation": "Bộ phận đứng đầu câu, ngăn cách bởi dấu phẩy và nêu cách thức kể là trạng ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0652",
+      "question": "Dòng nào dưới đây dùng phép tu từ nói quá?",
+      "options": {
+        "A": "Cơn mưa làm mát dịu sân trường.",
+        "B": "Hoa phượng nở đỏ rực vào mùa hè.",
+        "C": "Em đã đợi bạn lâu đến cả thế kỉ.",
+        "D": "Tiếng trống trường vang lên giòn giã."
+      },
+      "answer": "C",
+      "explanation": "“Cả thế kỉ” là cách phóng đại thời gian chờ đợi (biện pháp nói quá)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0653",
+      "question": "Cặp quan hệ từ nào điền vào chỗ trống tạo nên câu ghép điều kiện – kết quả: “…… chúng ta biết hợp tác …… công việc sẽ đạt kết quả tốt hơn.”",
+      "options": {
+        "A": "Vì – nên",
+        "B": "Nếu – thì",
+        "C": "Tuy – nhưng",
+        "D": "Nhờ – mà"
+      },
+      "answer": "B",
+      "explanation": "“Nếu – thì” diễn tả điều kiện và kết quả có thể đạt được."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0654",
+      "question": "Vì sao từ “mùa xuân” trong câu “Mùa xuân là mùa cây cối đâm chồi nảy lộc” mang nghĩa gốc?",
+      "options": {
+        "A": "Vì nó chỉ tuổi trẻ của con người",
+        "B": "Vì nó chỉ một ngày lễ hội",
+        "C": "Vì nó chỉ khoảng thời gian một mùa trong năm với đặc trưng cây cối đâm chồi",
+        "D": "Vì nó đứng ở đầu câu"
+      },
+      "answer": "C",
+      "explanation": "Đây là nghĩa ban đầu, trực tiếp chỉ mùa trong năm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0655",
+      "question": "Để khuyên bạn không nên kiêu căng tự phụ khi đạt thành tích cao, câu nào sâu sắc nhất?",
+      "options": {
+        "A": "Chậm như rùa",
+        "B": "Lúa chín cúi đầu",
+        "C": "Nước đến chân mới nhảy",
+        "D": "Thùng rỗng kêu to"
+      },
+      "answer": "B",
+      "explanation": "“Lúa chín cúi đầu” là lời khuyên về đức tính khiêm tốn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0656",
+      "question": "Chọn câu KHÔNG phải là câu ghép.",
+      "options": {
+        "A": "Trời đã về khuya, con phố dần trở nên yên tĩnh.",
+        "B": "Gió thổi mạnh nên cánh cửa sổ khẽ rung lên.",
+        "C": "Những ngọn đèn ven đường tỏa ánh sáng dịu nhẹ.",
+        "D": "Mưa vừa tạnh, cầu vồng đã hiện ra."
+      },
+      "answer": "C",
+      "explanation": "“Những ngọn đèn ven đường tỏa ánh sáng dịu nhẹ” chỉ có 1 cụm C–V nên là câu đơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0657",
+      "question": "Dòng nào dưới đây không có từ viết sai chính tả?",
+      "options": {
+        "A": "Bổ sung – chuyền thống – dũng cảm",
+        "B": "Bổ xung – truyền thống – dủng cảm",
+        "C": "Bổ sung – truyền thống – dũng cảm",
+        "D": "Bổ xung – chuyền thống – dủng cảm"
+      },
+      "answer": "C",
+      "explanation": "Phân biệt đúng s/x, tr/ch và dấu hỏi/ngã: bổ sung, truyền thống, dũng cảm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0658",
+      "question": "Đọc đoạn văn về Minh và An sau cuộc thi vẽ. Vì sao lời động viên của Minh có giá trị với An?",
+      "options": {
+        "A": "Vì Minh nói tranh của An đẹp nhất cuộc thi.",
+        "B": "Vì Minh vẽ hộ An bức tranh mới.",
+        "C": "Vì Minh động viên chân thành và giúp bạn nhận ra hướng tiến bộ.",
+        "D": "Vì Minh hứa sẽ thi cùng An lần sau."
+      },
+      "answer": "C",
+      "explanation": "Minh ghi nhận sự tiến bộ thực tế và cùng bạn tìm cách khắc phục điểm yếu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0659",
+      "question": "Biện pháp tu từ nổi bật trong hình ảnh “cánh cửa” ở câu “Những trang sách là cánh cửa mở ra bao miền đất lạ” là gì?",
+      "options": {
+        "A": "Điệp từ",
+        "B": "Nói quá",
+        "C": "Ẩn dụ",
+        "D": "Nhân hóa"
+      },
+      "answer": "C",
+      "explanation": "Tác giả ẩn dụ trang sách là cánh cửa dẫn tới những chân trời mới."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0660",
+      "question": "Xác định chức vụ ngữ pháp của cụm từ “Vì con đường bị ngập” trong câu “Vì con đường bị ngập, chuyến xe đến trường phải đi chậm hơn.”",
+      "options": {
+        "A": "Trạng ngữ chỉ điều kiện",
+        "B": "Chủ ngữ",
+        "C": "Trạng ngữ chỉ nguyên nhân",
+        "D": "Trạng ngữ chỉ mục đích"
+      },
+      "answer": "C",
+      "explanation": "Cụm từ trả lời câu hỏi “Vì sao?” nên là trạng ngữ chỉ nguyên nhân."
     }
   ]
 }

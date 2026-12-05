@@ -2,9 +2,9 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_1",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 1266,
+  "totalQuestions": 1265,
   "typeDistribution": {
-    "TN": 799,
+    "TN": 798,
     "SX": 178,
     "NOI": 114,
     "CHON": 21,
@@ -6250,23 +6250,6 @@
       "explanation": "Tiếng 'quạt' bắt đầu bằng âm đầu 'qu'.",
       "questionId": "k1_c1_tn_0518",
       "id": 518
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_1",
-      "level": "CAP_1_VONG_LOAI",
-      "type": "TN",
-      "question": "Âm đầu của tiếng 'quýt' là âm nào?",
-      "options": {
-        "A": "b",
-        "B": "d",
-        "C": "qu",
-        "D": "c"
-      },
-      "answer": "C",
-      "explanation": "Tiếng 'quýt' bắt đầu bằng âm đầu 'qu'.",
-      "questionId": "k1_c1_tn_0519",
-      "id": 519
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

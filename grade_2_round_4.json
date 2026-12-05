@@ -2,9 +2,9 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 734,
+  "totalQuestions": 732,
   "typeDistribution": {
-    "TN": 494,
+    "TN": 492,
     "DT": 140,
     "SX": 50,
     "NOI": 50
@@ -4985,23 +4985,6 @@
       "grade": "KHOI_2",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Câu nào dưới đây được viết theo mẫu câu 'Ai thế nào?'?",
-      "answer": "A",
-      "explanation": "Câu 'Bác nông dân thật chăm chỉ và lễ phép.' thuộc mẫu câu 'Ai thế nào?'.",
-      "options": {
-        "A": "Bác nông dân thật chăm chỉ và lễ phép.",
-        "B": "Chú thợ mộc là biểu tượng của mùa hè.",
-        "C": "Đội văn nghệ là món quà của thiên nhiên.",
-        "D": "Cô giáo mải mê thả diều."
-      },
-      "questionId": "k2_c4_tn_0291",
-      "questionNumber": 291
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "question": "Trong câu 'Đàn kiến nhỏ cần cù tha mồi về tổ chuẩn bị cho mùa đông.', từ ngữ nào dưới đây là từ chỉ hoạt động?",
       "answer": "A",
       "explanation": "'tha mồi' là từ chỉ hoạt động của đàn kiến.",
@@ -5013,23 +4996,6 @@
       },
       "questionId": "k2_c4_tn_0292",
       "questionNumber": 292
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "question": "Câu nào dưới đây được viết theo mẫu câu 'Ai làm gì?'?",
-      "answer": "B",
-      "explanation": "Câu 'Chú thợ mộc đưa em bé qua đường.' thuộc mẫu câu 'Ai làm gì?'.",
-      "options": {
-        "A": "Đàn cá là biểu tượng của mùa hè.",
-        "B": "Chú thợ mộc đưa em bé qua đường.",
-        "C": "Mặt hồ trong veo sau cơn mưa.",
-        "D": "Dòng sông đỏ rực khi hè về."
-      },
-      "questionId": "k2_c4_tn_0293",
-      "questionNumber": 293
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

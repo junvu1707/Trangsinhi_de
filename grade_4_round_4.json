@@ -6693,7 +6693,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_146",
-      "question": "Trong bài giới thiệu cảnh đẹp, em cần tìm một từ ghép chính phụ. Phương án nào đáp ứng yêu cầu?",
+      "question": "Phương án nào sau đây là một từ ghép chính phụ?",
       "options": {
         "A": "áo mưa",
         "B": "non nước",
@@ -6757,7 +6757,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_150",
-      "question": "Trong bài giới thiệu cảnh đẹp, em cần tìm một từ đơn. Phương án nào đáp ứng yêu cầu?",
+      "question": "Phương án nào sau đây là một từ đơn?",
       "options": {
         "A": "núi non",
         "B": "xe đạp",
@@ -6821,7 +6821,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_154",
-      "question": "Trong bài giới thiệu cảnh đẹp, em cần tìm một từ láy vần. Phương án nào đáp ứng yêu cầu?",
+      "question": "Phương án nào sau đây là một từ láy vần?",
       "options": {
         "A": "đường phố",
         "B": "học hành",
@@ -10243,7 +10243,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_267",
-      "question": "Trong sơ đồ ôn tập lịch sử cận đại, ô kiến thức về “lời kêu gọi phò vua, cứu nước năm 1885” cần ghi địa danh hoặc mốc nào?",
+      "question": "“Lời kêu gọi phò vua, cứu nước năm 1885” gắn với địa danh hoặc mốc nào?",
       "options": {
         "A": "Hương Khê",
         "B": "Chiếu Cần Vương",
@@ -10291,7 +10291,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_270",
-      "question": "Trong sơ đồ ôn tập lịch sử cận đại, ô kiến thức về “phong trào đưa thanh niên sang Nhật Bản học tập” cần ghi địa danh hoặc mốc nào?",
+      "question": "“Phong trào đưa thanh niên sang Nhật Bản học tập” gắn với địa danh hoặc mốc nào?",
       "options": {
         "A": "Côn Đảo",
         "B": "19/12/1946",
@@ -10339,7 +10339,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_273",
-      "question": "Trong sơ đồ ôn tập lịch sử cận đại, ô kiến thức về “nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập” cần ghi địa danh hoặc mốc nào?",
+      "question": "“Nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập” gắn với địa danh hoặc mốc nào?",
       "options": {
         "A": "Quảng trường Ba Đình",
         "B": "Ngọc Hồi – Đống Đa",
@@ -10387,7 +10387,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_276",
-      "question": "Trong sơ đồ ôn tập lịch sử cận đại, ô kiến thức về “mốc giải phóng miền Nam, thống nhất đất nước” cần ghi địa danh hoặc mốc nào?",
+      "question": "“Mốc giải phóng miền Nam, thống nhất đất nước” gắn với địa danh hoặc mốc nào?",
       "options": {
         "A": "Ngọc Hồi – Đống Đa",
         "B": "Hương Khê",
@@ -10435,7 +10435,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_279",
-      "question": "Trong sơ đồ ôn tập lịch sử cận đại, ô kiến thức về “khu vực gắn với giới tuyến quân sự tạm thời sau Hiệp định Genève” cần ghi địa danh hoặc mốc nào?",
+      "question": "“Khu vực gắn với giới tuyến quân sự tạm thời sau Hiệp định Genève” gắn với địa danh hoặc mốc nào?",
       "options": {
         "A": "Duy Tân",
         "B": "Ngọc Hồi – Đống Đa",
@@ -21032,13 +21032,637 @@
       },
       "answer": "B",
       "explanation": "Từ viết đúng phải là \"chễm chệ\" (cùng âm đầu ch-), không viết \"chễm trệ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_888",
+      "question": "Xét từ “ôm” trong câu “Rặng tre xanh rì ôm lấy mái đình cổ kính”. Từ này được dùng theo nghĩa nào?",
+      "options": {
+        "A": "Nghĩa gốc, chỉ hành động dùng hai tay",
+        "B": "Nghĩa chuyển, chỉ sự xa cách",
+        "C": "Nghĩa gốc, chỉ trạng thái nghỉ ngơi",
+        "D": "Nghĩa chuyển, gợi sự bao bọc"
+      },
+      "answer": "D",
+      "explanation": "“Ôm” ở đây dùng theo nghĩa chuyển, miêu tả rặng tre vây quanh, che chở cho mái đình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_889",
+      "question": "Bộ phận “Nhờ chăm chỉ đọc sách mỗi ngày” trong câu “Nhờ chăm chỉ đọc sách mỗi ngày, Lan viết văn ngày càng hay” giữ chức vụ gì?",
+      "options": {
+        "A": "Vị ngữ",
+        "B": "Trạng ngữ chỉ thời gian",
+        "C": "Chủ ngữ",
+        "D": "Trạng ngữ chỉ nguyên nhân"
+      },
+      "answer": "D",
+      "explanation": "Bộ phận mở đầu bằng “Nhờ...” nêu nguyên nhân của kết quả ở vế chính, là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_890",
+      "question": "Chọn dòng có từ “đường” mang nghĩa khác với các dòng còn lại.",
+      "options": {
+        "A": "Đường lên đỉnh núi khá dốc.",
+        "B": "Ngoài đường, xe cộ qua lại tấp nập.",
+        "C": "Con đường mới mở rộng thênh thang.",
+        "D": "Bánh này cho hơi nhiều đường nên rất ngọt."
+      },
+      "answer": "D",
+      "explanation": "“Đường” trong “cho hơi nhiều đường” chỉ thực phẩm tạo vị ngọt; 3 câu kia chỉ lối đi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_891",
+      "question": "Trong các câu sau, câu nào vừa có nhân hóa vừa có so sánh?",
+      "options": {
+        "A": "Mặt hồ phẳng lặng như gương.",
+        "B": "Chú mèo nằm sưởi nắng bên hiên.",
+        "C": "Cơn mưa rào làm dịu mát khu vườn.",
+        "D": "Chú dế gảy đàn rộn ràng như một nghệ sĩ tí hon."
+      },
+      "answer": "D",
+      "explanation": "“Chú dế gảy đàn” là nhân hóa; “như một nghệ sĩ tí hon” là so sánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_892",
+      "question": "Chọn thành ngữ phù hợp nhất để nói về người chăm chỉ học tập, tiếp thu kiến thức rất nhanh.",
+      "options": {
+        "A": "Đánh trống bỏ dùi",
+        "B": "Nước đổ đầu vịt",
+        "C": "Cháy nhà ra mặt chuột",
+        "D": "Học một biết mười"
+      },
+      "answer": "D",
+      "explanation": "“Học một biết mười” dùng để chỉ người học hỏi nhanh, biết suy rộng ra nhiều điều."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_893",
+      "question": "Chọn câu có sử dụng trạng ngữ chỉ thời gian hoặc nguyên nhân.",
+      "options": {
+        "A": "Hoa sen tỏa hương thơm ngát.",
+        "B": "Cánh diều bay cao trên bầu trời.",
+        "C": "Dòng sông chảy hiền hòa.",
+        "D": "Vì chăm chỉ, Lan đạt kết quả cao."
+      },
+      "answer": "D",
+      "explanation": "“Vì chăm chỉ” là trạng ngữ chỉ nguyên nhân đứng đầu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_894",
+      "question": "Trong các nhóm từ sau, nhóm nào viết đúng chính tả toàn bộ?",
+      "options": {
+        "A": "Chăm chỉ, chung thành, chở che",
+        "B": "Chung sức, chong sáng, trở che",
+        "C": "Trung sức, chung thủy, che trở",
+        "D": "Chung sức, trung thành, chở che"
+      },
+      "answer": "D",
+      "explanation": "Cả ba từ “chung sức, trung thành, chở che” đều đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_895",
+      "question": "Quan hệ giữa hai vế trong câu “Mặc dù trời đã tối nhưng các bạn vẫn miệt mài đọc sách” là quan hệ nào?",
+      "options": {
+        "A": "Điều kiện – kết quả",
+        "B": "Nguyên nhân – kết quả",
+        "C": "Tăng tiến",
+        "D": "Tương phản"
+      },
+      "answer": "D",
+      "explanation": "Cặp quan hệ từ “Mặc dù… nhưng…” biểu thị quan hệ tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_896",
+      "question": "Đọc đoạn văn về ông Hai ngồi bên hiên nhà kể chuyện làng xưa cho lũ trẻ nghe. Điều gì được gợi ra rõ nhất về ông Hai?",
+      "options": {
+        "A": "Ông thích sự yên tĩnh tuyệt đối.",
+        "B": "Ông thường quên những chuyện đã qua.",
+        "C": "Ông chỉ quan tâm đến công việc đồng áng.",
+        "D": "Ông yêu quý quê hương và thích chia sẻ kỉ niệm với trẻ nhỏ."
+      },
+      "answer": "D",
+      "explanation": "Ông Hai yêu quê hương và rất hạnh phúc khi kể lại kỉ niệm xưa cho thế hệ nhỏ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_897",
+      "question": "Vì sao tác giả viết “khu vườn như được khoác chiếc áo mới” sau cơn mưa?",
+      "options": {
+        "A": "Vì khu vườn vừa được trồng thêm nhiều cây lớn.",
+        "B": "Vì trời bắt đầu chuyển sang mùa đông.",
+        "C": "Vì cơn mưa vẫn đang rơi nặng hạt.",
+        "D": "Vì lá cây xanh mướt, giọt nước lấp lánh và đàn bướm bay giữa khóm hoa."
+      },
+      "answer": "D",
+      "explanation": "Những hình ảnh xanh tươi, lấp lánh và sống động ấy làm khu vườn như có chiếc áo mới."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_898",
+      "question": "Chi tiết bác bảo vệ đứng bên cổng nhắc học sinh đi chậm lúc trời mưa rồi mới thu dọn lá ướt nói lên điều gì?",
+      "options": {
+        "A": "Bác muốn học sinh tự dọn sân trường.",
+        "B": "Bác làm việc thiếu kế hoạch.",
+        "C": "Bác không muốn mở cổng sớm vào ngày mưa.",
+        "D": "Bác làm việc có trách nhiệm và quan tâm học sinh."
+      },
+      "answer": "D",
+      "explanation": "Bác đặt sự an toàn của học sinh lên trước và hoàn thành chu đáo phần việc của mình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_899",
+      "question": "Bộ phận nào là trạng ngữ chỉ nơi chốn trong câu “Trên mái ngói cũ, những giọt mưa tí tách rơi xuống sân”?",
+      "options": {
+        "A": "Những giọt mưa",
+        "B": "Tí tách",
+        "C": "Rơi xuống sân",
+        "D": "Trên mái ngói cũ"
+      },
+      "answer": "D",
+      "explanation": "“Trên mái ngói cũ” chỉ vị trí, là trạng ngữ chỉ nơi chốn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_900",
+      "question": "Trong câu “Bố em thường sửa lại những chiếc ghế gãy cho nhà văn hóa”, từ nào dưới đây là động từ chỉ hoạt động của bố?",
+      "options": {
+        "A": "ghế",
+        "B": "gãy",
+        "C": "nhà văn hóa",
+        "D": "sửa"
+      },
+      "answer": "D",
+      "explanation": "“Sửa” chỉ hoạt động của bố; “ghế”, “nhà văn hóa” là danh từ, “gãy” là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_901",
+      "question": "Chọn nhận xét đúng về câu “Vì con đường ngập nước, chúng em đến trường muộn hơn thường lệ.”",
+      "options": {
+        "A": "“Con đường” là chủ ngữ chính của cả câu.",
+        "B": "“Đến trường muộn hơn thường lệ” là trạng ngữ.",
+        "C": "Câu biểu thị quan hệ tăng tiến.",
+        "D": "“Vì con đường ngập nước” là trạng ngữ chỉ nguyên nhân, “chúng em” là chủ ngữ."
+      },
+      "answer": "D",
+      "explanation": "Câu gồm trạng ngữ chỉ nguyên nhân (“Vì con đường ngập nước”), chủ ngữ (“chúng em”) và vị ngữ (“đến trường muộn hơn thường lệ”)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_902",
+      "question": "Nhận xét nào đúng về từ “vàng” trong câu “Những cánh đồng lúa chín vàng trải dài đến tận chân trời”?",
+      "options": {
+        "A": "Là danh từ chỉ kim loại quý",
+        "B": "Là động từ chỉ trạng thái",
+        "C": "Là quan hệ từ nối hai vế",
+        "D": "Là tính từ chỉ màu sắc của lúa chín"
+      },
+      "answer": "D",
+      "explanation": "Trong ngữ cảnh miêu tả đồng lúa, “vàng” là tính từ chỉ màu sắc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_903",
+      "question": "Thành ngữ nào nói về việc mọi người luôn sát sao hỗ trợ, đồng hành cùng nhau khi gặp việc khó?",
+      "options": {
+        "A": "Lên thác xuống ghềnh",
+        "B": "Nước chảy đá mòn",
+        "C": "Học một biết mười",
+        "D": "Kề vai sát cánh"
+      },
+      "answer": "D",
+      "explanation": "“Kề vai sát cánh” mang ý nghĩa đoàn kết, chung sức đồng lòng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_904",
+      "question": "Biện pháp tu từ nào tạo nên hình ảnh đẹp trong câu “Mặt hồ im lìm như tấm gương khổng lồ giữa núi rừng”?",
+      "options": {
+        "A": "Nhân hóa",
+        "B": "Đảo ngữ",
+        "C": "Điệp ngữ",
+        "D": "So sánh"
+      },
+      "answer": "D",
+      "explanation": "Tác giả dùng phép so sánh (mặt hồ – tấm gương khổng lồ) để gợi vẻ phẳng lặng, trong xanh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_905",
+      "question": "Cặp quan hệ từ “Tuy… nhưng…” trong câu “Tuy trời trở lạnh nhưng đàn chim vẫn bay về tổ” có tác dụng nối hai vế theo quan hệ gì?",
+      "options": {
+        "A": "Nguyên nhân – kết quả",
+        "B": "Điều kiện – kết quả",
+        "C": "Tăng tiến",
+        "D": "Tương phản"
+      },
+      "answer": "D",
+      "explanation": "“Tuy… nhưng…” biểu thị quan hệ tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_906",
+      "question": "Vì sao tấm thiệp còn đôi chỗ chưa thật cân đối nhưng An vẫn nâng niu hơn mọi món quà khác?",
+      "options": {
+        "A": "Vì đó là tấm thiệp duy nhất trong nhà.",
+        "B": "Vì chị gái yêu cầu An phải giữ gìn.",
+        "C": "Vì An không kịp mua quà khác tặng bà.",
+        "D": "Vì An đã tự cố gắng làm bằng sự hướng dẫn của chị."
+      },
+      "answer": "D",
+      "explanation": "Tấm thiệp là kết quả của sự nỗ lực tự lập và tấm lòng yêu thương bà của An."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_907",
+      "question": "Chi tiết bà đặt chiếc áo mưa nhỏ bên cổng cho người qua đường dùng khi cần nói lên phẩm chất gì của bà?",
+      "options": {
+        "A": "Sự tiết kiệm quá mức",
+        "B": "Thói quen thích ngồi đầu ngõ",
+        "C": "Sự lo lắng thái quá",
+        "D": "Tấm lòng chu đáo, biết quan tâm cộng đồng"
+      },
+      "answer": "D",
+      "explanation": "Đó là biểu hiện đẹp của lòng tốt, sự chu đáo và tinh thần vì mọi người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_908",
+      "question": "Chọn bộ phận làm chủ ngữ trong câu: “Những hàng phượng già bên sân trường đã thay chiếc áo xanh bằng màu lá đỏ.”",
+      "options": {
+        "A": "Chiếc áo xanh",
+        "B": "Bằng màu lá đỏ",
+        "C": "Đã thay chiếc áo xanh",
+        "D": "Những hàng phượng già bên sân trường"
+      },
+      "answer": "D",
+      "explanation": "“Những hàng phượng già bên sân trường” trả lời cho câu hỏi “Cái gì đã thay chiếc áo xanh bằng màu lá đỏ?”"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_909",
+      "question": "Trong câu “Sau cơn mưa, con đường làng trở nên sạch sẽ và thoáng đãng”, nhóm từ nào chỉ gồm các danh từ?",
+      "options": {
+        "A": "sạch sẽ, thoáng đãng",
+        "B": "trở nên, mưa",
+        "C": "thoáng đãng, đường",
+        "D": "cơn mưa, đường"
+      },
+      "answer": "D",
+      "explanation": "“Cơn mưa” và “đường” là danh từ; “sạch sẽ”, “thoáng đãng” là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_910",
+      "question": "Trong các phương án sau, phương án nào viết đúng chính tả toàn bộ?",
+      "options": {
+        "A": "Chau chuốt – chín chắn – giồi dào",
+        "B": "Trau truốt – chín chắn – dồi dào",
+        "C": "Chín trắn – chau chuốt – dồi dào",
+        "D": "Chín chắn – trau chuốt – dồi dào"
+      },
+      "answer": "D",
+      "explanation": "“Chín chắn – trau chuốt – dồi dào” đều viết đúng chuẩn chính tả tiếng Việt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_911",
+      "question": "Thành ngữ nào phù hợp nhất với thói quen “việc hôm nay cứ để ngày mai, sát giờ nộp mới làm”?",
+      "options": {
+        "A": "Tích tiểu thành đại",
+        "B": "Góp gió thành bão",
+        "C": "Học ăn, học nói",
+        "D": "Nước đến chân mới nhảy"
+      },
+      "answer": "D",
+      "explanation": "“Nước đến chân mới nhảy” phê phán sự trì hoãn, đợi đến lúc gấp mới làm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_912",
+      "question": "Chọn câu văn có sử dụng biện pháp tu từ ẩn dụ.",
+      "options": {
+        "A": "Sân trường rợp bóng mát cây xanh.",
+        "B": "Tiếng trống trường vang lên giòn giã.",
+        "C": "Đàn chim sải cánh bay về phương nam.",
+        "D": "Tuổi thơ em là cánh diều no gió."
+      },
+      "answer": "D",
+      "explanation": "Hình ảnh “cánh diều no gió” ẩn dụ cho quãng thời gian tuổi thơ đẹp đẽ, bay bổng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_913",
+      "question": "Nhận xét nào đúng về câu “Mỗi khi tiếng trống trường vang lên, học sinh nhanh chóng xếp hàng và thầy cô bước ra sân”?",
+      "options": {
+        "A": "“Tiếng trống trường” là chủ ngữ chính của cả câu.",
+        "B": "“Bước ra sân” là trạng ngữ chỉ nơi chốn.",
+        "C": "Câu không có bộ phận trạng ngữ.",
+        "D": "“Mỗi khi tiếng trống trường vang lên” là trạng ngữ chỉ thời gian; “thầy cô” là chủ ngữ của một vế câu."
+      },
+      "answer": "D",
+      "explanation": "Câu có trạng ngữ chỉ thời gian ở đầu câu và hai cụm chủ – vị nối với nhau bằng từ “và”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_914",
+      "question": "Từ “chân” trong câu nào không mang nghĩa gốc?",
+      "options": {
+        "A": "Cầu thủ sút bóng bằng chân phải.",
+        "B": "Bạn ấy bị mỏi chân vì đi bộ xa.",
+        "C": "Đôi chân của em bé còn rất nhỏ.",
+        "D": "Chiếc bàn có bốn chân gỗ chắc chắn."
+      },
+      "answer": "D",
+      "explanation": "“Chân” trong “bốn chân gỗ” của chiếc bàn là nghĩa chuyển."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_915",
+      "question": "Quan hệ ý nghĩa giữa hai vế trong câu “Không những Mai đọc sách chăm chỉ mà bạn ấy còn thường xuyên ghi lại những điều thú vị” là gì?",
+      "options": {
+        "A": "Nguyên nhân – kết quả",
+        "B": "Tương phản",
+        "C": "Điều kiện – kết quả",
+        "D": "Tăng tiến"
+      },
+      "answer": "D",
+      "explanation": "Cặp quan hệ từ “Không những… mà còn…” biểu thị quan hệ tăng tiến."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_916",
+      "question": "Từ nào trong câu “Tiếng chim ríu rít gọi bình minh” miêu tả đặc điểm của tiếng chim?",
+      "options": {
+        "A": "tiếng chim",
+        "B": "gọi",
+        "C": "bình minh",
+        "D": "ríu rít"
+      },
+      "answer": "D",
+      "explanation": "“Ríu rít” là tính từ miêu tả đặc điểm âm thanh của tiếng chim."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_917",
+      "question": "Đọc đoạn văn về Huy trong buổi lao động ở trường. Nhận xét nào đúng nhất về thái độ làm việc của Huy?",
+      "options": {
+        "A": "Làm việc qua loa cho nhanh xong",
+        "B": "Chỉ làm khi có cô giáo nhắc nhở",
+        "C": "Ngại làm việc cùng các bạn",
+        "D": "Có tinh thần trách nhiệm và biết chủ động"
+      },
+      "answer": "D",
+      "explanation": "Huy không dừng lại ở phần việc cá nhân mà chủ động chăm sóc cả luống rau còn khô."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_918",
+      "question": "Bộ phận “Nếu những người thợ không kiên trì sửa chữa” trong câu trên trả lời cho câu hỏi về nội dung nào?",
+      "options": {
+        "A": "Thời gian",
+        "B": "Địa điểm",
+        "C": "Mục đích",
+        "D": "Điều kiện"
+      },
+      "answer": "D",
+      "explanation": "Từ “Nếu” mở đầu cho trạng ngữ chỉ điều kiện."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_919",
+      "question": "Trong câu “Dù thất bại lần đầu, cô bé vẫn nuôi hi vọng chinh phục cuộc thi”, từ “hi vọng” là gì?",
+      "options": {
+        "A": "Động từ chỉ hoạt động",
+        "B": "Tính từ chỉ cảm xúc",
+        "C": "Quan hệ từ",
+        "D": "Danh từ"
+      },
+      "answer": "D",
+      "explanation": "“Hi vọng” trong tổ hợp “nuôi hi vọng” được dùng như một danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_920",
+      "question": "Trong các nhóm từ sau, nhóm nào viết đúng chính tả cả ba từ?",
+      "options": {
+        "A": "Ngoằng ngoèo – nghuệch ngoạc – ngoan ngoãn",
+        "B": "Ngoằn ngoèo – nguệch ngoạc – ngoan ngoản",
+        "C": "Ngoằn ngèo – nguệch ngoạt – ngoan ngoãn",
+        "D": "Ngoằn ngoèo – nguệch ngoạc – ngoan ngoãn"
+      },
+      "answer": "D",
+      "explanation": "Cả ba từ “ngoằn ngoèo”, “nguệch ngoạc”, “ngoan ngoãn” đều đúng chuẩn chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_921",
+      "question": "Chọn thành ngữ dùng để phê phán thái độ né tránh trách nhiệm, không chịu nhận lỗi của bản thân.",
+      "options": {
+        "A": "Tốt gỗ hơn tốt nước sơn",
+        "B": "Có chí thì nên",
+        "C": "Đói cho sạch, rách cho thơm",
+        "D": "Đánh trống lảng"
+      },
+      "answer": "D",
+      "explanation": "“Đánh trống lảng” là thành ngữ chỉ việc lảng tránh, không thẳng thắn nhận thiếu sót."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_922",
+      "question": "Chọn câu văn có dùng biện pháp nói quá để nhấn mạnh mức độ của sự việc.",
+      "options": {
+        "A": "Em rất thích đọc truyện cổ tích.",
+        "B": "Cơn mưa rào kéo dài suốt buổi chiều.",
+        "C": "Đàn chim bay nhanh về tổ.",
+        "D": "Bạn ấy chờ lâu đến mức hóa thành pho tượng."
+      },
+      "answer": "D",
+      "explanation": "Cách nói “hóa thành pho tượng” phóng đại sự việc để gây ấn tượng mạnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_923",
+      "question": "Nhận xét nào đúng về cấu tạo câu “Khi tiếng ve bắt đầu ngân, những chùm phượng đỏ rực nở đầy sân và lũ học trò háo hức đón hè”?",
+      "options": {
+        "A": "Câu không có trạng ngữ.",
+        "B": "“Nở đầy sân” là chủ ngữ.",
+        "C": "“Bắt đầu ngân” là vị ngữ chính của cả câu.",
+        "D": "“Khi tiếng ve bắt đầu ngân” là trạng ngữ chỉ thời gian; sau đó có hai vế câu nối bằng từ “và”."
+      },
+      "answer": "D",
+      "explanation": "Câu gồm 1 trạng ngữ chỉ thời gian và 2 cụm chủ – vị ghép nối bằng quan hệ từ “và”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_924",
+      "question": "Trong các câu sau, câu nào KHÔNG dùng từ “mầm” theo nghĩa gốc?",
+      "options": {
+        "A": "Mầm cây đâm chồi nảy lộc.",
+        "B": "Mầm non xanh mơn mởn sau mưa.",
+        "C": "Hạt giống đang nảy mầm.",
+        "D": "Cô giáo nhận ra mầm tài năng trong cậu học trò nhỏ."
+      },
+      "answer": "D",
+      "explanation": "“Mầm tài năng” là nghĩa chuyển, các câu còn lại đều chỉ mầm thực vật (nghĩa gốc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_925",
+      "question": "Trong câu “Vì trời mưa lớn nên trận đấu phải hoãn lại”, bộ phận “trời mưa lớn” nêu lên điều gì?",
+      "options": {
+        "A": "Kết quả của trận đấu",
+        "B": "Thời gian diễn ra trận đấu",
+        "C": "Điều kiện giả định",
+        "D": "Nguyên nhân khiến trận đấu phải hoãn"
+      },
+      "answer": "D",
+      "explanation": "Vế đi sau từ “Vì” nêu nguyên nhân dẫn đến kết quả ở vế sau “nên”."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_926",
+      "question": "Từ nào trong câu “Những ánh mắt trẻ thơ dõi theo cánh diều” là động từ?",
+      "options": {
+        "A": "ánh mắt",
+        "B": "trẻ thơ",
+        "C": "cánh diều",
+        "D": "dõi theo"
+      },
+      "answer": "D",
+      "explanation": "“Dõi theo” là động từ; “ánh mắt”, “trẻ thơ”, “cánh diều” là danh từ."
     }
   ],
   "grade": "KHOI_4",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1218,
+  "totalQuestions": 1257,
   "typeDistribution": {
-    "TN": 841,
+    "TN": 880,
     "SX": 45,
     "NOI": 85,
     "DT": 171,
