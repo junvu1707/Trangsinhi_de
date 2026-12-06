@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_1",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1219,
+  "totalQuestions": 1259,
   "typeDistribution": {
-    "TN": 845,
+    "TN": 861,
     "NOI": 73,
-    "CHON": 64,
-    "DT": 139,
-    "SX": 98
+    "CHON": 72,
+    "DT": 147,
+    "SX": 106
   },
   "targetPercentages": {
     "NOI": "6.67%",
@@ -21940,6 +21940,885 @@
       "answer": "C",
       "explanation": "Chữ cái có nét cong tròn thêm dấu râu móc ở bên phải trên đầu là chữ 'ơ'.",
       "id": 1344
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "bận rộn",
+        "mặt trăng",
+        "bên cạnh",
+        "sân trường",
+        "khăn mặt",
+        "nến hồng",
+        "cần cù",
+        "lặn lội",
+        "con nhện"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"ăn\"",
+        "G2": "Có tiếng chứa vần \"ân\"",
+        "G3": "Có tiếng chứa vần \"ên\""
+      },
+      "answer": {
+        "G1": [
+          "mặt trăng",
+          "khăn mặt",
+          "lặn lội"
+        ],
+        "G2": [
+          "bận rộn",
+          "sân trường",
+          "cần cù"
+        ],
+        "G3": [
+          "bên cạnh",
+          "nến hồng",
+          "con nhện"
+        ]
+      },
+      "explanation": "Nhóm vần \"ăn\": mặt trăng, khăn mặt, lặn lội; vần \"ân\": bận rộn, sân trường, cần cù; vần \"ên\": bên cạnh, nến hồng, con nhện.",
+      "questionId": "k1_c4_chon_0065",
+      "id": 1345
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "kể chuyện",
+        "công viên",
+        "khu vườn",
+        "con thuyền",
+        "biển xanh",
+        "con lươn",
+        "khuyên bảo",
+        "tiền giấy",
+        "vươn lên"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"iên\"",
+        "G2": "Có tiếng chứa vần \"uyên\"",
+        "G3": "Có tiếng chứa vần \"ươn\""
+      },
+      "answer": {
+        "G1": [
+          "công viên",
+          "biển xanh",
+          "tiền giấy"
+        ],
+        "G2": [
+          "kể chuyện",
+          "con thuyền",
+          "khuyên bảo"
+        ],
+        "G3": [
+          "khu vườn",
+          "con lươn",
+          "vươn lên"
+        ]
+      },
+      "explanation": "Nhóm vần \"iên\": công viên, biển xanh, tiền giấy; vần \"uyên\": kể chuyện, con thuyền, khuyên bảo; vần \"ươn\": khu vườn, con lươn, vươn lên.",
+      "questionId": "k1_c4_chon_0066",
+      "id": 1346
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "con ếch",
+        "quyển sách",
+        "lịch sử",
+        "chênh lệch",
+        "sạch sẽ",
+        "yêu thích",
+        "nghếch mắt",
+        "viên gạch",
+        "tinh nghịch"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"ach\"",
+        "G2": "Có tiếng chứa vần \"êch\"",
+        "G3": "Có tiếng chứa vần \"ich\""
+      },
+      "answer": {
+        "G1": [
+          "quyển sách",
+          "sạch sẽ",
+          "viên gạch"
+        ],
+        "G2": [
+          "con ếch",
+          "chênh lệch",
+          "nghếch mắt"
+        ],
+        "G3": [
+          "lịch sử",
+          "yêu thích",
+          "tinh nghịch"
+        ]
+      },
+      "explanation": "Nhóm vần \"ach\": quyển sách, sạch sẽ, viên gạch; vần \"êch\": con ếch, chênh lệch, nghếch mắt; vần \"ich\": lịch sử, yêu thích, tinh nghịch.",
+      "questionId": "k1_c4_chon_0067",
+      "id": 1347
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "con ốc",
+        "học tập",
+        "hoa cúc",
+        "gốc cây",
+        "con sóc",
+        "chúc mừng",
+        "lốc xoáy",
+        "bài đọc",
+        "lục bình"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"oc\"",
+        "G2": "Có tiếng chứa vần \"ôc\"",
+        "G3": "Có tiếng chứa vần \"uc\""
+      },
+      "answer": {
+        "G1": [
+          "học tập",
+          "con sóc",
+          "bài đọc"
+        ],
+        "G2": [
+          "con ốc",
+          "gốc cây",
+          "lốc xoáy"
+        ],
+        "G3": [
+          "hoa cúc",
+          "chúc mừng",
+          "lục bình"
+        ]
+      },
+      "explanation": "Nhóm vần \"oc\": học tập, con sóc, bài đọc; vần \"ôc\": con ốc, gốc cây, lốc xoáy; vần \"uc\": hoa cúc, chúc mừng, lục bình.",
+      "questionId": "k1_c4_chon_0068",
+      "id": 1348
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "vui mừng",
+        "trung thực",
+        "dòng sông",
+        "khu rừng",
+        "khung ảnh",
+        "bông hoa",
+        "vững vàng",
+        "dũng cảm",
+        "công viên"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"ung\"",
+        "G2": "Có tiếng chứa vần \"ưng\"",
+        "G3": "Có tiếng chứa vần \"ông\""
+      },
+      "answer": {
+        "G1": [
+          "trung thực",
+          "khung ảnh",
+          "dũng cảm"
+        ],
+        "G2": [
+          "vui mừng",
+          "khu rừng",
+          "vững vàng"
+        ],
+        "G3": [
+          "dòng sông",
+          "bông hoa",
+          "công viên"
+        ]
+      },
+      "explanation": "Nhóm vần \"ung\": trung thực, khung ảnh, dũng cảm; vần \"ưng\": vui mừng, khu rừng, vững vàng; vần \"ông\": dòng sông, bông hoa, công viên.",
+      "questionId": "k1_c4_chon_0069",
+      "id": 1349
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "mái trường",
+        "khoảng sân",
+        "cái chuông",
+        "con đường",
+        "hoàng hôn",
+        "luống rau",
+        "hướng dương",
+        "choáng váng",
+        "muống biển"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"oang\"",
+        "G2": "Có tiếng chứa vần \"ương\"",
+        "G3": "Có tiếng chứa vần \"uông\""
+      },
+      "answer": {
+        "G1": [
+          "khoảng sân",
+          "hoàng hôn",
+          "choáng váng"
+        ],
+        "G2": [
+          "mái trường",
+          "con đường",
+          "hướng dương"
+        ],
+        "G3": [
+          "cái chuông",
+          "luống rau",
+          "muống biển"
+        ]
+      },
+      "explanation": "Nhóm vần \"oang\": khoảng sân, hoàng hôn, choáng váng; vần \"ương\": mái trường, con đường, hướng dương; vần \"uông\": cái chuông, luống rau, muống biển.",
+      "questionId": "k1_c4_chon_0070",
+      "id": 1350
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "xuất sắc",
+        "hoạt bát",
+        "tuyết trắng",
+        "luật lệ",
+        "thoát hiểm",
+        "quyết tâm",
+        "sản xuất",
+        "đoạt giải",
+        "tuyệt vời"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"oat\"",
+        "G2": "Có tiếng chứa vần \"uât\"",
+        "G3": "Có tiếng chứa vần \"uyêt\""
+      },
+      "answer": {
+        "G1": [
+          "hoạt bát",
+          "thoát hiểm",
+          "đoạt giải"
+        ],
+        "G2": [
+          "xuất sắc",
+          "luật lệ",
+          "sản xuất"
+        ],
+        "G3": [
+          "tuyết trắng",
+          "quyết tâm",
+          "tuyệt vời"
+        ]
+      },
+      "explanation": "Nhóm vần \"oat\": hoạt bát, thoát hiểm, đoạt giải; vần \"uât\": xuất sắc, luật lệ, sản xuất; vần \"uyêt\": tuyết trắng, quyết tâm, tuyệt vời.",
+      "questionId": "k1_c4_chon_0071",
+      "id": 1351
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "question": "Em hãy xếp các từ vào nhóm thích hợp.",
+      "words": [
+        "con hươu",
+        "chiều tà",
+        "nải chuối",
+        "bầu rượu",
+        "thả diều",
+        "dòng suối",
+        "bướu cổ",
+        "điều hay",
+        "tuổi thơ"
+      ],
+      "groups": {
+        "G1": "Có tiếng chứa vần \"iêu\"",
+        "G2": "Có tiếng chứa vần \"ươu\"",
+        "G3": "Có tiếng chứa vần \"uôi\""
+      },
+      "answer": {
+        "G1": [
+          "chiều tà",
+          "thả diều",
+          "điều hay"
+        ],
+        "G2": [
+          "con hươu",
+          "bầu rượu",
+          "bướu cổ"
+        ],
+        "G3": [
+          "nải chuối",
+          "dòng suối",
+          "tuổi thơ"
+        ]
+      },
+      "explanation": "Nhóm vần \"iêu\": chiều tà, thả diều, điều hay; vần \"ươu\": con hươu, bầu rượu, bướu cổ; vần \"uôi\": nải chuối, dòng suối, tuổi thơ.",
+      "questionId": "k1_c4_chon_0072",
+      "id": 1352
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"ng\" hoặc \"ngh\" thích hợp vào chỗ trống sau:\nÔng ngoại em là ____ệ nhân làm gốm nổi tiếng.",
+      "blankAnswer": "ngh",
+      "answer": "ngh",
+      "explanation": "Trước âm \"ê\" ta viết \"ngh\" (nghệ nhân).",
+      "questionId": "k1_c4_dt_0140",
+      "id": 1353
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"ng\" hoặc \"ngh\" thích hợp vào chỗ trống sau:\nCả nhà quây quần bên mâm cơm ____on lành.",
+      "blankAnswer": "ng",
+      "answer": "ng",
+      "explanation": "Trước âm \"o\" ta viết \"ng\" (ngon lành).",
+      "questionId": "k1_c4_dt_0141",
+      "id": 1354
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"g\" hoặc \"gh\" thích hợp vào chỗ trống sau:\nĐôi bạn nhỏ ____ép từng mảnh giấy màu thành bức tranh.",
+      "blankAnswer": "gh",
+      "answer": "gh",
+      "explanation": "Trước âm \"e\" ta viết \"gh\" (ghép).",
+      "questionId": "k1_c4_dt_0142",
+      "id": 1355
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"c\" hoặc \"k\" thích hợp vào chỗ trống sau:\nBé Minh ____iên trì luyện viết chữ đẹp mỗi ngày.",
+      "blankAnswer": "k",
+      "answer": "k",
+      "explanation": "Trước âm \"i\" (iê) ta viết \"k\" (kiên trì).",
+      "questionId": "k1_c4_dt_0143",
+      "id": 1356
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"r\", \"d\" hoặc \"gi\" thích hợp vào chỗ trống sau:\nCô giáo ____ặn dò chúng em giữ gìn vệ sinh lớp học.",
+      "blankAnswer": "d",
+      "answer": "d",
+      "explanation": "Từ đúng là \"dặn dò\".",
+      "questionId": "k1_c4_dt_0144",
+      "id": 1357
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"r\", \"d\" hoặc \"gi\" thích hợp vào chỗ trống sau:\nTiếng trống trường ____ục giã báo hiệu giờ vào lớp.",
+      "blankAnswer": "gi",
+      "answer": "gi",
+      "explanation": "Từ đúng là \"giục giã\".",
+      "questionId": "k1_c4_dt_0145",
+      "id": 1358
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"l\" hoặc \"n\" thích hợp vào chỗ trống sau:\nNhững hạt sương sớm ____ong lanh trên lá non.",
+      "blankAnswer": "l",
+      "answer": "l",
+      "explanation": "Từ đúng là \"long lanh\".",
+      "questionId": "k1_c4_dt_0146",
+      "id": 1359
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền \"s\" hoặc \"x\" thích hợp vào chỗ trống sau:\nNhững tia nắng ban mai ____uyên qua kẽ lá.",
+      "blankAnswer": "x",
+      "answer": "x",
+      "explanation": "Từ đúng là \"xuyên qua\".",
+      "questionId": "k1_c4_dt_0147",
+      "id": 1360
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nBầu trời cao vợi\nCánh én chao nghiêng\nMùa xuân gõ cửa\nĐất nước bình yên.",
+      "options": {
+        "A": "âu, anh, uân, iên",
+        "B": "ao, ênh, oan, uyên",
+        "C": "êu, inh, ươn, iêng",
+        "D": "âu, ăng, ân, ên"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: bầu (âu), cánh (anh), xuân (uân), yên (iên).",
+      "questionId": "k1_c4_tn_0971",
+      "id": 1361
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nCon đường đến lớp\nRợp bóng hàng cây\nTiếng cười trong trẻo\nVang khắp đó đây.",
+      "options": {
+        "A": "ương, ơp, ây, iêng",
+        "B": "uông, ôp, ay, iên",
+        "C": "ươn, ap, ai, êng",
+        "D": "ương, ăp, âu, inh"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: đường (ương), lớp (ơp), cây/đây (ây), tiếng (iêng).",
+      "questionId": "k1_c4_tn_0972",
+      "id": 1362
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nMẹ về gánh nắng\nQuẩy gánh hàng rong\nGiọt mồ hôi mặn\nƯớt áo lưng còng.",
+      "options": {
+        "A": "ăng, ong, ot, ươt",
+        "B": "ang, ông, ôt, uôt",
+        "C": "ân, ung, ơt, ươc",
+        "D": "ăng, ưng, ăt, êt"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: nắng (ăng), rong/còng (ong), giọt (ot), ướt (ươt).",
+      "questionId": "k1_c4_tn_0973",
+      "id": 1363
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nHương bưởi thơm ngát\nLan tỏa khắp vườn\nĐàn ong chăm chỉ\nTìm mật ngọt hương.",
+      "options": {
+        "A": "ươi, at, ươn, ât",
+        "B": "uôi, ăt, uôn, at",
+        "C": "ơi, ôt, ôn, ăt",
+        "D": "ươi, êt, ươm, ôt"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: bưởi (ươi), ngát (at), vườn (ươn), mật (ât).",
+      "questionId": "k1_c4_tn_0974",
+      "id": 1364
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nCây bàng lá đỏ\nĐứng gác sân trường\nChờ đàn em nhỏ\nCắp sách đến trường.",
+      "options": {
+        "A": "ang, ưng, ân, ach",
+        "B": "ăng, ung, ăn, êch",
+        "C": "ông, êng, an, ich",
+        "D": "ang, ơng, ên, ac"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: bàng (ang), đứng (ưng), sân (ân), sách (ach).",
+      "questionId": "k1_c4_tn_0975",
+      "id": 1365
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nDòng suối trong vắt\nChảy qua khe sâu\nĐá cuội lấp lánh\nSoi bóng nhịp cầu.",
+      "options": {
+        "A": "uôi, ăt, âu, anh",
+        "B": "ươi, at, au, ênh",
+        "C": "ôi, ât, êu, inh",
+        "D": "uôi, et, ao, ăng"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: suối (uôi), vắt (ăt), sâu/cầu (âu), lánh (anh).",
+      "questionId": "k1_c4_tn_0976",
+      "id": 1366
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nTrang sách mở ra\nBao điều kỳ diệu\nThế giới rộng lớn\nHiện lên diệu kỳ.",
+      "options": {
+        "A": "ang, ach, iêu, ên",
+        "B": "ăng, êch, ươu, en",
+        "C": "ông, ich, iêc, in",
+        "D": "ang, ac, uôi, ân"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: trang (ang), sách (ach), điều/diệu (iêu), lên/hiện (ên/iên -> lên là ên).",
+      "questionId": "k1_c4_tn_0977",
+      "id": 1367
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào chỉ gồm các vần xuất hiện trong khổ thơ sau?\n\nGió thu se lạnh\nKhẽ lay mành tre\nTiếng dế rả rích\nGọi mùa thu về.",
+      "options": {
+        "A": "anh, ay, iêng, ich",
+        "B": "ênh, ây, iên, ach",
+        "C": "inh, ai, êng, êch",
+        "D": "anh, ây, iêc, it"
+      },
+      "answer": "A",
+      "explanation": "Trong khổ thơ có: lạnh (anh), lay (ay), tiếng (iêng), rích (ich).",
+      "questionId": "k1_c4_tn_0978",
+      "id": 1368
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
+      "elements": [
+        "t",
+        "r",
+        "u",
+        "n",
+        "g",
+        "t",
+        "h",
+        "ự",
+        "c"
+      ],
+      "answer": "trung thực",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"trung thực\".",
+      "questionId": "k1_c4_sx_0099",
+      "id": 1369
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
+      "elements": [
+        "k",
+        "h",
+        "i",
+        "ê",
+        "m",
+        "t",
+        "ố",
+        "n"
+      ],
+      "answer": "khiêm tốn",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"khiêm tốn\".",
+      "questionId": "k1_c4_sx_0100",
+      "id": 1370
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
+      "elements": [
+        "n",
+        "h",
+        "â",
+        "n",
+        "h",
+        "ậ",
+        "u"
+      ],
+      "answer": "nhân hậu",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"nhân hậu\".",
+      "questionId": "k1_c4_sx_0101",
+      "id": 1371
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
+      "elements": [
+        "k",
+        "i",
+        "ê",
+        "n",
+        "t",
+        "r",
+        "ì"
+      ],
+      "answer": "kiên trì",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"kiên trì\".",
+      "questionId": "k1_c4_sx_0102",
+      "id": 1372
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ đức tính tốt.",
+      "elements": [
+        "t",
+        "i",
+        "ế",
+        "t",
+        "k",
+        "i",
+        "ệ",
+        "m"
+      ],
+      "answer": "tiết kiệm",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"tiết kiệm\".",
+      "questionId": "k1_c4_sx_0103",
+      "id": 1373
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ tinh thần tập thể.",
+      "elements": [
+        "đ",
+        "o",
+        "à",
+        "n",
+        "k",
+        "ế",
+        "t"
+      ],
+      "answer": "đoàn kết",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"đoàn kết\".",
+      "questionId": "k1_c4_sx_0104",
+      "id": 1374
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ thái độ học tập.",
+      "elements": [
+        "n",
+        "g",
+        "h",
+        "i",
+        "ê",
+        "m",
+        "t",
+        "ú",
+        "c"
+      ],
+      "answer": "nghiêm túc",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"nghiêm túc\".",
+      "questionId": "k1_c4_sx_0105",
+      "id": 1375
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "SX",
+      "question": "Sắp xếp các chữ cái sau thành từ chỉ quê hương đất nước.",
+      "elements": [
+        "q",
+        "u",
+        "ê",
+        "h",
+        "ư",
+        "ơ",
+        "n",
+        "g"
+      ],
+      "answer": "quê hương",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"quê hương\".",
+      "questionId": "k1_c4_sx_0106",
+      "id": 1376
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "đ, ă, ê, ô, ư",
+        "B": "ă, đ, ê, ô, ư",
+        "C": "ă, đ, ô, ê, ư",
+        "D": "ă, đ, ê, ư, ô"
+      },
+      "answer": "B",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"ă, đ, ê, ô, ư\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0979",
+      "id": 1377
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "g, b, l, s, y",
+        "B": "b, l, g, s, y",
+        "C": "b, g, l, s, y",
+        "D": "b, g, s, l, y"
+      },
+      "answer": "C",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"b, g, l, s, y\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0980",
+      "id": 1378
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "d, ê, ơ, i, x",
+        "B": "ê, d, i, ơ, x",
+        "C": "d, i, ê, ơ, x",
+        "D": "d, ê, i, ơ, x"
+      },
+      "answer": "D",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"d, ê, i, ơ, x\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0981",
+      "id": 1379
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "â, c, e, h, n",
+        "B": "c, â, e, h, n",
+        "C": "â, e, c, h, n",
+        "D": "â, c, h, e, n"
+      },
+      "answer": "A",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"â, c, e, h, n\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0982",
+      "id": 1380
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "g, đ, k, o, r",
+        "B": "đ, g, k, o, r",
+        "C": "đ, k, g, o, r",
+        "D": "đ, g, r, o, k"
+      },
+      "answer": "B",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"đ, g, k, o, r\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0983",
+      "id": 1381
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "b, i, d, m, q",
+        "B": "d, b, i, m, q",
+        "C": "b, d, i, m, q",
+        "D": "b, d, q, m, i"
+      },
+      "answer": "C",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"b, d, i, m, q\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0984",
+      "id": 1382
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "ă, e, u, p, l",
+        "B": "e, ă, l, p, u",
+        "C": "ă, l, e, p, u",
+        "D": "ă, e, l, p, u"
+      },
+      "answer": "D",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"ă, e, l, p, u\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0985",
+      "id": 1383
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Đáp án nào sắp xếp đúng thứ tự các chữ trong bảng chữ cái?",
+      "options": {
+        "A": "c, đ, h, ơ, t",
+        "B": "đ, c, h, ơ, t",
+        "C": "c, h, đ, ơ, t",
+        "D": "c, đ, t, ơ, h"
+      },
+      "answer": "A",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"c, đ, h, ơ, t\" được sắp xếp đúng.",
+      "questionId": "k1_c4_tn_0986",
+      "id": 1384
     }
   ],
   "actualPercentages": {
