@@ -2,9 +2,9 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 1949,
+  "totalQuestions": 1945,
   "typeDistribution": {
-    "TN": 1183,
+    "TN": 1179,
     "CHON": 133,
     "DT": 367,
     "SX": 133,
@@ -667,7 +667,6 @@
       },
       "questionNumber": 34
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
@@ -11999,7 +11998,6 @@
       ],
       "questionNumber": 638
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
@@ -18300,7 +18298,6 @@
       "questionId": "k2_c1_tn_0599",
       "questionNumber": 970
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
@@ -35496,23 +35493,6 @@
       "type": "TN",
       "questionId": "k2_c1_tn_1222",
       "questionNumber": 1938
-    },
-    {
-      "question": "Từ ngữ nào dưới đây không mắc lỗi chính tả?",
-      "options": {
-        "A": "Kính mắt",
-        "B": "Kính măt",
-        "C": "Cính mắt",
-        "D": "Khính mắt"
-      },
-      "answer": "A",
-      "explanation": "Âm k đi trước âm i tạo thành “kính”, vần ăt tạo thành “mắt”.",
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_1_VONG_LOAI",
-      "type": "TN",
-      "questionId": "k2_c1_tn_1223",
-      "questionNumber": 1939
     },
     {
       "question": "Cách viết nào dưới đây là đúng chính tả tiếng Việt?",

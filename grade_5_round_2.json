@@ -5732,15 +5732,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0302",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Khi thời cơ đã chính muồi, cả đội quyết định triển khai kế hoạch đã bàn bạc từ trước. Nhờ sự phối hợp nhịp nhàng, kết quả đạt được thật rực rỡ.\"",
       "options": {
-        "A": "Xiêng năng",
-        "B": "Xạch xẽ",
-        "C": "Xẵn xàng",
-        "D": "Siêng năng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "'siêng năng' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'chính muồi' (đúng: chín muồi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5844,15 +5844,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0309",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Đứng trước những lời nhận xét khắt khe, bạn Nam vẫn giữ được tinh thần lạt quan. Bạn ấy luôn lắng nghe một cách cầu thị để trau dồi bản thân từng ngày.\"",
       "options": {
-        "A": "Cẻ",
-        "B": "Cì lạ",
-        "C": "Kỉ niệm",
-        "D": "Cết quả"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "Theo quy tắc chính tả: Âm /k/ viết là 'k' khi đứng trước e, ê, i, y; viết là 'c' trước a, ă, â, o, ô, ơ, u, ư; viết là 'q' khi kết hợp âm đệm 'u'.. Từ đúng là 'kỉ niệm'."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'lạt quan' (đúng: lạc quan)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5956,15 +5956,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0316",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Việc bỏ qua những lỗi nhỏ tưởng chừng vô hại nhưng vô hình chung lại tạo thành thói quen xấu. Vì thế, chúng ta cần rèn tính cẩn thận và tỉ mỹ ngay từ khi còn ngồi trên ghế nhà trường.\"",
       "options": {
-        "A": "Xáng xớm",
-        "B": "Sấm sét",
-        "C": "Xôi nổi",
-        "D": "Xiêng năng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "'sấm sét' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 2 từ viết sai chính tả: 'vô hình chung' (đúng: vô hình trung), 'tỉ mỹ' (đúng: tỉ mỉ)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6036,15 +6036,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0321",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Bức tranh phong cảnh quê hương được bạn Lan vẽ với gam màu nhẹ nhàng, lảng mạn. Từng nét cọ mềm mại thể hiện sự nâng niu và tình yêu sâu sắc dành cho mảnh đất nơi em sinh ra.\"",
       "options": {
-        "A": "Xôi nổi",
-        "B": "Xáng xớm",
-        "C": "Dòng sông",
-        "D": "Xừng xững"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "'dòng sông' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'lảng mạn' (đúng: lãng mạn)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6132,15 +6132,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0327",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trước khi đưa ra kết luận cuối cùng, nhóm nghiên cứu đã đặt ra nhiều giả thiết khác nhau. Mỗi phương án đều được phân tích kĩ càng dựa trên các số liệu thực tế.\"",
       "options": {
-        "A": "Gép hình",
-        "B": "Ghẹ xanh",
-        "C": "Gềnh thác",
-        "D": "Gé thăm"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "B",
-      "explanation": "Theo quy tắc chính tả: Âm /g/ viết là 'gh' khi đứng trước e, ê, i; viết là 'g' trước các nguyên âm còn lại.. Từ đúng là 'ghẹ xanh'."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'giả thiết' (đúng: giả thuyết)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6404,15 +6404,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0344",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Buổi lễ khai giảng diễn ra trang trọng dưới ánh nắng thu dịu nhẹ. Tiếng trống trường rộn rã khiến lòng em sao xuyến, tự hào về truyền thống hiếu học của ngôi trường.\"",
       "options": {
-        "A": "Ghi chép",
-        "B": "Gềnh thác",
-        "C": "Gép hình",
-        "D": "Gé thăm"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "A",
-      "explanation": "Theo quy tắc chính tả: Âm /g/ viết là 'gh' khi đứng trước e, ê, i; viết là 'g' trước các nguyên âm còn lại.. Từ đúng là 'ghi chép'."
+      "explanation": "Có 1 từ viết sai chính tả: 'sao xuyến' (đúng: xao xuyến)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6852,15 +6852,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0372",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Sau cơn mưa rào, khu vườn bỗng trở nên tươi mát lạ thường. Những chùm nhãn xum xuê trĩu quả đung đưa nhẹ nhàng trong làn gió sớm.\"",
       "options": {
-        "A": "Nực lượng",
-        "B": "Nấp nánh",
-        "C": "Lá cây",
-        "D": "Nàm việc"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "'lá cây' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'xum xuê' (đúng: sum suê)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6868,15 +6868,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0373",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trong cuộc họp lớp, ai cũng băng khoăng khi chưa tìm được người phụ trách đội văn nghệ. May sao, bạn Hà đã xung phong nhận nhiệm vụ và hoàn thành rất chỉnh chu.\"",
       "options": {
-        "A": "Gé thăm",
-        "B": "Gềnh thác",
-        "C": "Gi chép",
-        "D": "Ghềnh thác"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "Theo quy tắc chính tả: Âm /g/ viết là 'gh' khi đứng trước e, ê, i; viết là 'g' trước các nguyên âm còn lại.. Từ đúng là 'ghềnh thác'."
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: 'băng khoăng' (đúng: băn khoăn), 'chỉnh chu' (đúng: chỉn chu)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6884,15 +6884,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0374",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Ông ngoại em có tính cách điềm đạm, ăn nói rất chậm dãi và từ tốn. Mỗi câu chuyện ông kể đều chứa đựng biết bao bài học sâu sắc về lòng chung thực.\"",
       "options": {
-        "A": "Chăm chĩ",
-        "B": "Mở cửa",
-        "C": "Nhõ nhắn",
-        "D": "Cũ cải"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "'mở cửa' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 2 từ viết sai chính tả: 'chậm dãi' (đúng: chậm rãi), 'chung thực' (đúng: trung thực)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6900,15 +6900,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0375",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Nhà trường luôn khuyến khích học sinh sử dụng sách tham khảo một cách hợp lí. Việc đọc sách thường xuyên giúp các em mở rộng vốn từ và rèn luyện chí tuệ.\"",
       "options": {
-        "A": "Dơm dạ",
-        "B": "Con dùa",
-        "C": "Khu dừng",
-        "D": "Khu rừng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "'khu rừng' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "A",
+      "explanation": "Có 1 từ viết sai chính tả: 'chí tuệ' (đúng: trí tuệ)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6916,15 +6916,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0376",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Dù thời tiết không thuận lợi nhưng buổi lao động công ích vẫn không bị chì hoãn. Các bạn học sinh đều tập chung cao độ để hoàn thành phần việc của tổ mình đúng giờ.\"",
       "options": {
-        "A": "Ngĩ ngợi",
-        "B": "Nghèo khó",
-        "C": "Nghỉ nghơi",
-        "D": "Ngề nghiệp"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Theo quy tắc chính tả: Âm /ng/ viết là 'ngh' khi đứng trước e, ê, i; viết là 'ng' trước các nguyên âm còn lại.. Từ đúng là 'nghèo khó'."
+      "explanation": "Có 2 từ viết sai chính tả: 'chì hoãn' (đúng: trì hoãn), 'tập chung' (đúng: tập trung)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6932,15 +6932,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0377",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Cô giáo luôn dạy chúng em phải biết giữ dìn vệ sinh chung và bảo vệ môi trường xanh. Đừng bao giờ có thái độ bàng quang trước những hành động xả rác bừa bãi.\"",
       "options": {
-        "A": "Ghen tị",
-        "B": "Gé thăm",
-        "C": "Gen tị",
-        "D": "Gẹ xanh"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "Theo quy tắc chính tả: Âm /g/ viết là 'gh' khi đứng trước e, ê, i; viết là 'g' trước các nguyên âm còn lại.. Từ đúng là 'ghen tị'."
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: 'giữ dìn' (đúng: giữ gìn), 'bàng quang' (đúng: bàng quan)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6948,15 +6948,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0378",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trong truyện cổ tích, nhân vật người em luôn hiền lành, cần cù và giành dụm từng đồng lẻ. Cuối cùng, người ở hiền đã gặp lành, có một kết cuộc thật viên mãn.\"",
       "options": {
-        "A": "Rộn ràng",
-        "B": "Dực dỡ",
-        "C": "Dâm dan",
-        "D": "Dèn luyện"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "A",
-      "explanation": "'rộn ràng' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 1 từ viết sai chính tả: 'giành dụm' (đúng: dành dụm)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6964,15 +6964,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0379",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Hai bên đã giằng co quyết liệt suốt nhiều phút để tranh giành quả bóng. Nhờ tinh thần đồng đội, các cầu thủ nhí đã xử trí tình huống rất sắc xảo.\"",
       "options": {
-        "A": "Lòng dũng cảm",
-        "B": "Nực lượng",
-        "C": "Nòng dũng cảm",
-        "D": "Nớn khôn"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "A",
-      "explanation": "'lòng dũng cảm' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 1 từ viết sai chính tả: 'sắc xảo' (đúng: sắc sảo)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6980,15 +6980,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0380",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Cả tuần nay, mẹ em luôn chăn trở về việc sắp xếp thời gian ôn thi cho em. Mẹ muốn em vừa học tốt vừa có thời gian nghỉ ngơi, không phải chạy đua một cách bạc mạng.\"",
       "options": {
-        "A": "Nge ngóng",
-        "B": "Ngề nghiệp",
-        "C": "Ngĩ ngợi",
-        "D": "Nghĩ ngợi"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "Theo quy tắc chính tả: Âm /ng/ viết là 'ngh' khi đứng trước e, ê, i; viết là 'ng' trước các nguyên âm còn lại.. Từ đúng là 'nghĩ ngợi'."
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: 'chăn trở' (đúng: trăn trở), 'bạc mạng' (đúng: bạt mạng)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6996,15 +6996,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0381",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Kì nghỉ hè năm nay, gia đình em dự định đi thăm quan vịnh Hạ Long. Bố đã đặt vé từ sớm để tránh tình trạng chậm rễ hoặc hết chỗ vào mùa cao điểm.\"",
       "options": {
-        "A": "Nghệ thuật",
-        "B": "Ngệ thuật",
-        "C": "Ngĩ ngợi",
-        "D": "Nge ngóng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "Theo quy tắc chính tả: Âm /ng/ viết là 'ngh' khi đứng trước e, ê, i; viết là 'ng' trước các nguyên âm còn lại.. Từ đúng là 'nghệ thuật'."
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: 'thăm quan' (đúng: tham quan), 'chậm rễ' (đúng: chậm trễ)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -7012,15 +7012,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0382",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Tình hửu nghị giữa các bạn học sinh hai lớp kết nghĩa ngày càng bền chặt. Mọi người thường xuyên chao đổi sách vở và cùng nhau tham gia các hoạt động ngoại khóa.\"",
       "options": {
-        "A": "Dơm dạ",
-        "B": "Râm ran",
-        "C": "Dèn luyện",
-        "D": "Khu dừng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "'râm ran' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 2 từ viết sai chính tả: 'hửu nghị' (đúng: hữu nghị), 'chao đổi' (đúng: trao đổi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

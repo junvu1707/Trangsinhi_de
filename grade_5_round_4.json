@@ -4,11 +4,11 @@
   "level": "CAP_4_VONG_TINH",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1315,
+  "totalQuestions": 1253,
   "typeDistribution": {
     "NOI": 80,
     "CHON": 133,
-    "TN": 858,
+    "TN": 796,
     "DT": 192,
     "SX": 52
   },
@@ -8054,15 +8054,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k5_c4_tn_0267",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trong buổi tổng kết năm học, cô giáo đã biểu dương những học sinh đạt thành tích suất sắc. Dưới sân trường, tán phượng vĩ xum xuê tỏa bóng mát cho cả buổi lễ.\"",
       "options": {
-        "A": "sắp sếp",
-        "B": "sạch sẽ",
-        "C": "mùa xen",
-        "D": "xáng xớm"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "'sạch sẽ' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh.",
+      "explanation": "Có 2 từ viết sai chính tả: 'suất sắc' (đúng: xuất sắc), 'xum xuê' (đúng: sum suê).",
       "id": "k5_c4_tn_0267"
     },
     {
@@ -8224,15 +8224,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k5_c4_tn_0278",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trước kì thi quan trọng, ai cũng cần giữ tâm lí lạt quan và sức khỏe tốt. Đừng quá lo âu hay thức khuya học bài một cách bạc mạng kẻo ảnh hưởng đến kết quả.\"",
       "options": {
-        "A": "nghỉ nghơi",
-        "B": "nghèo khó",
-        "C": "nghiêng ngiêng",
-        "D": "ngĩ ngợi"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Theo quy tắc chính tả: Âm /ng/ viết là 'ngh' khi đứng trước e, ê, i; viết là 'ng' trước các nguyên âm còn lại.. Từ đúng là 'nghèo khó'.",
+      "explanation": "Có 2 từ viết sai chính tả: 'lạt quan' (đúng: lạc quan), 'bạc mạng' (đúng: bạt mạng).",
       "id": "k5_c4_tn_0278"
     },
     {
@@ -8648,15 +8648,15 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Từ nào viết đúng?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Cuốn sách mới xuất bản đã nhận được sự đón nhận nồng nhiệt từ đông đảo đọc giả nhỏ tuổi. Nội dung sách được trình bày súc tích, hình ảnh minh họa rất chỉnh chu và sinh động.\"",
       "options": {
-        "A": "ghế đá",
-        "B": "gế đá",
-        "C": "ghế dá",
-        "D": "ghế đả"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "“Ghế” viết gh trước ê; “đá” dùng dấu sắc.",
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: 'đọc giả' (đúng: độc giả), 'chỉnh chu' (đúng: chỉn chu).",
       "questionId": "k5_c4_tn_0303",
       "id": "k5_c4_tn_0303"
     },
@@ -8699,15 +8699,15 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Từ nào viết đúng quy tắc c/k/q?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Sau khi sát nhập hai phân xưởng, năng suất lao động đã tăng lên rõ rệt. Ban giám đốc quyết định bổ xung thêm trang thiết bị hiện đại để đáp ứng nhu cầu mới.\"",
       "options": {
-        "A": "qể chuyện",
-        "B": "kể chuyện",
-        "C": "kưởi",
-        "D": "cể chuyện"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Âm /k/ trước e viết bằng k.",
+      "explanation": "Có 2 từ viết sai chính tả: 'sát nhập' (đúng: sáp nhập), 'bổ xung' (đúng: bổ sung).",
       "questionId": "k5_c4_tn_0306",
       "id": "k5_c4_tn_0306"
     },
@@ -8784,15 +8784,15 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Từ nào viết đúng chính tả?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trên con đường làng ngoằn nghèo, những bác nông dân đang chậm dãi dắt trâu ra đồng. Bầu trời phía đông hửng sáng báo hiệu một ngày mới bình yên và sáng lạng.\"",
       "options": {
-        "A": "nghỉ ngơi",
-        "B": "nghĩ ngơi",
-        "C": "ngỉ ngơi",
-        "D": "nghỉ nghơi"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "“Nghỉ ngơi” viết đúng với ngh trước i.",
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: 'ngoằn nghèo' (đúng: ngoằn ngoèo), 'chậm dãi' (đúng: chậm rãi), 'sáng lạng' (đúng: xán lạn).",
       "questionId": "k5_c4_tn_0311",
       "id": "k5_c4_tn_0311"
     },
@@ -8835,15 +8835,15 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Từ nào viết đúng quy tắc g/gh?",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Khi được giao nhiệm vụ mới, em luôn cố gắn tìm hiểu thật kỷ lưỡng trước khi bắt tay vào làm. Nhờ vậy, công việc luôn diễn ra trôi chảy, hạn chế tối đa mọi sơ xuất.\"",
       "options": {
-        "A": "ghe thăm",
-        "B": "ghim giấy",
-        "C": "ghế gỗ viết “gế”",
-        "D": "gim giấy"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "B",
-      "explanation": "“Ghim” viết gh trước i.",
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: 'cố gắn' (đúng: cố gắng), 'kỷ lưỡng' (đúng: kĩ lưỡng), 'sơ xuất' (đúng: sơ suất).",
       "questionId": "k5_c4_tn_0314",
       "id": "k5_c4_tn_0314"
     },
@@ -16128,261 +16128,6 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k5_c4_tn_1362",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên một loài chim\nBỏ sắc thành thứ con người ngửi xem\nThêm huyền thành quả ăn kèm\nThêm nặng màu sắc bóng đêm ngút ngàn.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Khướu - mùi - sung - đen",
-        "B": "Khướu - khươu - khườu - khượu",
-        "C": "Cắt - căt - cằt - cặt",
-        "D": "Cú - cu - cù - cụ"
-      },
-      "answer": "D",
-      "explanation": "Để nguyên chim 'cú'; bỏ sắc thành chim 'cu' (hoặc ngửi mùi 'cu' hương); thêm huyền thành con 'cù' củ kiệu; thêm nặng thành 'cụ' già.",
-      "id": "k5_c4_tn_1362"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1363",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên lấp lánh trên trời\nBớt đầu thành chỗ cá bơi tung tăng\nThêm nặng vẽ đẹp ai bằng\nThêm huyền kết nghĩa bạn thân chan hòa.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Sao - ao - gạo - cào",
-        "B": "Thiên - hiên - thiện - thiền",
-        "C": "Trăng - răng - trặng - trằng",
-        "D": "Sao - ao - họa - hòa"
-      },
-      "answer": "D",
-      "explanation": "Để nguyên 'sao' lấp lánh; bỏ chữ 's' thành 'ao' cho cá bơi; thêm nặng (họa) vẽ tranh; thêm huyền (hòa) chan hòa.",
-      "id": "k5_c4_tn_1363"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1364",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên giúp đỡ người nghèo\nThêm huyền bóng mát ngả theo bóng chiều\nThêm sắc rực rỡ bấy nhiêu\nLà màu cờ đỏ thân yêu tự hào.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Ban - bàn - bán",
-        "B": "Thấm - thầm - thắm",
-        "C": "Cứu - cừu - cữu",
-        "D": "Phù - phủ - phú"
-      },
-      "answer": "A",
-      "explanation": "Để nguyên 'ban' phát giúp đỡ; thêm huyền thành cái 'bàn' hoặc bóng râm; thêm sắc 'bán' mua hoặc lá cờ màu đỏ 'thắm' (trong biến thể từ Thắm).",
-      "id": "k5_c4_tn_1364"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1365",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên em bẻ làm đôi\nThêm huyền chở khách ngược xuôi sông dài\nThêm sắc làm sạch móng tay\nĐổi nặng thành chỗ cấy cày quanh năm.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Đôi - đồi - đối - đội",
-        "B": "Cây - cầy - cấy - cậy",
-        "C": "Que - què - qué - quẹ",
-        "D": "Bẻ - bè - bé - bẹ"
-      },
-      "answer": "C",
-      "explanation": "Để nguyên chiếc 'que' bẻ làm đôi; thêm huyền thành con 'què' hoặc chiếc 'bè' (từ Que/Bè).",
-      "id": "k5_c4_tn_1365"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1366",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên làm bạn với nồi\nCó huyền lấp lánh chân trời lung linh\nThêm sắc thành quả trên cành\nThay nặng giặt giũ gia đình ngày đông.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Soong - xòng - xóng - xọng",
-        "B": "Niêu - nhiều - niếu - niệm",
-        "C": "Vung - vùng - vúng - vụng",
-        "D": "Chảo - chào - cháo - chạo"
-      },
-      "answer": "C",
-      "explanation": "Để nguyên cái 'vung' đậy nồi; thêm huyền là 'vùng' trời lung linh; thêm sắc quả 'vúng'; thêm nặng là khéo hay 'vụng'.",
-      "id": "k5_c4_tn_1366"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1367",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chẳng thiếu chẳng thừa\nThêm hỏi hoa nở bốn mùa ngát hương\nThêm huyền chỉ dẫn đường đi\nThêm nặng đắp lũy hộ đê giữ làng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Đầy - đẩy - đày - đậy",
-        "B": "Tròn - trỏn - trón - trọn",
-        "C": "Vừa - vựa - vứa - vưa",
-        "D": "Đủ - đũ - đù - đụ"
-      },
-      "answer": "D",
-      "explanation": "Để nguyên 'đủ' là vừa vặn không thừa thiếu; có huyền chỉ dẫn đường; thêm nặng đắp 'đê/đụ'.",
-      "id": "k5_c4_tn_1367"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1368",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên hạt ngọc nhà nông\nNấu thành cơm dẻo ấm lòng sớm trưa\nThay sắc thét giữa cơn mưa\nThay huyền nằm giữa đôi bờ nước reo.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Gạo - gáo - gào",
-        "B": "Lúa - sấm - đò",
-        "C": "Thóc - sét - mương",
-        "D": "Cơm - cớm - cờm"
-      },
-      "answer": "A",
-      "explanation": "Để nguyên hạt 'gạo'; thay sắc thành tiếng 'gáo' hoặc tiếng sấm 'gào' thét; thay huyền là 'gào'.",
-      "id": "k5_c4_tn_1368"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1369",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là quả chua chua\nNấu canh giải nhiệt ngày hè thơm ngon\nThêm hỏi chỉ việc bế bồng\nThêm sắc rực sáng soi cùng đêm trăng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Khế - khể - khê",
-        "B": "Chanh - chảnh - chánh",
-        "C": "Me - mẻ - mé",
-        "D": "Sấu - sẩu - sâu"
-      },
-      "answer": "C",
-      "explanation": "Để nguyên quả 'me' nấu canh chua; thêm hỏi thành 'mẻ' bồng bế/mẹ bồng hoặc san sẻ; thêm sắc thành 'mé'.",
-      "id": "k5_c4_tn_1369"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1370",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên một loài hoa\nThơm lừng góc phố mỗi mùa thu sang\nBỏ đầu thành chốn mênh mang\nSóng xô bờ cát rộn ràng sớm trưa.\"\nĐó là chữ gì?",
-      "options": {
-        "A": "Hoa sữa - bữa",
-        "B": "Hoa sen - en",
-        "C": "Hoa hồng - đồng",
-        "D": "Hoa cúc - úc"
-      },
-      "answer": "D",
-      "explanation": "Hoa 'cúc' đặc trưng mùa thu; bỏ âm đầu 'c' thành 'Úc' (châu Úc/đại dương mênh mông).",
-      "id": "k5_c4_tn_1370"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1371",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là ngọn đuốc hồng\nNở bung rực rỡ giữa đầm bùn tanh\nThêm huyền thành quả ngọt lành\nBỏ hạt ép nước mời anh uống cùng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cam - càm",
-        "B": "Sen - sèn",
-        "C": "Súng - sùng",
-        "D": "Lê - lề"
-      },
-      "answer": "B",
-      "explanation": "Để nguyên hoa 'sen' ngát hương giữa bùn; thêm huyền là quả 'sèn'.",
-      "id": "k5_c4_tn_1371"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1372",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đo góc bằng chì\nThêm huyền dùng để vẽ đường thẳng ngay\nThêm sắc vượt núi cao dày\nThêm hỏi gãy gập chẳng tài nào đi.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Com - còm - cóm - cỏm",
-        "B": "Ke - kè - ké - kẻ",
-        "C": "Bút - bùt - bút - bủt",
-        "D": "Thước - thược"
-      },
-      "answer": "B",
-      "explanation": "Thước 'ke' đo góc vuông; thêm huyền là 'kè' đê/thước kẻ; thêm sắc là 'ké'; thêm hỏi là 'kẻ' đường.",
-      "id": "k5_c4_tn_1372"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1373",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên vật để ngồi\nThêm huyền gặm cỏ trên đồi bao la\nThêm hỏi dệt áo tặng bà\nThêm sắc rọi sáng gian nhà ấm êm.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Chiếu - chiều - chiếu - chiệu",
-        "B": "Đôn - dồn - đốn - dộn",
-        "C": "Bàn - bản - bán - bạn",
-        "D": "Ghế - ghề - ghể - ghệ"
-      },
-      "answer": "D",
-      "explanation": "Để nguyên cái 'ghế' để ngồi; thêm huyền gặm cỏ 'ghề'; thêm hỏi 'ghể'; thêm sắc 'ghế'.",
-      "id": "k5_c4_tn_1373"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1374",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên quả ngọt đỏ tươi\nĂn vào bổ mắt, nụ cười thêm xinh\nBỏ đầu thành tiếng rung rinh\nReo vui cùng gió bình minh rạng ngời.\"\nĐó là chữ gì?",
-      "options": {
-        "A": "Nho - ho",
-        "B": "Gấc - ấc",
-        "C": "Dâu - âu",
-        "D": "Cà chua - à chua"
-      },
-      "answer": "C",
-      "explanation": "Để nguyên quả 'dâu' đỏ mọng; bỏ chữ 'd' thành 'âu' yếm hoặc tiếng âu ca.",
-      "id": "k5_c4_tn_1374"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1375",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên giúp bé viết bài\nThêm huyền là bạn dùi mài bút nghiên\nThêm sắc chớp giật liên miên\nThêm nặng công đức nhớ ơn sinh thành.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Bảng - bàng - báng - bạn",
-        "B": "Bút - bùt - bút - bụt",
-        "C": "Tập - tặp - tấp - tật",
-        "D": "Mực - mực - mức - mực"
-      },
-      "answer": "B",
-      "explanation": "Cây 'bút' viết bài; thêm huyền 'bùt'; thêm sắc 'bút'; thêm nặng ông 'Bụt' hiền lành độ trì.",
-      "id": "k5_c4_tn_1375"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1376",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên hạt trắng nuôi đời\nBỏ đầu thành họ người tài nước Nam\nThêm huyền ngập nước đồng hoang\nThêm nặng công việc lo toan sớm chiều.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Gạo - áo - gào - gạo",
-        "B": "Thóc - hóc - thòc - thọc",
-        "C": "Cơm - ơm - cờm - cợm",
-        "D": "Ngô - gô - ngồ - ngộ"
-      },
-      "answer": "A",
-      "explanation": "Hạt 'gạo' nuôi đời; bỏ 'g' thành họ 'Áo'/họ người; thêm huyền 'gào'; thêm nặng là hạt gạo.",
-      "id": "k5_c4_tn_1376"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k5_c4_tn_1377",
       "question": "Giải câu đố chữ sau:\n\"Để nguyên một nét cong tròn\nO tròn như quả trứng gà bé xinh\nThêm râu đội nón lung linh\nThành chữ gì đó học sinh đến trường?\"\nĐó là các chữ cái nào?",
       "options": {
@@ -16417,448 +16162,6 @@
       "grade": "KHOI_5",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k5_c4_tn_1379",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên bay lượn trời cao\nThêm sắc rực rỡ ngôi sao sáng ngời\nThêm nặng đầm ấm một đời\nSum họp con cháu tiếng cười reo vui.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Gió - gió - giọ",
-        "B": "Cánh - cánh - cạnh",
-        "C": "Mây - mấy - mậy",
-        "D": "Chim - chím - chịm"
-      },
-      "answer": "C",
-      "explanation": "Đám 'mây' bay trời cao; thêm sắc 'mấy'; thêm nặng 'mậy'.",
-      "id": "k5_c4_tn_1379"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1380",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên che chở mái đầu\nThêm huyền soi tỏ sông sâu nước tràn\nThêm hỏi chim hót rộn ràng\nThêm sắc tỏa nhiệt xua tan lạnh lùng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Ô - ồ - ổ - ố",
-        "B": "Mũ - mù - mủ - mũ",
-        "C": "Khăn - khằn - khẳn - khắn",
-        "D": "Nón - nòn - nỏn - nón"
-      },
-      "answer": "A",
-      "explanation": "Cái 'ô' che đầu; thêm huyền 'ồ' à nước tràn; thêm hỏi cái 'ổ' chim rộn ràng; thêm sắc 'ố' vàng/sốt ấm nóng.",
-      "id": "k5_c4_tn_1380"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1381",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tiếng sủa vang lừng\nBỏ đầu thành chiếc áo lông ấm nồng\nThêm huyền ruộng lúa trổ bông\nBát ngát hương sữa mênh mông phương trời.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Vâu - âu - vầu",
-        "B": "Sủa - ủa - sùa",
-        "C": "Cẩu - ẩu - cẩu",
-        "D": "Gâu - âu - gầu"
-      },
-      "answer": "D",
-      "explanation": "Tiếng chó sủa 'gâu gâu'; bỏ 'g' thành áo 'âu' ấm; thêm huyền 'gầu' tát nước đồng ruộng.",
-      "id": "k5_c4_tn_1381"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1382",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là bạn người cày\nThêm huyền lấp lánh sớm mai giọt sương\nThêm sắc nhọn hoắt lạ thường\nĐâm vào đau nhói dọc đường chông gai.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Bừa - bừa - bứa",
-        "B": "Cày - cày - cáy",
-        "C": "Trâu - trầu - trấu",
-        "D": "Bò - bò - bó"
-      },
-      "answer": "C",
-      "explanation": "Con 'trâu' là bạn người cày; thêm huyền trầu/giọt sương mai đọng lá 'trầu'; thêm sắc vỏ 'trấu' hạt thóc nhọn hoắt.",
-      "id": "k5_c4_tn_1382"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1383",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên rực rỡ ban mai\nThêm huyền chỉ bước chân ai dịu dàng\nThêm sắc bay lượn mênh mang\nNgàn hoa đua nở đượm tràng sắc xuân.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Nắng - nằng - nẵng",
-        "B": "Hương - hường - hướng",
-        "C": "Hồng - hồng - hống",
-        "D": "Mai - mài - mái"
-      },
-      "answer": "D",
-      "explanation": "Hoa 'mai' đón ban mai; thêm huyền 'mài' miệt dịu dàng; thêm sắc 'mái' chèo/mái nhà.",
-      "id": "k5_c4_tn_1383"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1384",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là giọt mồ hôi\nBỏ sắc thành quả trên đồi thơm ngon\nThêm huyền chỉ bước chân dồn\nHọc hành chăm chỉ sớm hôm tới trường.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cơm - cờm - cớm",
-        "B": "Nóng - nong - nòng",
-        "C": "Sức - sực - sực",
-        "D": "Thấm - thâm - thầm"
-      },
-      "answer": "B",
-      "explanation": "Trời 'nóng' toát mồ hôi; bỏ sắc thành quả 'nong'; thêm huyền 'nòng' súng/chân dồn.",
-      "id": "k5_c4_tn_1384"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1385",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tiếng gió lao xao\nThêm sắc rực sáng trời cao ngút ngàn\nThêm nặng bảo vệ xóm làng\nGiữ gìn trật tự bình an muôn nhà.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Vù - vú - vụ",
-        "B": "Rào - ráo - rạo",
-        "C": "Gió - giót - giọt",
-        "D": "Vi vu - ví vu - vị vu"
-      },
-      "answer": "B",
-      "explanation": "Gió 'rào' rạt lao xao; thêm sắc trời hanh 'ráo' nắng rực; thêm nặng hàng 'rạo'/hàng rào canh gác giữ làng.",
-      "id": "k5_c4_tn_1385"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1386",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên dòng sữa ngọt ngào\nThêm huyền nâng bước em vào tương lai\nThêm sắc lấp lánh nắng mai\nThêm hỏi trang sách ngày ngày bé ôn.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Ba - bà - bá - bả",
-        "B": "Mẹ - mè - mé - mẻ",
-        "C": "Bú - bùa - búa - bủa",
-        "D": "Ti - tì - tí - tỉ"
-      },
-      "answer": "A",
-      "explanation": "Người 'ba' kính yêu; thêm huyền người 'bà' nâng bước; thêm sắc người 'bá'; thêm hỏi mồi 'bả'/trang sách mở ra.",
-      "id": "k5_c4_tn_1386"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1387",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên ăn quả ngọt bùi\nThêm sắc đánh bắt cá tươi mạn thuyền\nThêm hỏi mây phủ khắp miền\nThêm nặng tiếng súng vang rền tiến công.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Lê - lế - lể - lệ",
-        "B": "Chuối - chuồi - chuỗi",
-        "C": "Cơm - cớm - cởm - cợm",
-        "D": "Na - ná - nả - nạ"
-      },
-      "answer": "D",
-      "explanation": "Quả 'na' ngọt ngào; thêm sắc cái 'ná' bắn cá/chim; thêm hỏi 'nả' lòng; thêm nặng chiếc mặt 'nạ' chiến sĩ phòng độc.",
-      "id": "k5_c4_tn_1387"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1388",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đơm trái trĩu cành\nBỏ đầu thành bạn đồng hành cùng kim\nThêm nặng là bậc đàn anh\nThương yêu em nhỏ gia đình thuận hòa.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cam - am - cạm",
-        "B": "Mận - ận - mận",
-        "C": "Cây - ây - cậy",
-        "D": "Chỉ - ỉ - chị"
-      },
-      "answer": "D",
-      "explanation": "Cây 'chỉ' (hoặc sợi chỉ làm bạn với kim), bỏ âm đầu c thành râm ran, thêm nặng thành 'chị' thuận hòa.",
-      "id": "k5_c4_tn_1388"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1389",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên thơm ngát nụ cười\nThêm huyền thành quả mọi người đều khen\nThêm hỏi thắp sáng ngọn đèn\nThêm nặng bồi đắp phù sa ruộng đồng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Tươi - cười - rười - rượi",
-        "B": "Xinh - xình - xỉnh - xịnh",
-        "C": "Duyên - chuyền - chuyển - chuyện",
-        "D": "Hoa - hoà - hoả - hoạ"
-      },
-      "answer": "D",
-      "explanation": "Để nguyên bông 'hoa' xinh; thêm huyền 'hòa' thuận; thêm hỏi 'hỏa' thắp sáng đèn lửa; thêm nặng 'họa' vẽ tranh bồi đắp.",
-      "id": "k5_c4_tn_1389"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1390",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đo đất đo lề\nThêm huyền vượt suối băng đèo bon bon\nThêm sắc màu tím hoàng hôn\nThêm nặng bảo vệ nước non yên bình.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Sào - sào - sáo - sạo",
-        "B": "Gang - gàng - gáng - mạng",
-        "C": "Mét - mèt - mét - mẹt",
-        "D": "Thước - thược - thước"
-      },
-      "answer": "A",
-      "explanation": "Một 'sào' ruộng đo đất; thêm huyền chiếc 'sào' chống đò vượt suối; thêm sắc tiếng chim 'sáo'; thêm nặng nói dối 'sạo'.",
-      "id": "k5_c4_tn_1390"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1391",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên sắc trắng tinh khôi\nThêm huyền ngút ngát đất trời mùa đông\nThêm sắc rực rỡ phương đông\nThêm hỏi mầm nhú tươi hồng vươn vai.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Vôi - vồi - vối - vổi",
-        "B": "Tuyết - tuyệt - tuyến",
-        "C": "Băng - bằng - bắng - bẳng",
-        "D": "Bông - bồng - bống - bổng"
-      },
-      "answer": "D",
-      "explanation": "Sợi 'bông' trắng muốt; thêm huyền bế 'bồng'; thêm sắc cá 'bống'; thêm hỏi bay 'bổng' vươn vai.",
-      "id": "k5_c4_tn_1391"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1392",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên quả ngọt ngon\nBỏ đầu thành tiếng trẻ con khóc hờn\nThêm huyền trải khắp thảo nguyên\nĐàn bò gặm cỏ bình yên sớm chiều.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Ổi - ổi - ồi",
-        "B": "Lê - ê - lề",
-        "C": "Nho - ho - nhờ",
-        "D": "Mận - ận - mần"
-      },
-      "answer": "B",
-      "explanation": "Quả 'lê' ngọt mát; bỏ âm đầu 'l' thành tiếng kêu 'ê' a khóc hờn; thêm huyền lề cỏ xanh tươi gặm cỏ.",
-      "id": "k5_c4_tn_1392"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1393",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên giúp đỡ bạn bè\nThêm huyền chở nặng người xe qua đò\nThêm sắc nung gạch ấm lò\nThêm nặng em bé tròn xoe tươi cười.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Đò - đò - đó - đọ",
-        "B": "Cho - chò - chó - chọ",
-        "C": "Giúp - giùm - giúm",
-        "D": "Bè - bè - bé - bẹ"
-      },
-      "answer": "D",
-      "explanation": "Chiếc 'bè' vượt sông chở người xe; thêm sắc đứa 'bé' tươi cười; thêm nặng 'bẹ' ngô đơm hoa.",
-      "id": "k5_c4_tn_1393"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1394",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên nước uống mát lành\nThêm huyền cất giữ áo quần tinh tươm\nThêm sắc rực sáng đêm trường\nThêm nặng xóm nhỏ thân thương quê nhà.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Sữa - sửa - sức - sự",
-        "B": "Kho - khò - khó - khọ",
-        "C": "Trà - trã - trá - trạ",
-        "D": "Chè - chè - ché - chẹ"
-      },
-      "answer": "C",
-      "explanation": "Nước 'trà' thơm mát; thêm huyền chiếc 'trã'; thêm sắc 'trá' hình; thêm nặng trang 'trạ' xóm nhỏ.",
-      "id": "k5_c4_tn_1394"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1395",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên trái nghĩa với dài\nThêm huyền con thú trổ tài leo cây\nThêm sắc thơm nức ngất ngây\nMón ngon mẹ nấu sum vầy bữa trưa.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cộc - cộc - cốc",
-        "B": "Vắn - vằn - vắng",
-        "C": "Ngắn - ngằn - ngắng",
-        "D": "Cụt - cùn - cún"
-      },
-      "answer": "C",
-      "explanation": "Trái nghĩa với dài là 'ngắn'; vần biến thể tiếng Việt miêu tả ngắn dài.",
-      "id": "k5_c4_tn_1395"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1396",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên có cánh biết bay\nĐêm ngày chăm chỉ xây xây tổ mình\nBỏ đầu thì lại thông minh\nĐứng đầu bảng chữ cái mình học vui.\"\nĐó là chữ gì?",
-      "options": {
-        "A": "Ong - ng",
-        "B": "Vẹt - ẹt",
-        "C": "Kiến - iến",
-        "D": "Quạ - uạ"
-      },
-      "answer": "A",
-      "explanation": "Con 'ong' chăm chỉ bay lượn hút mật làm tổ; bỏ đầu 'o' thì còn 'ng' hoặc chữ 'A' đứng đầu bảng chữ cái.",
-      "id": "k5_c4_tn_1396"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1397",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên gieo hạt xuống đồng\nThêm huyền bát ngát ngút ngàn rừng cây\nThêm sắc lóng lánh sớm mai\nGiọt sương đọng ngọn cỏ may ven đường.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Tra - trà - trá",
-        "B": "Trỉa - trĩa - trịa",
-        "C": "Cấy - cầy - cấy",
-        "D": "Gieo - gièo - giéo"
-      },
-      "answer": "A",
-      "explanation": "'Tra' hạt giống vào đất ruộng; thêm huyền cây 'trà' bát ngát đồi chè rừng cây; thêm sắc 'trá'.",
-      "id": "k5_c4_tn_1397"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1398",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là bạn mực đen\nGiúp em viết chữ luyện rèn từng trang\nThêm huyền bóng mát ngút ngàn\nCây cao bóng cả che đàng em đi.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Vở - vờ",
-        "B": "Ngòi - ngòi",
-        "C": "Bút - bùi",
-        "D": "Giấy - giầy"
-      },
-      "answer": "D",
-      "explanation": "Trang 'giấy' trắng tinh; thêm huyền đôi 'giầy' nâng bước chân.",
-      "id": "k5_c4_tn_1398"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1399",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chiếu sáng muôn nơi\nThêm huyền rào rạt mây trôi mưa dầm\nThêm sắc bay bổng tiếng ngân\nKhúc ca hòa nhịp trào dâng tự hào.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Quang - quàng - quáng",
-        "B": "Chiếu - chiều - chiếu",
-        "C": "Đèn - đền - đén",
-        "D": "Rạng - ràng - ráng"
-      },
-      "answer": "A",
-      "explanation": "'Quang' đãng chiếu sáng; thêm huyền 'quàng' khăn đỏ; thêm sắc 'quáng' mắt lấp lánh.",
-      "id": "k5_c4_tn_1399"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1400",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tiếng gáy giục giã\nBáo trời sắp sáng gọi bà dậy mau\nThêm huyền giọt ngọc trước sau\nLăn tăn trên má khi sầu khi vui.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Kê - kề",
-        "B": "Gáy - gày",
-        "C": "Cúc - cùng",
-        "D": "Ó - ò"
-      },
-      "answer": "D",
-      "explanation": "Tiếng gáy 'ó o' gọi bình minh; thêm huyền 'ò' e tiếng đàn hoặc giọt lệ.",
-      "id": "k5_c4_tn_1400"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1401",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đắp đất ven sông\nNgăn dòng nước lũ tràn đồng mùa mưa\nThêm sắc đón gió đung đưa\nTrưa hè mẹ quạt giấc mơ ngọt lành.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Kè - ké",
-        "B": "Đê - đế",
-        "C": "Đập - đấp",
-        "D": "Bờ - bớ"
-      },
-      "answer": "B",
-      "explanation": "Con 'đê' ngăn nước lũ bảo vệ làng xóm; thêm sắc cái 'đế' quạt/đế giày.",
-      "id": "k5_c4_tn_1401"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1402",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên thắp sáng màn đêm\nThêm huyền thơm ngát bên thềm gió bay\nThêm hỏi vượt thác đắng cay\nThêm nặng nuôi nấng tháng ngày lớn khôn.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Sáng - sàng - sảng - sạn",
-        "B": "Đèn - đền - đẻn - đẹn",
-        "C": "Nến - nền - nển - nện",
-        "D": "Lửa - lừa - lữa - lựa"
-      },
-      "answer": "B",
-      "explanation": "Ngọn 'đèn' thắp sáng; thêm huyền ngôi 'đền' thiêng liêng thơm ngát khói hương; thêm nặng đẹn.",
-      "id": "k5_c4_tn_1402"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1403",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên trái nghĩa với buồn\nThêm huyền trải khắp ruộng vườn đồng xa\nThêm hỏi thơm ngát hương hoa\nBúp non chúm chím đậm đà sắc xuân.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Tươi - trười - tưởi",
-        "B": "Hân - hần - hẩn",
-        "C": "Vui - vùi - vủi",
-        "D": "Cười - cừơi - cưỡi"
-      },
-      "answer": "C",
-      "explanation": "'Vui' tươi trái nghĩa với buồn; thêm huyền đất 'vùi' hạt giống trên ruộng đồng nảy mầm.",
-      "id": "k5_c4_tn_1403"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1404",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đựng sách đến trường\nBỏ đầu thành tiếng thân thương gọi bà\nThêm huyền bóng mát ngả qua\nBên bờ giếng ngọc quê nhà bình yên.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cặp - ắp - cắp",
-        "B": "Bao - ao - bào",
-        "C": "Cặp - ặp - cạp",
-        "D": "Túi - úi - tùi"
-      },
-      "answer": "B",
-      "explanation": "Cái 'bao' đựng đồ/sách vở; bỏ đầu thành 'ao' cá; thêm huyền chiếc 'bào' gỗ mượt mà.",
-      "id": "k5_c4_tn_1404"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k5_c4_tn_1405",
       "question": "Giải câu đố chữ sau:\n\"Để nguyên ngắm cảnh trăng rằm\nThêm huyền che chắn đạn bom quân thù\nThêm sắc rực sáng mùa thu\nĐêm rằm tháng Tám vi vu rước đèn.\"\nĐó là những từ nào?",
       "options": {
@@ -16870,363 +16173,6 @@
       "answer": "D",
       "explanation": "'Trông' trăng rằm; thêm huyền 'trồng' cây gây rừng chắn bom đạn; thêm sắc chiếc 'trống' rước đèn Trung thu.",
       "id": "k5_c4_tn_1405"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1406",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên rực rỡ nắng vàng\nThêm huyền xua rét xua tàn mùa đông\nThêm sắc lóng lánh trên sông\nThuyền ai xuôi ngược giữa dòng nước reo.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Nắng - nằng - nẵng",
-        "B": "Hè - hè - hé",
-        "C": "Ấm - ầm - ấm",
-        "D": "Quang - quàng - quáng"
-      },
-      "answer": "C",
-      "explanation": "Khí trời ấm áp nồng nàn xua tan mùa đông buốt giá.",
-      "id": "k5_c4_tn_1406"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1407",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chỉ quả trên cây\nThêm huyền nâng đỡ tháng ngày chở che\nThêm sắc ríu rít bờ tre\nBầy chim ca hát gọi hè xôn xao.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Quả - quạ - quá",
-        "B": "Trái - trài - trãi",
-        "C": "Chùm - chùm - chúm",
-        "D": "Nhánh - nhành - nhánh"
-      },
-      "answer": "D",
-      "explanation": "'Nhánh' cây trên cành; thêm huyền 'nhành' lá chở che bóng mát.",
-      "id": "k5_c4_tn_1407"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1408",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên bát ngát chân trời\nBiển xanh cát trắng muôn người tắm vui\nThêm huyền xua đuổi ngậm ngùi\nThêm nặng đằm thắm nụ cười thiết tha.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Bãi - bài - bại",
-        "B": "Cát - cạt - cạt",
-        "C": "Biển - phiền - biện",
-        "D": "Hải - hài - hại"
-      },
-      "answer": "D",
-      "explanation": "'Hải' là biển cả (hải âu, hải cảng); thêm huyền đôi 'hài' xinh xắn hoặc chuyện khôi 'hài' mang lại nụ cười; thêm nặng 'hại'.",
-      "id": "k5_c4_tn_1408"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1409",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là bạn người câu\nThả trôi mặt nước ngóng chờ cá tăm\nThêm huyền thơm ngát hương trầm\nThêm sắc chót vót trăng rằm trên cao.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Phao - phào - pháo",
-        "B": "Mồi - mồi - mối",
-        "C": "Lưỡi - lười - lượi",
-        "D": "Cần - cẩn - cấn"
-      },
-      "answer": "A",
-      "explanation": "Chiếc 'phao' câu cá; thêm huyền 'phào' nhẹ nhõm; thêm sắc tiếng 'pháo' nổ vang lừng.",
-      "id": "k5_c4_tn_1409"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1410",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chỉ gió mát lành\nThêm huyền soi tỏ ngọn ngành trắng đen\nThêm sắc rọi sáng ánh đèn\nThêm nặng gìn giữ thói quen nếp nhà.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Gió - giò - giọt",
-        "B": "Lộng - lồng - lống",
-        "C": "Mát - mạt - mát",
-        "D": "Thanh - thành - thánh - thạnh"
-      },
-      "answer": "D",
-      "explanation": "Gió mát trong 'thanh'; thêm huyền sự 'thành' thật soi rõ trắng đen; thêm sắc 'thánh' thót; thêm nặng thịnh 'thạnh'.",
-      "id": "k5_c4_tn_1410"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1411",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên quả mọc thành buồng\nBóc vỏ vàng óng dâng hương ngọt bùi\nThêm huyền con suối êm trôi\nThêm sắc nâng bước chân người leo non.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cam - càm - cám",
-        "B": "Dừa - dừa - dứa",
-        "C": "Chuối - chuồi - chuối",
-        "D": "Cau - cầu - cáu"
-      },
-      "answer": "D",
-      "explanation": "Buồng 'cau' têm trầu; thêm huyền cây 'cầu' bắc qua suối; thêm sắc gắt 'cáu'.",
-      "id": "k5_c4_tn_1411"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1412",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên dùng nấu canh riêu\nCàng to hai chiếc múa diễu bờ đầm\nThêm huyền đất đỏ phù sa\nThêm sắc rực sáng nở hoa đón mừng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Rạm - ràm - rạm",
-        "B": "Tép - tẹp - tép",
-        "C": "Cua - cùa - cúa",
-        "D": "Cáy - cày - cáy"
-      },
-      "answer": "C",
-      "explanation": "Con 'cua' nấu canh riêu; biến thể từ thanh điệu Tiếng Việt.",
-      "id": "k5_c4_tn_1412"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1413",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên dẫn bước qua đầm\nCầu tre lắc lẻo gập ghềnh khó đi\nThêm huyền xua đuổi hồ nghi\nThêm sắc tiếng nổ ầm ì chân mây.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cầu - cẩu - cấu",
-        "B": "Cầu - cầu - cầu",
-        "C": "Cầu - càu - cáu",
-        "D": "Cầu - cầu - cấu"
-      },
-      "answer": "D",
-      "explanation": "Cây 'cầu' tre nối đôi bờ; thêm sắc tiếng véo 'cấu' hoặc biến thể từ thanh điệu.",
-      "id": "k5_c4_tn_1413"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1414",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên quả thơm giòn\nThêm huyền trải rộng lối mòn người qua\nThêm sắc bừng sáng muôn nhà\nÁnh đèn thắp sáng chan hòa niềm vui.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Táo - tào - táo",
-        "B": "Lê - lề - lế",
-        "C": "Mận - mần - mấn",
-        "D": "Ổi - ồi - ối"
-      },
-      "answer": "B",
-      "explanation": "Quả 'lê' thơm ngọt; thêm huyền 'lề' đường trải rộng; thêm sắc 'lế'.",
-      "id": "k5_c4_tn_1414"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1415",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là quả mùa hè\nCơm dày ngọt lịm gọi ve rộn ràng\nThêm huyền che mát trần gian\nBóng râm tỏa rộng muôn vàn tình thương.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Vải - vài - vãi",
-        "B": "Nhãn - nhàn - nhãn",
-        "C": "Xoài - xoài - xoái",
-        "D": "Mít - mịt - mít"
-      },
-      "answer": "A",
-      "explanation": "Quả 'vải' ngọt lịm mùa hè; thêm huyền 'vài' ba bóng mát chở che.",
-      "id": "k5_c4_tn_1415"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1416",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chỉ nước mắt rơi\nThêm huyền lặn lội suốt đời vì con\nThêm sắc rực sáng đầu non\nÁnh dương bừng dậy núi non chập chùng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Khóc - khọc - khốc",
-        "B": "Lệ - mẹ - hé",
-        "C": "Lệ - lề - lễ",
-        "D": "Rơi - rời - rới"
-      },
-      "answer": "C",
-      "explanation": "Giọt 'lệ' sầu rơi; thêm huyền 'lề' thói hiền từ; thêm sắc 'lễ' hội bừng sáng.",
-      "id": "k5_c4_tn_1416"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1417",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chiếu sáng đường đi\nThêm huyền soi tỏ những gì công tâm\nThêm hỏi mầm nhú nảy mầm\nĐón xuân ấm áp trào dâng rộn ràng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Pha - phà - phả",
-        "B": "Soi - sòi - sỏi",
-        "C": "Đèn - đền - đẻn",
-        "D": "Gương - gường - gưởng"
-      },
-      "answer": "A",
-      "explanation": "Đèn 'pha' chiếu sáng đường đêm; thêm huyền chiếc 'phà' qua sông; thêm hỏi 'phả' hương thơm ấm áp ngập tràn.",
-      "id": "k5_c4_tn_1417"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1418",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên dòng suối êm đềm\nBỏ đầu thành tiếng mẹ hiền ầu ơ\nThêm sắc hoa nở như mơ\nNgát hương thơm ngát bên bờ giậu thưa.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Khe - he - khé",
-        "B": "Khê - ê - khế",
-        "C": "Ru - u - rú",
-        "D": "Mương - ương - mướng"
-      },
-      "answer": "B",
-      "explanation": "Dòng 'khê' (suối); bỏ 'kh' thành tiếng 'ê' a ru hời; thêm sắc quả 'khế' trĩu bông nở hoa thơm ngát.",
-      "id": "k5_c4_tn_1418"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1419",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên sắc trắng nhà nông\nNấu xôi dẻo quánh ấm lòng sớm trưa\nThêm huyền tiếng hát đung đưa\nBên nôi mẹ hát ru trưa giấc nồng.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Cơm - cờm",
-        "B": "Thóc - thòc",
-        "C": "Nếp - nệp",
-        "D": "Gạo - gào"
-      },
-      "answer": "D",
-      "explanation": "Hạt 'gạo' thơm dẻo; thêm huyền tiếng 'gào' ru hoặc reo vui.",
-      "id": "k5_c4_tn_1419"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1420",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên xé rách màn mây\nÁnh chớp giáng xuống rừng cây đại ngàn\nBỏ đầu tiếng gọi xóm làng\nMời nhau chén nước nồng nàn tình quê.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Sét - vét",
-        "B": "Chớp - ớp",
-        "C": "Lôi - ôi",
-        "D": "Sét - ét"
-      },
-      "answer": "D",
-      "explanation": "Tia 'sét' xé mây rạch trời; bỏ âm đầu 's' thành tiếng gọi giục giã hoặc tiếng reo.",
-      "id": "k5_c4_tn_1420"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1421",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là hạt tiêu cay\nThêm huyền che nắng tháng ngày chở che\nThêm sắc cùng bạn lắng nghe\nKhúc ca dìu dặt trưa hè xôn xao.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Gừng - gừng - gứng",
-        "B": "Cay - cày - cáy",
-        "C": "Ớt - ờt - ớt",
-        "D": "Tiêu - tiều - tiếu"
-      },
-      "answer": "D",
-      "explanation": "Hạt 'tiêu' cay nồng; thêm huyền 'tiều' phu đốn củi trong rừng; thêm sắc 'tiếu' lâm tiếng cười rộn rã.",
-      "id": "k5_c4_tn_1421"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1422",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên tên một nốt nhạc\nThêm huyền lặn lội bắt tép bờ ao\nThêm sắc vút tận trời cao\nÁnh sao tỏa rạng ngàn sao lung linh.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "La - là - lá",
-        "B": "Rê - rề - rế",
-        "C": "Mi - mì - mí",
-        "D": "Đồ - đố - độ"
-      },
-      "answer": "A",
-      "explanation": "Nốt 'La' trong âm nhạc; thêm huyền con cò 'lặn' lội bờ ao; thêm sắc chiếc 'lá' bay lượn đón ánh sao.",
-      "id": "k5_c4_tn_1422"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1423",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên quả mọng trên cành\nBổ ra đỏ thắm ruột lành ngọt thanh\nThêm sắc vượt núi băng ghềnh\nGiúp người vận chuyển trập trùng đèo cao.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Lê - lế",
-        "B": "Dưa - dứa",
-        "C": "Cam - cám",
-        "D": "Bưởi - bưới"
-      },
-      "answer": "B",
-      "explanation": "Quả 'dưa' hấu đỏ thắm ruột ngọt lành; thêm sắc quả 'dứa' (hoặc con ngựa thồ vượt dốc).",
-      "id": "k5_c4_tn_1423"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1424",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên là tiếng gọi trâu\nThêm huyền rào rạt mưa mau ngập đồng\nThêm sắc bừng sáng vừng hồng\nGọi ban mai tới rực hồng non sông.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Tắc - tặc - tắc",
-        "B": "Hò - hò - hó",
-        "C": "Đi - đì - đí",
-        "D": "Vắt - vặt - vắt"
-      },
-      "answer": "B",
-      "explanation": "Tiếng 'hò' giục trâu cày ruộng; mưa rơi rào rạt; tiếng hót rực rỡ đón bình minh.",
-      "id": "k5_c4_tn_1424"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1425",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đón gió ngoài khơi\nCăng buồm rẽ sóng muôn nơi vẫy vùng\nThêm huyền tiếng hát tưng bừng\nThêm sắc sáng rực núi rừng quê hương.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Buồm - buồm - buốm",
-        "B": "Khơi - khời - khới",
-        "C": "Gió - giò - giót",
-        "D": "Dong - dòng - dóng"
-      },
-      "answer": "D",
-      "explanation": "'Dong' buồm ra khơi; thêm huyền 'dòng' sông rẽ sóng; thêm sắc 'dóng' dả tiếng gọi tưng bừng.",
-      "id": "k5_c4_tn_1425"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_5",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k5_c4_tn_1426",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên đơm búp nõn nà\nMùa xuân hoa nở thướt tha sân trường\nThêm sắc rực sáng ngàn phương\nNgọn lửa chiến đấu kiên cường năm xưa.\"\nĐó là những từ nào?",
-      "options": {
-        "A": "Đào - đáo",
-        "B": "Chồi - chối",
-        "C": "Mai - mái",
-        "D": "Lan - lán"
-      },
-      "answer": "C",
-      "explanation": "Hoa 'mai' vàng thướt tha đón xuân; thêm sắc 'mái' ấm gia đình/ngọn lửa kiên cường.",
-      "id": "k5_c4_tn_1426"
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25022,10 +23968,10 @@
     }
   ],
   "typeDistributionPercent": {
-    "NOI": "6.32%",
-    "CHON": "10.51%",
-    "TN": "63.87%",
-    "DT": "15.18%",
-    "SX": "4.11%"
+    "NOI": "6.38%",
+    "CHON": "10.61%",
+    "TN": "63.53%",
+    "DT": "15.32%",
+    "SX": "4.15%"
   }
 }

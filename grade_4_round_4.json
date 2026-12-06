@@ -7,15 +7,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_001",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Những trang nhật kí của cô bé được viết bằng giọng văn xúc tích nhưng vô cùng sâu lắng. Từng câu chữ đều được chau chuốt nhẹ nhàng, không hề dấu diếm nỗi niềm riêng tư.\"",
       "options": {
-        "A": "con rùa",
-        "B": "con dùa",
-        "C": "râm dan",
-        "D": "deo hò"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "'con rùa' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"xúc tích\" (đúng: súc tích), \"chau chuốt\" (đúng: trau chuốt), \"dấu diếm\" (đúng: giấu giếm)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -167,15 +167,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_012",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Sau nhiều năm hoạt động riêng lẻ, hai hợp tác xã đã quyết định sát nhập để phát triển mạnh mẻ hơn. Các thành viên cùng nhau bổ xung máy móc hiện đại và cải tiến quy trình sản xuất.\"",
       "options": {
-        "A": "ghi chép",
-        "B": "gen tị",
-        "C": "gẹ xanh",
-        "D": "gế gỗ"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "A",
-      "explanation": "Theo quy tắc chính tả: Âm /g/ viết là 'gh' khi đứng trước e, ê, i; viết là 'g' trước các nguyên âm còn lại.. Từ đúng là 'ghi chép'."
+      "answer": "B",
+      "explanation": "Có 3 từ viết sai chính tả: \"sát nhập\" (đúng: sáp nhập), \"mạnh mẻ\" (đúng: mạnh mẽ), \"bổ xung\" (đúng: bổ sung)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -231,15 +231,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_016",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trước kì thi cấp tỉnh, các thí sinh đều được tạo điều kiện cọ sát qua nhiều bài kiểm tra thử. Nhờ chuẩn bị kỷ lưỡng và giữ tâm thế vững vàng, nhiều em đã đạt thành tích suất sắc.\"",
       "options": {
-        "A": "ciên trì",
-        "B": "kìm",
-        "C": "chen ngợi",
-        "D": "cệ"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
       "answer": "B",
-      "explanation": "Theo quy tắc chính tả: Âm /k/ viết là 'k' khi đứng trước e, ê, i, y; viết là 'c' trước a, ă, â, o, ô, ơ, u, ư; viết là 'q' khi kết hợp âm đệm 'u'.. Từ đúng là 'kìm'."
+      "explanation": "Có 3 từ viết sai chính tả: \"cọ sát\" (đúng: cọ xát), \"kỷ lưỡng\" (đúng: kĩ lưỡng), \"suất sắc\" (đúng: xuất sắc)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -375,15 +375,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_025",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Con đường lên đỉnh núi uốn lượn ngoằn nghèo giữa những tán cây cổ thụ sum suê. Đoàn khách thăm quan bước đi chậm dãi để tận hưởng bầu không khí trong lành nơi đây.\"",
       "options": {
-        "A": "con châu",
-        "B": "chong xanh",
-        "C": "bầu trời",
-        "D": "bầu chời"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
       "answer": "C",
-      "explanation": "'bầu trời' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "explanation": "Có 4 từ viết sai chính tả: \"ngoằn nghèo\" (đúng: ngoằn ngoèo), \"sum suê\" (đúng: xum xuê), \"thăm quan\" (đúng: tham quan), \"chậm dãi\" (đúng: chậm rãi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -615,15 +615,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_040",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong cuộc tranh luận về nguyên nhân biến đổi khí hậu, hai nhóm vẫn còn dằng co chưa thống nhất. Tựu chung lại, giả thiết nào cũng cần được kiểm chứng bằng số liệu thực tế.\"",
       "options": {
-        "A": "nực lượng",
-        "B": "lấp lánh",
-        "C": "ná cây",
-        "D": "nàm việc"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "B",
-      "explanation": "'lấp lánh' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"dằng co\" (đúng: giằng co), \"Tựu chung\" (đúng: Tựu trung), \"giả thiết\" (đúng: giả thuyết)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -727,15 +727,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_047",
-      "question": "Từ ngữ nào dưới đây viết đúng quy tắc chính tả tiếng Việt?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Thái độ thờ ơ của một số người vô hình chung đã tiếp tay cho thói quen xả rác bừa bãi. Nếu mỗi cá nhân đều chỉnh chu hơn trong hành động, môi trường sống sẽ trở nên sáng lạng hơn rất nhiều.\"",
       "options": {
-        "A": "chước sau",
-        "B": "chòn xoe",
-        "C": "tiếng chống",
-        "D": "vầng trăng"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "D",
-      "explanation": "'vầng trăng' là từ viết đúng chính tả. Các phương án còn lại bị viết sai phụ âm đầu hoặc dấu thanh."
+      "answer": "B",
+      "explanation": "Có 3 từ viết sai chính tả: \"vô hình chung\" (đúng: vô hình trung), \"chỉnh chu\" (đúng: chỉn chu), \"sáng lạng\" (đúng: xán lạn)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1127,15 +1127,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_072",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết đúng chính tả?",
       "options": {
-        "A": "cính yêu",
-        "B": "ciên trì",
-        "C": "cỉ niệm",
-        "D": "khen ngợi"
+        "A": "vô hình trung, tựu trung, chín muồi",
+        "B": "vô hình chung, tựu trung, chín muồi",
+        "C": "vô hình trung, tựu chung, chính muồi",
+        "D": "vô hình chung, tựu chung, chín muồi"
       },
-      "answer": "D",
-      "explanation": "Theo quy tắc chính tả: Âm /k/ viết là 'k' khi đứng trước e, ê, i, y; viết là 'c' trước a, ă, â, o, ô, ơ, u, ư; viết là 'q' khi kết hợp âm đệm 'u'.. Từ đúng là 'khen ngợi'."
+      "answer": "A",
+      "explanation": "Các từ viết đúng chuẩn là: vô hình trung, tựu trung, chín muồi."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1269,17 +1269,12 @@
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_4",
       "level": "CAP_4_VONG_TINH",
-      "type": "TN",
+      "type": "DT",
       "questionId": "k4_c4_tn_081",
-      "question": "Từ nào sau đây viết đúng chính tả?",
-      "options": {
-        "A": "cìm",
-        "B": "cì lạ",
-        "C": "kính yêu",
-        "D": "cỉ niệm"
-      },
-      "answer": "C",
-      "explanation": "Theo quy tắc chính tả: Âm /k/ viết là 'k' khi đứng trước e, ê, i, y; viết là 'c' trước a, ă, â, o, ô, ơ, u, ư; viết là 'q' khi kết hợp âm đệm 'u'.. Từ đúng là 'kính yêu'."
+      "question": "Điền từ viết đúng chính tả (sơ suất / sơ xuất) vào chỗ trống trong câu sau: \"Đừng để một phút (...) khiến cả tập thể phải làm lại từ đầu.\"",
+      "blankAnswer": "sơ suất",
+      "answer": "sơ suất",
+      "explanation": "Viết đúng là 'sơ suất' (âm s), không viết 'sơ xuất'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -10817,17 +10812,12 @@
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_4",
       "level": "CAP_4_VONG_TINH",
-      "type": "TN",
+      "type": "DT",
       "questionId": "k4_c4_tn_311",
-      "question": "Giải câu đố chữ sau:\n\"Theo quy tắc chính tả tiếng Việt: Khi đứng trước các nguyên âm 'e', 'ê', 'i', âm /k/ bắt buộc phải được ghi lại bằng chữ cái nào?\"",
-      "options": {
-        "A": "Chữ K",
-        "B": "Chữ C",
-        "C": "Chữ Q",
-        "D": "Chữ G"
-      },
-      "answer": "A",
-      "explanation": "Theo luật chính tả: âm /k/ đứng trước e, ê, i bắt buộc viết bằng chữ 'k'."
+      "question": "Điền từ viết đúng chính tả (sáp nhập / sát nhập) vào chỗ trống trong câu sau: \"Hai câu lạc bộ khoa học vừa (...) thành một đội lớn để cùng nghiên cứu dự án mới.\"",
+      "blankAnswer": "sáp nhập",
+      "answer": "sáp nhập",
+      "explanation": "Viết đúng là 'sáp nhập' (vần áp), không viết 'sát nhập'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -13250,22 +13240,6 @@
       "grade": "KHOI_4",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k4_c4_tn_493",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên xanh mướt góc vườn\nMẹ đem nấu bát canh thơm ngọt lành\nThêm huyền nét mặt chẳng vui\nƯu phiền ủ rũ xót xa cõi lòng.\nĐó là những từ nào?",
-      "options": {
-        "A": "Bắp - Bặp",
-        "B": "Cải - Cải",
-        "C": "Rau - Ràu",
-        "D": "Hẹ - Hè"
-      },
-      "answer": "C",
-      "explanation": "Để nguyên là mớ 'rau'; thêm huyền thành 'rầu' trong ủ rầu, rầu rĩ."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_4",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k4_c4_tn_494",
       "question": "Giải câu đố chữ sau:\n\"Để nguyên cất tiếng gọi to\nThêm huyền phẳng phiu áo quần em mang\nThêm sắc mọc ở đầu cành\nTỏa bóng che mát sân trường giờ chơi.\nĐó là những từ nào?",
       "options": {
@@ -13452,38 +13426,6 @@
       },
       "answer": "D",
       "explanation": "Để nguyên là cái 'cối' giã gạo; bớt sắc thành 'côi' trong mồ côi."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_4",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k4_c4_tn_506",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên êm ái đầu giường\nNâng giấc ngủ say sau ngày học chăm\nBớt sắc nằm ở chân em\nKhớp xương gập duỗi vững vàng bước đi.\nĐó là những từ nào?",
-      "options": {
-        "A": "Gối - Gối",
-        "B": "Chăn - Chăn",
-        "C": "Chiếu - Chiêu",
-        "D": "Nệm - Nêm"
-      },
-      "answer": "A",
-      "explanation": "Để nguyên là chiếc 'gối' nằm; bớt sắc vẫn là đầu 'gối' (khớp gối chân)."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_4",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "questionId": "k4_c4_tn_507",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên kho tàng tri thức\nCho em hiểu biết bao điều văn minh\nBớt sắc ngã xuống nhẹ nhàng\nMưa sa bụi cát bay tà trong sương.\nĐó là những từ nào?",
-      "options": {
-        "A": "Truyện - Truyền",
-        "B": "Sách - Sa",
-        "C": "Báo - Bao",
-        "D": "Văn - Văng"
-      },
-      "answer": "B",
-      "explanation": "Để nguyên là cuốn 'sách'; bớt sắc thành 'sa' trong mưa sa, sa sút."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20351,7 +20293,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_845",
-      "question": "Đoạn văn sau có bao nhiêu lỗi sai chính tả?\n\"Trông bác sĩ lúc này với gã kia khác nhau một trời một vực. Một đằng đức độ, hiền từ mà ngiêm nghị. Một đằng nanh ác, hung hăng như con thú giũ nhốt chuồng. Rốt cục, tên cưóp biển cúi gằm mặt.\"",
+      "question": "Đoạn văn sau có bao nhiêu lỗi sai chính tả?\n\"Trông bác sĩ lúc này với gã kia khác nhau một trời một vực. Một đằng đức độ, hiền từ mà ngiêm nghị. Một đằng nanh ác, hung hăng như con thú giũ nhốt chuồng. Rốt cục, tên cướp biển cúi gằm mặt.\"",
       "options": {
         "A": "1 lỗi",
         "B": "2 lỗi",
@@ -21660,9 +21602,9 @@
   ],
   "grade": "KHOI_4",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1257,
+  "totalQuestions": 1254,
   "typeDistribution": {
-    "TN": 880,
+    "TN": 877,
     "SX": 45,
     "NOI": 85,
     "DT": 171,

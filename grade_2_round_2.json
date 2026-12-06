@@ -4,9 +4,9 @@
   "level": "CAP_2_VONG_TRUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 918,
+  "totalQuestions": 904,
   "typeDistribution": {
-    "TN": 581,
+    "TN": 567,
     "DT": 85,
     "CHON": 20,
     "SX": 132,
@@ -557,22 +557,6 @@
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k2_c2_tn_0019",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Cánh đồng lúa rộng ______.”.",
-      "options": {
-        "A": "mên mong",
-        "B": "mênh môngg",
-        "C": "mênh mông",
-        "D": "mênh mong"
-      },
-      "answer": "C",
-      "explanation": "“mênh mông” là cách viết đúng trong ngữ cảnh câu đã cho."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k2_c2_tn_0020",
       "question": "Câu văn “Dòng sông ôm lấy cánh đồng.” sử dụng cách diễn đạt nào?",
       "options": {
@@ -770,22 +754,6 @@
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k2_c2_tn_0026",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Hoa phượng nở đỏ ______ sân trường.”",
-      "options": {
-        "A": "dực dỡ",
-        "B": "rực dỡ",
-        "C": "trăm chỉ",
-        "D": "rực rỡ"
-      },
-      "answer": "D",
-      "explanation": "“Rực rỡ” viết với r."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k2_c2_tn_0027",
       "question": "Trong các từ sau, từ nào là từ chỉ hoạt động?",
       "options": {
@@ -977,22 +945,6 @@
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0033",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Đêm nay, trên trời có một ______ sáng.”",
-      "options": {
-        "A": "ngôi xao",
-        "B": "ngôi xaoo",
-        "C": "ngôi sao",
-        "D": "trăm chỉ"
-      },
-      "answer": "C",
-      "explanation": "“Ngôi sao” viết với s."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
       "type": "DT",
       "questionId": "k2_c2_dt_0011",
       "question": "Điền phần vần còn thiếu vào tiếng “tr...” để tạo từ đúng theo gợi ý: trang: một mặt của quyển vở hoặc quyển sách.",
@@ -1021,22 +973,6 @@
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k2_c2_tn_0035",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Mẹ dùng ______ để cắt giấy.”",
-      "options": {
-        "A": "cái kẹo",
-        "B": "cái kẻo",
-        "C": "trăm chỉ",
-        "D": "cái kéo"
-      },
-      "answer": "D",
-      "explanation": "“Cái kéo” là đồ dùng, viết k."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k2_c2_tn_0036",
       "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Lan luôn ______ làm bài tập.”",
       "options": {
@@ -1047,22 +983,6 @@
       },
       "answer": "D",
       "explanation": "“Chăm chỉ” viết đúng ch/tr."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0037",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Bé tặng cô giáo một ______.”",
-      "options": {
-        "A": "bông hoa",
-        "B": "bông wa",
-        "C": "bông hoà",
-        "D": "trăm chỉ"
-      },
-      "answer": "A",
-      "explanation": "“Bông hoa” viết đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1328,38 +1248,6 @@
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k2_c2_tn_0048",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Bàn học của em luôn ______.”",
-      "options": {
-        "A": "sạch sẽ",
-        "B": "xạch xẽ",
-        "C": "sạch xẽ",
-        "D": "trăm chỉ"
-      },
-      "answer": "A",
-      "explanation": "“Sạch sẽ” viết với s và vần ay?"
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0049",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Em mở ______ để chép bài.”",
-      "options": {
-        "A": "cuốn vở",
-        "B": "quyển vỡ",
-        "C": "quyển vở",
-        "D": "trăm chỉ"
-      },
-      "answer": "C",
-      "explanation": "“Quyển vở” viết đúng dấu hỏi ở vở."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k2_c2_tn_0050",
       "question": "Từ nào thuộc nhóm từ chỉ đặc điểm?",
       "options": {
@@ -1397,22 +1285,6 @@
       "blankAnswer": "gh",
       "answer": "gh",
       "explanation": "Từ đúng chính tả là “bàn ghế”, điền âm đầu “gh”."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0052",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Mặt trời lên lúc ______.”.",
-      "options": {
-        "A": "chăm chỉ",
-        "B": "bình minh",
-        "C": "bình min",
-        "D": "bình mịnh"
-      },
-      "answer": "B",
-      "explanation": "“bình minh” là cách viết đúng trong ngữ cảnh câu đã cho."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1661,22 +1533,6 @@
       },
       "answer": "D",
       "explanation": "“Bầu trời hôm nay trong xanh.” thuộc mẫu câu “Ai thế nào?”."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0060",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Quê em có một ______ hiền hòa.”",
-      "options": {
-        "A": "dòng xông",
-        "B": "dòng sôngg",
-        "C": "dòng sông",
-        "D": "dòng xôngg"
-      },
-      "answer": "C",
-      "explanation": "“Dòng sông” viết với s."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2377,22 +2233,6 @@
       "blankAnswer": "gi",
       "answer": "gi",
       "explanation": "Từ đúng chính tả là “cái giỏ”, điền âm đầu “gi”."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0079",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Mọi người trong ______ luôn giúp đỡ nhau.”",
-      "options": {
-        "A": "nàng xóm",
-        "B": "làng xóm",
-        "C": "làng xốm",
-        "D": "trăm chỉ"
-      },
-      "answer": "B",
-      "explanation": "“Làng xóm” viết với l và x."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3743,22 +3583,6 @@
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0129",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Anh chị biết ______ em nhỏ.”.",
-      "options": {
-        "A": "nhường nhịn",
-        "B": "nhườn nhịn",
-        "C": "chăm chỉ",
-        "D": "trung thực"
-      },
-      "answer": "A",
-      "explanation": "“nhường nhịn” là cách viết đúng trong ngữ cảnh câu đã cho."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
       "type": "NOI",
       "questionId": "k2_c2_noi_0014",
       "question": "Hãy nối tên con vật ở Cột A với tiếng kêu hoặc hoạt động tương ứng ở Cột B:",
@@ -4179,22 +4003,6 @@
       "grade": "KHOI_2",
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
-      "questionId": "k2_c2_tn_0140",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Em yêu ______ thân thương của mình.”",
-      "options": {
-        "A": "mái chường",
-        "B": "mái trườn",
-        "C": "trăm chỉ",
-        "D": "mái trường"
-      },
-      "answer": "D",
-      "explanation": "“Mái trường” viết với tr."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
       "questionId": "k2_c2_tn_0141",
       "question": "Chọn từ thích hợp để hoàn thành câu: \"Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng (...)\"",
       "answer": "D",
@@ -4316,22 +4124,6 @@
         "4": "B"
       },
       "explanation": "Nối đúng các cặp tương ứng: 1-D: yêu thương ~ căm ghét; 2-A: thành công ~ thất bại; 3-C: dũng cảm ~ hèn nhát; 4-B: chăm chỉ ~ lười biếng."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0143",
-      "question": "Chọn cách viết đúng để điền vào chỗ trống trong câu: “Sau giờ học, em cần ______ hợp lí.”",
-      "options": {
-        "A": "ngỉ ngơi",
-        "B": "nghỉ ngơi",
-        "C": "nghĩ ngơi",
-        "D": "nghỉ ngơii"
-      },
-      "answer": "B",
-      "explanation": "“Nghỉ ngơi” viết với ngh trước i."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -15109,22 +14901,6 @@
       },
       "answer": "D",
       "explanation": "Chú thợ xây xây gạch, trát vữa dựng nên những ngôi nhà và trường học đẹp đẽ."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k2_c2_tn_0545",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chân bước nhẹ nhàng\nThêm huyền đầm nước bùn lầy đồng quê.\nĐó là các chữ nào?\"",
-      "options": {
-        "A": "Đi - đì",
-        "B": "Ti - tì",
-        "C": "Bi - bì",
-        "D": "Chi - chì"
-      },
-      "answer": "A",
-      "explanation": "'Đi' dạo; thêm huyền 'đì' bõm bước dưới bùn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

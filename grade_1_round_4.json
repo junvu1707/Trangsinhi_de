@@ -9946,7 +9946,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0004",
-      "question": "Điền tiếng còn thiếu: “Bé (...)ọc bài rất chăm.”",
+      "question": "Điền âm đầu thích hợp: “Bé (...)ọc bài rất chăm.”",
       "blankAnswer": "h",
       "answer": "h",
       "explanation": "Điền 'học' để câu có nghĩa và đúng chính tả.",
@@ -9958,7 +9958,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0005",
-      "question": "Điền từ thích hợp: “Mẹ nấu (...)ơm cho cả nhà.”",
+      "question": "Điền âm đầu thích hợp: “Mẹ nấu (...)ơm cho cả nhà.”",
       "blankAnswer": "c",
       "answer": "c",
       "explanation": "Điền 'cơm' để câu có nghĩa và đúng chính tả.",
@@ -9970,7 +9970,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0006",
-      "question": "Điền tiếng còn thiếu: “Trời (...)át hơn sau cơn mưa.”",
+      "question": "Điền âm đầu thích hợp: “Trời (...)át hơn sau cơn mưa.”",
       "blankAnswer": "m",
       "answer": "m",
       "explanation": "Điền 'm' để câu có nghĩa và đúng chính tả.",
@@ -9982,7 +9982,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0007",
-      "question": "Điền tiếng còn thiếu: “Bé (...)âng lời cô dạy.”",
+      "question": "Điền âm đầu thích hợp: “Bé (...)âng lời cô dạy.”",
       "blankAnswer": "v",
       "answer": "v",
       "explanation": "Điền 'v' để câu có nghĩa và đúng chính tả.",
@@ -10018,7 +10018,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0010",
-      "question": "Điền từ thích hợp: “Bố (...)ưới cây trước sân.”",
+      "question": "Điền âm đầu thích hợp: “Bố (...)ưới cây trước sân.”",
       "blankAnswer": "t",
       "answer": "t",
       "explanation": "Điền 't' để câu có nghĩa và đúng chính tả.",
@@ -10030,7 +10030,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "DT",
       "questionId": "k1_c4_dt_0011",
-      "question": "Điền tiếng còn thiếu: “Chú (...)ê đang gặm cỏ.”",
+      "question": "Điền âm đầu thích hợp: “Chú (...)ê đang gặm cỏ.”",
       "blankAnswer": "d",
       "answer": "d",
       "explanation": "Điền 'd' để câu có nghĩa và đúng chính tả.",
@@ -16915,13 +16915,13 @@
     {
       "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "nghĩ ngơi",
-        "B": "ngỉ ngơi",
-        "C": "ngi ngơi",
-        "D": "nghỉ ngơi"
+        "A": "cẻ vở",
+        "B": "kẻ vỡ",
+        "C": "cẻ vỡ",
+        "D": "kẻ vở"
       },
       "answer": "D",
-      "explanation": "Đáp án đúng là 'nghỉ ngơi'.",
+      "explanation": "'kẻ vở' viết đúng chính tả (âm /k/ đứng trước 'e' viết là 'k').",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -16932,13 +16932,13 @@
     {
       "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "kế gỗ",
-        "B": "gế gỗ",
-        "C": "ghế gổ",
-        "D": "ghế gỗ"
+        "A": "gi nhớ",
+        "B": "ghi nhớ",
+        "C": "ghy nhớ",
+        "D": "gì nhớ"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là 'ghế gỗ'.",
+      "answer": "B",
+      "explanation": "'ghi nhớ' viết đúng chính tả (âm /g/ đứng trước 'i' viết là 'gh').",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -16949,13 +16949,13 @@
     {
       "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "sân chơi",
-        "B": "sâng chơi",
-        "C": "xâng chơi",
-        "D": "xân chơi"
+        "A": "sạch sẽ",
+        "B": "xạch sẽ",
+        "C": "sạch xẽ",
+        "D": "sạch sẻ"
       },
       "answer": "A",
-      "explanation": "Đáp án đúng là 'sân chơi'.",
+      "explanation": "'sạch sẽ' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -16966,13 +16966,13 @@
     {
       "question": "Hãy chọn câu trả lời đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "làng kuê",
-        "B": "làng quê",
-        "C": "làn quê",
-        "D": "nàng quê"
+        "A": "trăm chỉ",
+        "B": "chăm chỉ",
+        "C": "chăm chĩ",
+        "D": "trăm chĩ"
       },
       "answer": "B",
-      "explanation": "Đáp án đúng là 'làng quê'.",
+      "explanation": "'chăm chỉ' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -17119,13 +17119,13 @@
     {
       "question": "Em hãy tìm đáp án đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "ngi ngơi",
-        "B": "nghỉ ngơi",
-        "C": "nghĩ ngơi",
-        "D": "ngỉ ngơi"
+        "A": "ròng sông",
+        "B": "dòng sông",
+        "C": "dòng xông",
+        "D": "ròng xông"
       },
       "answer": "B",
-      "explanation": "Đáp án đúng là 'nghỉ ngơi'.",
+      "explanation": "'dòng sông' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -17136,13 +17136,13 @@
     {
       "question": "Em hãy tìm đáp án đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "kế gỗ",
-        "B": "gế gỗ",
-        "C": "ghế gổ",
-        "D": "ghế gỗ"
+        "A": "nghọn núi",
+        "B": "ngọn lúi",
+        "C": "ngọn núi",
+        "D": "nghọn lúi"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là 'ghế gỗ'.",
+      "answer": "C",
+      "explanation": "'ngọn núi' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -17153,13 +17153,13 @@
     {
       "question": "Em hãy tìm đáp án đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "sâng chơi",
-        "B": "xâng chơi",
-        "C": "sân chơi",
-        "D": "xân chơi"
+        "A": "dộn dàng",
+        "B": "rộn dàng",
+        "C": "rộn ràng",
+        "D": "giộn ràng"
       },
       "answer": "C",
-      "explanation": "Đáp án đúng là 'sân chơi'.",
+      "explanation": "'rộn ràng' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -17170,13 +17170,13 @@
     {
       "question": "Em hãy tìm đáp án đúng: Từ nào viết đúng chính tả?",
       "options": {
-        "A": "nàng quê",
-        "B": "làng kuê",
-        "C": "làng quê",
-        "D": "làn quê"
+        "A": "nắn lót",
+        "B": "lắn nót",
+        "C": "nắn nót",
+        "D": "lắn lót"
       },
       "answer": "C",
-      "explanation": "Đáp án đúng là 'làng quê'.",
+      "explanation": "'nắn nót' viết đúng chính tả.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_1",
       "level": "CAP_4_VONG_TINH",
@@ -17603,7 +17603,7 @@
       "id": 1064
     },
     {
-      "question": "Điền từ thích hợp vào chỗ trống:\nEm (... )ớ lời ông bà dặn.",
+      "question": "Điền âm đầu thích hợp vào chỗ trống:\nEm (... )ớ lời ông bà dặn.",
       "blankAnswer": "nh",
       "answer": "nh",
       "explanation": "Từ 'nhớ' phù hợp về nghĩa và giúp câu hoàn chỉnh.",

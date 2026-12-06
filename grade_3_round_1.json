@@ -37,84 +37,59 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_001",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Cậu bé không dấu diếm lỗi lầm của mình mà trân thành nhận lỗi với bố mẹ. Thấy con biết sửa sai, mẹ mỉm cười rịu dàng và tha thứ cho cậu.\"",
       "options": {
-        "A": "trăng sáng",
-        "B": "chăng cháng",
-        "C": "chăng sáng",
-        "D": "trăng cháng"
-      },
-      "answer": "A",
-      "explanation": "“trăng sáng” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 1
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_002",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
-      "options": {
-        "A": "sân trường",
-        "B": "xân chường",
-        "C": "sân chường",
-        "D": "xân trường"
-      },
-      "answer": "A",
-      "explanation": "“sân trường” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 2
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_003",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
-      "options": {
-        "A": "dòng sông",
-        "B": "dòng xông",
-        "C": "ròng xông",
-        "D": "ròng sông"
-      },
-      "answer": "A",
-      "explanation": "“dòng sông” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 3
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_004",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
-      "options": {
-        "A": "dữ gìn",
-        "B": "giữ gìn",
-        "C": "giữ dìn",
-        "D": "rữ gìn"
-      },
-      "answer": "B",
-      "explanation": "“giữ gìn” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 4
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_3",
-      "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
-      "questionId": "k3_c1_tn_005",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
-      "options": {
-        "A": "ná non",
-        "B": "ná lon",
-        "C": "lá non",
-        "D": "lá lon"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "5 từ"
       },
       "answer": "C",
-      "explanation": "“lá non” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 5
+      "explanation": "Có 3 từ viết sai chính tả: \"dấu diếm\" (đúng: giấu giếm), \"trân thành\" (đúng: chân thành), \"rịu dàng\" (đúng: dịu dàng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "questionId": "k3_c1_tn_002",
+      "question": "Điền từ viết đúng chính tả (sẵn sàng / sẳn sàng) vào chỗ trống trong câu sau: \"Các vận động viên nhí đã (...) bước vào đường chạy chung kết.\"",
+      "blankAnswer": "sẵn sàng",
+      "answer": "sẵn sàng",
+      "explanation": "Viết đúng là 'sẵn sàng' (dấu ngã ở tiếng 'sẵn')."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "questionId": "k3_c1_tn_003",
+      "question": "Điền từ viết đúng chính tả (xao xuyến / sao xuyến) vào chỗ trống trong câu sau: \"Gió thu thổi nhẹ làm lòng người bỗng thấy (...) lạ thường.\"",
+      "blankAnswer": "xao xuyến",
+      "answer": "xao xuyến",
+      "explanation": "Viết đúng là 'xao xuyến' (cùng âm đầu x)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "questionId": "k3_c1_tn_004",
+      "question": "Điền từ viết đúng chính tả (sâu sắc / xâu sắc) vào chỗ trống trong câu sau: \"Câu chuyện của bà để lại trong lòng em bài học vô cùng (...).\"",
+      "blankAnswer": "sâu sắc",
+      "answer": "sâu sắc",
+      "explanation": "Viết đúng là 'sâu sắc' (cùng âm đầu s)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "questionId": "k3_c1_tn_005",
+      "question": "Điền từ viết đúng chính tả (bổ sung / bổ xung) vào chỗ trống trong câu sau: \"Em nhớ uống nước đầy đủ để (...) năng lượng sau giờ thể dục.\"",
+      "blankAnswer": "bổ sung",
+      "answer": "bổ sung",
+      "explanation": "Viết đúng là 'bổ sung' (âm đầu s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -122,16 +97,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_006",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Bạn Minh luôn chăm chỉ học tập và giúp đỡ bạn bè xung quanh. Nhờ đức tính chung thực và tinh thần nổ lực, Minh được cả lớp tin yêu.\"",
       "options": {
-        "A": "lắng dàng",
-        "B": "lắng vàng",
-        "C": "nắng dàng",
-        "D": "nắng vàng"
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "D",
-      "explanation": "“nắng vàng” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 6
+      "answer": "C",
+      "explanation": "Có 2 từ viết sai chính tả: \"chung thực\" (đúng: trung thực), \"nổ lực\" (đúng: nỗ lực)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -139,16 +113,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_007",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Đêm trung thu, ánh trăng vàng nung ninh chiếu xuống mặt hồ phẳng lặng. Trên bầu trời, muôn ngàn vì sao nấp lánh như đang xôn xao cùng tiếng trống hội.\"",
       "options": {
-        "A": "bàng học",
-        "B": "bàng hộc",
-        "C": "bàn học",
-        "D": "bàn hộc"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "C",
-      "explanation": "“bàn học” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 7
+      "answer": "A",
+      "explanation": "Có 2 từ viết sai chính tả: \"nung ninh\" (đúng: lung linh), \"nấp lánh\" (đúng: lấp lánh)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -156,16 +129,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_008",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Để chuẩn bị cho chuyến dã ngoại, mẹ đã sữa soạn rất nhiều đồ ăn ngon. Em cũng tự tay kiểm tra ba lô kỉ lưỡng để không gặp phải sơ xuất nào.\"",
       "options": {
-        "A": "ánh chang",
-        "B": "ánh trang",
-        "C": "ánh chăng",
-        "D": "ánh trăng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "“ánh trăng” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 8
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"sữa soạn\" (đúng: sửa soạn), \"kỉ lưỡng\" (đúng: kĩ lưỡng), \"sơ xuất\" (đúng: sơ suất)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -173,16 +145,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_009",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Từ nào viết sai chính tả trong câu sau: \"Sau một tuần nghỉ ngơi, chú mèo con lại chạy nhảy mạnh mẻ khắp sân.\"?",
       "options": {
-        "A": "cheng chúc",
-        "B": "chen trúc",
-        "C": "cheng trúc",
-        "D": "chen chúc"
+        "A": "chú mèo",
+        "B": "mạnh mẻ",
+        "C": "nghỉ ngơi",
+        "D": "chạy nhảy"
       },
-      "answer": "D",
-      "explanation": "“chen chúc” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 9
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'mạnh mẽ' (dấu ngã), không viết 'mạnh mẻ'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -190,16 +161,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_011",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong công viên rộng rải, các em nhỏ đang tung tăng chạy nhảy dưới ánh nắng ấm áp. Những hàng cây cổ thụ tỏa bóng mát, cành lá sum suê đung đưa trong gió rịu dàng.\"",
       "options": {
-        "A": "trò chuyền",
-        "B": "trò chuyện",
-        "C": "chò chuyện",
-        "D": "chò chuyền"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "B",
-      "explanation": "“trò chuyện” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 11
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"rộng rải\" (đúng: rộng rãi), \"sum suê\" (đúng: xum xuê), \"rịu dàng\" (đúng: dịu dàng)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -207,16 +177,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_012",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Các bạn học sinh đang nổ lực lau dọn lớp học cho thật xạch xẽ. Mọi người cùng nhau sắp xếp lại tủ sách góc lớp để chuẩn bị đón tuần học mới.\"",
       "options": {
-        "A": "sanh biếc",
-        "B": "sanh biết",
-        "C": "xanh biếc",
-        "D": "xanh biết"
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
       "answer": "C",
-      "explanation": "“xanh biếc” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 12
+      "explanation": "Có 2 từ viết sai chính tả: \"nổ lực\" (đúng: nỗ lực), \"xạch xẽ\" (đúng: sạch sẽ)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -224,16 +193,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_013",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Mùa thu về, gió thổi rịu dàng làm những chiếc lá vàng rơi đầy sân. Em ngồi nghĩ ngơi dưới gốc cây bàng, lòng cảm thấy thật bình yên sau giờ chăm chỉ.\"",
       "options": {
-        "A": "giộn ràng",
-        "B": "rộn ràng",
-        "C": "giộn giàng",
-        "D": "rộn giàng"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "B",
-      "explanation": "“rộn ràng” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 13
+      "answer": "A",
+      "explanation": "Có 2 từ viết sai chính tả: \"rịu dàng\" (đúng: dịu dàng), \"nghĩ ngơi\" (đúng: nghỉ ngơi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -241,16 +209,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_014",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Mỗi khi phạm lỗi, chúng ta không nên dấu diếm mà cần dũng cảm nhận lỗi. Sự chung thực luôn giúp con người nhận được sự trân trọng từ mọi người.\"",
       "options": {
-        "A": "nấp lánh",
-        "B": "lấp náng",
-        "C": "nấp náng",
-        "D": "lấp lánh"
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "D",
-      "explanation": "“lấp lánh” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 14
+      "answer": "C",
+      "explanation": "Có 2 từ viết sai chính tả: \"dấu diếm\" (đúng: giấu giếm), \"chung thực\" (đúng: trung thực)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -258,16 +225,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_015",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Buổi sáng, sân trường giộn ràng tiếng cười nói của các bạn nhỏ. Học sinh lớp 3A mặc đồng phục chỉnh chu, cùng nhau sắp sếp bàn ghế ngay ngắn trước giờ vào lớp.\"",
       "options": {
-        "A": "lan tỏa",
-        "B": "lan tỏ",
-        "C": "lang tỏa",
-        "D": "lang tỏ"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "“lan tỏa” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 15
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"giộn ràng\" (đúng: rộn ràng), \"chỉnh chu\" (đúng: chỉn chu), \"sắp sếp\" (đúng: sắp xếp)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -275,16 +241,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_016",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Chú mèo mướp nhà em có bộ lông mượt mà và khuôn mặt chòn chĩnh. Mỗi khi thấy người lạ, chú hơi dụt rè nấp sau cánh cửa rồi mới bước ra chậm dãi.\"",
       "options": {
-        "A": "đen nhánh",
-        "B": "đeng nhánh",
-        "C": "đeng nhánhh",
-        "D": "đen nhánhh"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "A",
-      "explanation": "“đen nhánh” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 16
+      "answer": "B",
+      "explanation": "Có 3 từ viết sai chính tả: \"chòn chĩnh\" (đúng: tròn trĩnh), \"dụt rè\" (đúng: rụt rè), \"chậm dãi\" (đúng: chậm rãi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -292,16 +257,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_017",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết đúng chính tả?",
       "options": {
-        "A": "trăm trỉ",
-        "B": "trăm chỉ",
-        "C": "chăm chỉ",
-        "D": "chăm trỉ"
+        "A": "sạch xẽ, sắp xếp, sum suê",
+        "B": "xạch sẽ, sắp sếp, xum xuê",
+        "C": "sạch sẽ, xắp xếp, sum suê",
+        "D": "sạch sẽ, sắp xếp, xum xuê"
       },
-      "answer": "C",
-      "explanation": "“chăm chỉ” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 17
+      "answer": "D",
+      "explanation": "Các từ viết đúng chuẩn là: sạch sẽ, sắp xếp, xum xuê."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -309,16 +273,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_018",
-      "question": "Từ/cụm từ nào dưới đây được viết đúng chính tả?",
+      "question": "Dòng nào dưới đây có chứa từ viết sai chính tả?",
       "options": {
-        "A": "xôn sao",
-        "B": "sôn xao",
-        "C": "xôn xao",
-        "D": "sôn sao"
+        "A": "truyền thống, tròn trĩnh, chói chang",
+        "B": "sửa soạn, sẵn sàng, suýt soát",
+        "C": "mạnh mẽ, kĩ lưỡng, nổ lực",
+        "D": "sắp xếp, say sưa, sâu sắc"
       },
       "answer": "C",
-      "explanation": "“xôn xao” là cách viết đúng; cần phân biệt âm đầu hoặc vần dễ lẫn.",
-      "questionNumber": 18
+      "explanation": "Từ viết đúng là 'nỗ lực' (dấu ngã), không viết 'nổ lực'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -850,15 +813,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_051",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Chiếc khăn quàng đỏ đã được giặt … sẽ.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Nghe câu hỏi khó của cô, Hùng ngồi nghĩ ngợi một lát rồi mới giơ tay. Em không còn băng khoăng nữa vì đã suy nghĩ rất kỉ lưỡng trước khi trả lời.\"",
       "options": {
-        "A": "sạnh",
-        "B": "xạch",
-        "C": "xạnh",
-        "D": "sạch"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'sạch'."
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: \"băng khoăng\" (đúng: băn khoăn), \"kỉ lưỡng\" (đúng: kĩ lưỡng)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -866,15 +829,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_052",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Cánh diều giấy bay .... trên bầu trời xanh.”",
+      "question": "Câu văn nào dưới đây có từ viết sai chính tả?",
       "options": {
-        "A": "rơ",
-        "B": "nhơ",
-        "C": "nơ",
-        "D": "lượn"
+        "A": "Cả lớp sẵn sàng tham gia phong trào kế hoạch nhỏ.",
+        "B": "Bạn Mai là cô bé có tính cách dịu dàng, hiền hậu.",
+        "C": "Chú kiến nhỏ bền bĩ tha mồi về tổ.",
+        "D": "Những bông hoa hồng nở tươi tắn trong nắng sớm."
       },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'lượn'."
+      "answer": "C",
+      "explanation": "Từ viết đúng là 'bền bỉ' (dấu hỏi), không viết 'bền bĩ'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -882,16 +845,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_053",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Buổi sớm mai, mặt trời … lên sau rặng tre làng.”",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết đúng chính tả?",
       "options": {
-        "A": "trô",
-        "B": "chô",
-        "C": "nhô",
-        "D": "nhố"
+        "A": "nghĩ ngơi, rộng rải, chậm rãi",
+        "B": "ngỉ ngơi, rộng rãi, chậm rãi",
+        "C": "nghỉ ngơi, rộng rãi, chậm dãi",
+        "D": "nghỉ ngơi, rộng rãi, chậm rãi"
       },
-      "answer": "C",
-      "explanation": "Từ viết đúng chính tả là 'nhô'.",
-      "questionNumber": 53
+      "answer": "D",
+      "explanation": "Các từ viết đúng chuẩn là: nghỉ ngơi, rộng rãi, chậm rãi."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -899,33 +861,26 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_054",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Chúng em cùng nhau giữ gìn trường lớp luôn … đẹp.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Bầu trời đêm hè cao vời vợi với ngàn sao lấp lánh. Ánh đèn từ những ngôi nhà ven sông hắt xuống mặt nước tạo nên vẻ đẹp nung ninh, chong chẻo.\"",
       "options": {
-        "A": "xạnh",
-        "B": "sạnh",
-        "C": "sạch",
-        "D": "xạch"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "Từ viết đúng chính tả là 'sạch'.",
-      "questionNumber": 54
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: \"nung ninh\" (đúng: lung linh), \"chong chẻo\" (đúng: trong trẻo)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
+      "type": "DT",
       "questionId": "k3_c1_tn_055",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Bé chập chững bước … từng bậc thềm hiên nhà.”",
-      "options": {
-        "A": "lênh",
-        "B": "nênh",
-        "C": "lên",
-        "D": "nên"
-      },
-      "answer": "C",
-      "explanation": "Từ viết đúng chính tả là 'lên'.",
-      "questionNumber": 55
+      "question": "Điền từ viết đúng chính tả (giữ gìn / dữ gìn) vào chỗ trống trong câu sau: \"Mỗi học sinh cần có ý thức (...) sách vở sạch đẹp.\"",
+      "blankAnswer": "giữ gìn",
+      "answer": "giữ gìn",
+      "explanation": "Viết đúng là 'giữ gìn' (cùng âm đầu gi và dấu ngã)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -933,16 +888,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_056",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Dòng … quê hương em hiền hòa chở nặng phù sa.”",
+      "question": "Dòng nào dưới đây có chứa từ viết sai chính tả?",
       "options": {
-        "A": "xông",
-        "B": "sôngg",
-        "C": "xôngg",
-        "D": "sông"
+        "A": "lấp lánh, lung linh, náo lức",
+        "B": "bền bỉ, tươi tắn, ngay ngắn",
+        "C": "nghỉ ngơi, rộng rãi, chậm rãi",
+        "D": "rực rỡ, rộn ràng, rụt rè"
       },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'sông'.",
-      "questionNumber": 56
+      "answer": "A",
+      "explanation": "Từ viết đúng là 'náo nức' (âm đầu n), không viết 'náo lức'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -950,16 +904,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_057",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Mẹ đi chợ mua bó … muống xanh non mơn mởn.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Nghe tin lớp mình sắp có bạn mới chuyển đến, cả lớp bàn tán xôn xao. Ai cũng náo lức chờ đón người bạn mới với tình cảm trân thành.\"",
       "options": {
-        "A": "rau",
-        "B": "giau",
-        "C": "lau",
-        "D": "dau"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "Từ viết đúng chính tả là 'rau'.",
-      "questionNumber": 57
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: \"náo lức\" (đúng: náo nức), \"trân thành\" (đúng: chân thành)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -967,16 +920,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_058",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Bác bảo vệ đánh … trống báo giờ vào lớp vang rộn.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Buổi sáng, sân trường rộn ràng tiếng cười nói của các bạn nhỏ. Học sinh lớp 3A mặc đồng phục chỉnh chu, cùng nhau sắp sếp bàn ghế ngay ngắn trước giờ vào lớp.\"",
       "options": {
-        "A": "tiếng",
-        "B": "tiếnh",
-        "C": "tiến",
-        "D": "thiếng"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "Từ viết đúng chính tả là 'tiếng'.",
-      "questionNumber": 58
+      "answer": "B",
+      "explanation": "Có 2 từ viết sai chính tả: \"chỉnh chu\" (đúng: chỉn chu), \"sắp sếp\" (đúng: sắp xếp)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -984,16 +936,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_059",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Những bông hoa hồng nhung nở … đón ánh nắng mai.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Giờ ra chơi, sân trường rộn ràng hẳn lên với đủ các trò chơi dân gian. Các bạn nữ nhảy dây nhịp nhàng, còn các bạn nam thì mạnh mẻ chạy nhảy khắp sân rộng rải.\"",
       "options": {
-        "A": "giực giỡ",
-        "B": "dực dỡ",
-        "C": "rực dỡ",
-        "D": "rực rỡ"
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'rực rỡ'.",
-      "questionNumber": 59
+      "answer": "C",
+      "explanation": "Có 2 từ viết sai chính tả: \"mạnh mẻ\" (đúng: mạnh mẽ), \"rộng rải\" (đúng: rộng rãi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1001,16 +952,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_060",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Đàn cá tung tăng bơi … dưới làn nước trong xanh.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Ông ngoại em là người chỉnh chu, làm việc gì cũng hết sức cẩn thận. Ông thường sắp sếp từng dụng cụ làm vườn và kiểm tra kĩ lưỡng trước khi cất vào kho.\"",
       "options": {
-        "A": "nội",
-        "B": "lội",
-        "C": "rội",
-        "D": "dội"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Từ viết đúng chính tả là 'lội'.",
-      "questionNumber": 60
+      "explanation": "Có 2 từ viết sai chính tả: \"chỉnh chu\" (đúng: chỉn chu), \"sắp sếp\" (đúng: sắp xếp)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1018,16 +968,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_061",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Mỗi buổi sáng, em đều chăm … tập thể dục đều đặn.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong giờ tập làm văn, Lan ngồi xay xưa viết từng dòng chữ nắn nót. Em cố gắng chau chuốt câu văn cho mượt mà để bài viết đạt điểm suất sắc.\"",
       "options": {
-        "A": "sỉ",
-        "B": "trỉ",
-        "C": "kỉ",
-        "D": "chỉ"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'chỉ'.",
-      "questionNumber": 61
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"xay xưa\" (đúng: say sưa), \"chau chuốt\" (đúng: trau chuốt), \"suất sắc\" (đúng: xuất sắc)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1035,33 +984,26 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_063",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Bác nông dân đang cần mẫn cày … ngoài đồng ruộng.”",
+      "question": "Chọn cặp từ viết đúng chính tả để điền vào hai chỗ trống: \"Các bạn nhỏ (...) lắng nghe cô giáo giảng bài với thái độ (...).\"",
       "options": {
-        "A": "chấy",
-        "B": "khấy",
-        "C": "cấy",
-        "D": "kấy"
+        "A": "say sưa / trăm chỉ",
+        "B": "xay xưa / trăm chỉ",
+        "C": "say xưa / chăm chỉ",
+        "D": "say sưa / chăm chỉ"
       },
-      "answer": "C",
-      "explanation": "Từ viết đúng chính tả là 'cấy'.",
-      "questionNumber": 63
+      "answer": "D",
+      "explanation": "Cặp từ viết đúng là 'say sưa' và 'chăm chỉ'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
+      "type": "DT",
       "questionId": "k3_c1_tn_064",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Trời mưa rào làm cho đường làng trơn … như bôi mỡ.”",
-      "options": {
-        "A": "chượt",
-        "B": "trược",
-        "C": "chược",
-        "D": "trượt"
-      },
-      "answer": "D",
-      "explanation": "Từ viết đúng chính tả là 'trượt'.",
-      "questionNumber": 64
+      "question": "Điền từ viết đúng chính tả (nghĩ ngợi / nghỉ ngợi) vào chỗ trống trong câu sau: \"Nghe câu hỏi của cô giáo, Minh (...) một lát rồi giơ tay phát biểu.\"",
+      "blankAnswer": "nghĩ ngợi",
+      "answer": "nghĩ ngợi",
+      "explanation": "Viết đúng là 'nghĩ ngợi' (dấu ngã ở tiếng 'nghĩ')."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1069,16 +1011,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_078",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Cây bàng già tỏa bóng mát … cho cả sân trường bè bạn.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Đoạn đường rừng khúc khủy khiến bước chân của đoàn khách trở nên chậm dãi. Tuy nhiên, không ai nản lòng mà vẫn bền bĩ tiến về phía đỉnh núi.\"",
       "options": {
-        "A": "lâm",
-        "B": "râm",
-        "C": "giâm",
-        "D": "dâm"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "5 từ"
       },
-      "answer": "B",
-      "explanation": "Từ viết đúng chính tả là 'râm'.",
-      "questionNumber": 78
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"khúc khủy\" (đúng: khúc khuỷu), \"chậm dãi\" (đúng: chậm rãi), \"bền bĩ\" (đúng: bền bỉ)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1086,16 +1027,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_081",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Bé ngoan ngoãn vâng lời cô giáo và cha … kính yêu.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Chuyến đi thăm quan trang trại nông nghiệp mang lại cho em nhiều trải nghiệm thú vị. Chúng em được tự tay trồng rau, chăm sóc vật nuôi và bổ xung những kiến thức bổ ích trước khi lên xe ra về, lòng đầy sao xuyến.\"",
       "options": {
-        "A": "mẽ",
-        "B": "mè",
-        "C": "mẹ",
-        "D": "me"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "C",
-      "explanation": "Từ viết đúng chính tả là 'mẹ'.",
-      "questionNumber": 81
+      "answer": "B",
+      "explanation": "Có 3 từ viết sai chính tả: \"thăm quan\" (đúng: tham quan), \"bổ xung\" (đúng: bổ sung), \"sao xuyến\" (đúng: xao xuyến)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1103,33 +1043,26 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c1_tn_082",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Em … chân thật nhanh khi nghe tiếng trống trường.”",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong khu vườn nhỏ, tiếng chim hót sôn sao suốt cả buổi sáng. Ông em trăm chỉ tỉa từng cành cây sum suê để vườn thêm thoáng đãng.\"",
       "options": {
-        "A": "bước",
-        "B": "bứơc",
-        "C": "bướt",
-        "D": "bức"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "A",
-      "explanation": "Từ viết đúng chính tả là 'bước'.",
-      "questionNumber": 82
+      "answer": "C",
+      "explanation": "Có 3 từ viết sai chính tả: \"sôn sao\" (đúng: xôn xao), \"trăm chỉ\" (đúng: chăm chỉ), \"sum suê\" (đúng: xum xuê)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
-      "type": "TN",
+      "type": "DT",
       "questionId": "k3_c1_tn_084",
-      "question": "Chọn từ viết đúng chính tả để điền vào chỗ trống: “Cánh diều bay …  trên bầu trời xanh.”",
-      "options": {
-        "A": "lượn",
-        "B": "nơ",
-        "C": "nhơ",
-        "D": "rơ"
-      },
-      "answer": "A",
-      "explanation": "Từ viết đúng chính tả là 'lượn'.",
-      "questionNumber": 84
+      "question": "Điền từ viết đúng chính tả (chậm rãi / chậm dãi) vào chỗ trống trong câu sau: \"Ông nội bước đi (...) trên con đường làng rợp bóng tre.\"",
+      "blankAnswer": "chậm rãi",
+      "answer": "chậm rãi",
+      "explanation": "Viết đúng là 'chậm rãi' (âm r và dấu ngã)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

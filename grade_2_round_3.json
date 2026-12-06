@@ -2,9 +2,9 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_3_VONG_HUONG",
-  "totalQuestions": 362,
+  "totalQuestions": 361,
   "typeDistribution": {
-    "TN": 160,
+    "TN": 159,
     "NOI": 24,
     "DT": 87,
     "SX": 75,
@@ -969,22 +969,6 @@
       },
       "answer": "A",
       "explanation": "Bạn bè cùng lớp, cùng trang lứa luôn sẻ chia niềm vui, đồ chơi và giúp đỡ nhau trong học tập."
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_3_VONG_HUONG",
-      "type": "TN",
-      "questionId": "k2_c3_tn_0059",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên chân bước nhẹ nhàng\nThêm huyền đầm nước ruộng sâu quê nhà.\nĐó là các chữ nào?\"",
-      "options": {
-        "A": "Đi - đì",
-        "B": "Ti - tì",
-        "C": "Bi - bì",
-        "D": "Chi - chì"
-      },
-      "answer": "A",
-      "explanation": "'Đi' học; thêm huyền 'đì' bõm bước dưới đầm bùn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

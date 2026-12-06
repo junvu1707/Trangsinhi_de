@@ -2,9 +2,9 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 732,
+  "totalQuestions": 726,
   "typeDistribution": {
-    "TN": 492,
+    "TN": 486,
     "DT": 140,
     "SX": 50,
     "NOI": 50
@@ -582,23 +582,6 @@
       "grade": "KHOI_2",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "questionId": "k2_c4_tn_0032",
-      "question": "Sắp xếp chữ cái “Đ – O – À – N – K – Ế – T” thành từ chỉ sự chung sức.",
-      "options": {
-        "A": "đoàn kết",
-        "B": "kết đoàn",
-        "C": "đoàn kềt",
-        "D": "đoàn kêt"
-      },
-      "answer": "A",
-      "explanation": "Từ đúng là “đoàn kết”.",
-      "questionNumber": 32
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "questionId": "k2_c4_tn_0033",
       "question": "Câu nào là lời khuyên về cách nói năng?",
       "options": {
@@ -888,23 +871,6 @@
       "grade": "KHOI_2",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Trong các cách viết sau, cách viết nào đúng chính tả: lấp...?",
-      "answer": "D",
-      "explanation": "'lấp lánh' là cách viết đúng chính tả.",
-      "options": {
-        "A": "lấp lảnh",
-        "B": "lấp láng",
-        "C": "lấp lánhh",
-        "D": "lấp lánh"
-      },
-      "questionId": "k2_c4_tn_0050",
-      "questionNumber": 50
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "question": "Trong các cách viết sau, cách viết nào đúng chính tả?",
       "answer": "B",
       "explanation": "'sum suê' là cách viết đúng chính tả.",
@@ -1154,40 +1120,6 @@
       },
       "questionId": "k2_c4_tn_0065",
       "questionNumber": 65
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "question": "Trong các cách viết sau, cách viết nào đúng chính tả: cầu...?",
-      "answer": "B",
-      "explanation": "'cầu thang' là cách viết đúng chính tả.",
-      "options": {
-        "A": "cầu thàn",
-        "B": "cầu thang",
-        "C": "cầu thangs",
-        "D": "cầu than"
-      },
-      "questionId": "k2_c4_tn_0066",
-      "questionNumber": 66
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "question": "Trong các cách viết sau, cách viết nào đúng chính tả: thật...?",
-      "answer": "A",
-      "explanation": "'thật thà' là cách viết đúng chính tả.",
-      "options": {
-        "A": "thật thà",
-        "B": "thật tà",
-        "C": "thật tha",
-        "D": "thật thàa"
-      },
-      "questionId": "k2_c4_tn_0067",
-      "questionNumber": 67
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2248,23 +2180,6 @@
       "grade": "KHOI_2",
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
-      "question": "Từ ngữ nào dưới đây viết đúng chính tả âm đầu 's' khi chỉ loài hoa biểu tượng mùa hè?",
-      "answer": "C",
-      "explanation": "'hoa sen' viết đúng âm đầu 's'.",
-      "options": {
-        "A": "hoa xeng",
-        "B": "hoa shen",
-        "C": "hoa sen",
-        "D": "hoa xen"
-      },
-      "questionId": "k2_c4_tn_0130",
-      "questionNumber": 130
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
       "question": "Từ ngữ nào dưới đây là từ chỉ phương tiện giao thông chạy bằng hai bánh có gắn động cơ?",
       "answer": "D",
       "explanation": "'xe máy' là phương tiện giao thông đường bộ.",
@@ -3007,23 +2922,6 @@
       },
       "questionId": "k2_c4_tn_0174",
       "questionNumber": 174
-    },
-    {
-      "contest": "Trạng Nguyên Tiếng Việt",
-      "grade": "KHOI_2",
-      "level": "CAP_4_VONG_TINH",
-      "type": "TN",
-      "question": "Từ ngữ nào dưới đây viết đúng chính tả âm đầu 'd' khi chỉ tính nết êm dịu, nhỏ nhẹ?",
-      "answer": "C",
-      "explanation": "'dịu dàng' viết đúng âm đầu 'd'.",
-      "options": {
-        "A": "dịu dàn",
-        "B": "giịu giàng",
-        "C": "dịu dàng",
-        "D": "rịu ràng"
-      },
-      "questionId": "k2_c4_tn_0175",
-      "questionNumber": 175
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
