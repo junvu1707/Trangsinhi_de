@@ -4,12 +4,12 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1673,
+  "totalQuestions": 1681,
   "typeDistribution": {
-    "TN": 534,
+    "TN": 538,
     "SX": 153,
     "NOI": 230,
-    "DT": 589,
+    "DT": 593,
     "CHON": 167
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
@@ -16640,9 +16640,9 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau để tạo thành một câu tục ngữ, thành ngữ hoàn chỉnh và có nghĩa:",
       "elements": [
+        "hay",
         "Ăn vóc",
-        "học",
-        "hay"
+        "học"
       ],
       "answer": "Ăn vóc học hay",
       "explanation": "Câu đúng hoàn chỉnh là: \"Ăn vóc học hay\".",
@@ -27084,16 +27084,16 @@
       "questionId": "k4_c3_sx_1140",
       "question": "Hãy sắp xếp các tiếng/từ sau thành một câu văn có hình ảnh so sánh hoàn chỉnh:",
       "elements": [
-        "Cuốn",
-        "sách",
-        "giống",
-        "như",
         "người",
         "bạn",
+        "giống",
+        "sách",
+        "của",
+        "em.",
         "thân",
         "thiết",
-        "của",
-        "em."
+        "Cuốn",
+        "như"
       ],
       "answer": "Cuốn sách giống như người bạn thân thiết của em.",
       "explanation": "Câu văn hoàn chỉnh là: 'Cuốn sách giống như người bạn thân thiết của em.'"
@@ -29318,6 +29318,124 @@
       },
       "answer": "C",
       "explanation": "“Dõi theo” chỉ hoạt động của mắt nên thuộc nhóm động từ, không phải tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Kính ____ đắc thọ.\"",
+      "blankAnswer": "lão",
+      "answer": "lão",
+      "explanation": "Thành ngữ \"Kính lão đắc thọ\": kính trọng người già.",
+      "questionId": "k4_c3_dt_1417"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Danh bất hư ____.\"",
+      "blankAnswer": "truyền",
+      "answer": "truyền",
+      "explanation": "Thành ngữ \"Danh bất hư truyền\": tiếng tăm đúng với thực tế.",
+      "questionId": "k4_c3_dt_1418"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Hữu danh vô thực\" có nghĩa là gì?",
+      "options": {
+        "A": "Có tiếng tăm nhưng không có thực chất",
+        "B": "Vừa có danh vừa có tài",
+        "C": "Khiêm tốn không khoe khoang",
+        "D": "Nói ít làm nhiều"
+      },
+      "answer": "A",
+      "explanation": "\"Hữu danh vô thực\" chỉ sự việc chỉ có tên gọi bề ngoài mà không có giá trị thực.",
+      "questionId": "k4_c3_tn_1037"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Danh chính ngôn thuận\" dùng để chỉ điều gì?",
+      "options": {
+        "A": "Nói năng nhỏ nhẹ",
+        "B": "Có địa vị, lý do chính đáng để hành động",
+        "C": "Học giỏi môn Ngữ văn",
+        "D": "Giữ bí mật"
+      },
+      "answer": "B",
+      "explanation": "\"Danh chính ngôn thuận\" chỉ việc làm có lý do chính đáng, hợp lẽ.",
+      "questionId": "k4_c3_tn_1038"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Mã đáo thành công\" thường dùng để chúc điều gì?",
+      "options": {
+        "A": "Chúc đi đường chậm rãi",
+        "B": "Chúc khỏe mạnh",
+        "C": "Chúc mọi việc thuận lợi, thắng lợi trở về",
+        "D": "Chúc học thuộc bài"
+      },
+      "answer": "C",
+      "explanation": "\"Mã đáo thành công\" là lời chúc thành công, thắng lợi.",
+      "questionId": "k4_c3_tn_1039"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Tốc chiến tốc thắng\" nói về chiến thuật nào?",
+      "options": {
+        "A": "Đánh chậm rãi lâu dài",
+        "B": "Đánh nhanh, giành thắng lợi nhanh",
+        "C": "Phòng thủ kiên cố",
+        "D": "Rút lui an toàn"
+      },
+      "answer": "B",
+      "explanation": "\"Tốc chiến tốc thắng\" chỉ cách giải quyết nhanh gọn để giành thắng lợi.",
+      "questionId": "k4_c3_tn_1040"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Dĩ hòa vi quý\" khuyên chúng ta điều gì?",
+      "options": {
+        "A": "Phải tranh luận đến cùng",
+        "B": "Sống khép kín",
+        "C": "Lấy sự hòa thuận làm điều quý giá",
+        "D": "Chỉ làm việc một mình"
+      },
+      "answer": "C",
+      "explanation": "\"Dĩ hòa vi quý\" khuyên giữ sự hòa nhã, đoàn kết.",
+      "questionId": "k4_c3_tn_1041"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Dục tốc bất đạt\" có ý nghĩa gì?",
+      "options": {
+        "A": "Làm càng nhanh càng tốt",
+        "B": "Không cần cố gắng",
+        "C": "Chạy nhanh sẽ về đích",
+        "D": "Ham nhanh, nóng vội thì không đạt được kết quả"
+      },
+      "answer": "D",
+      "explanation": "\"Dục tốc bất đạt\" nhắc nhở không nên nóng vội.",
+      "questionId": "k4_c3_tn_1042"
     }
   ]
 }

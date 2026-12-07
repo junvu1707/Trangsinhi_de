@@ -4,12 +4,12 @@
   "level": "CAP_4_VONG_TINH",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1253,
+  "totalQuestions": 1262,
   "typeDistribution": {
     "NOI": 80,
     "CHON": 133,
-    "TN": 796,
-    "DT": 192,
+    "TN": 797,
+    "DT": 200,
     "SX": 52
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
@@ -20557,7 +20557,6 @@
       "answer": "tàu",
       "explanation": "Từ để nguyên là 'tàu' (tàu hỏa chạy đường ray), khi đổi âm T thành C ta được từ 'cầu' (cây cầu bắc qua sông)."
     },
-    
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_5",
@@ -23954,6 +23953,121 @@
       },
       "answer": "D",
       "explanation": "“Vì con đường bị ngập” là trạng ngữ chỉ nguyên nhân đứng đầu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ Hán – Việt:\n\"Ôn cố ____ tân.\"",
+      "blankAnswer": "tri",
+      "answer": "tri",
+      "explanation": "Thành ngữ \"Ôn cố tri tân\": ôn lại kiến thức cũ để hiểu biết thêm điều mới.",
+      "questionId": "k5_c4_dt_1942"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tiên trách kỷ, hậu trách ____.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Tiên trách kỷ, hậu trách nhân\": trước hết tự xét lỗi mình, sau mới trách người khác.",
+      "questionId": "k5_c4_dt_1943"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thiên thời địa lợi ____ hòa.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Thiên thời địa lợi nhân hòa\": hội tụ đủ yếu tố thuận lợi.",
+      "questionId": "k5_c4_dt_1944"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thuần phong ____ tục.\"",
+      "blankAnswer": "mỹ",
+      "answer": "mỹ",
+      "explanation": "Thành ngữ \"Thuần phong mỹ tục\": những phong tục, tập quán tốt đẹp.",
+      "questionId": "k5_c4_dt_1945"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Nhân vô ____ toàn.\"",
+      "blankAnswer": "thập",
+      "answer": "thập",
+      "explanation": "Thành ngữ \"Nhân vô thập toàn\": không ai hoàn hảo tuyệt đối.",
+      "questionId": "k5_c4_dt_1946"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bất khả ____ phạm.\"",
+      "blankAnswer": "xâm",
+      "answer": "xâm",
+      "explanation": "Thành ngữ \"Bất khả xâm phạm\": thiêng liêng, không thể bị xâm lấn.",
+      "questionId": "k5_c4_dt_1947"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Phú quý sinh ____ nghĩa.\"",
+      "blankAnswer": "lễ",
+      "answer": "lễ",
+      "explanation": "Câu tục ngữ \"Phú quý sinh lễ nghĩa\".",
+      "questionId": "k5_c4_dt_1948"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bĩ cực ____ lai.\"",
+      "blankAnswer": "thái",
+      "answer": "thái",
+      "explanation": "Thành ngữ \"Bĩ cực thái lai\": hết lúc gian nan sẽ đến lúc thuận lợi.",
+      "questionId": "k5_c4_dt_1949"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Hổ phụ sinh hổ ____.\"",
+      "blankAnswer": "tử",
+      "answer": "tử",
+      "explanation": "Thành ngữ \"Hổ phụ sinh hổ tử\": cha tài giỏi sinh con cũng tài giỏi.",
+      "questionId": "k5_c4_dt_1950"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Câu tục ngữ \"Mưu cao chẳng bằng chí dày\" đề cao phẩm chất nào?",
+      "options": {
+        "A": "Sự kiên trì, bền chí",
+        "B": "Sự khôn ngoan nhất thời",
+        "C": "Sức mạnh thể chất",
+        "D": "Sự giàu sang"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ nhấn mạnh ý chí bền bỉ quan trọng hơn mưu mẹo.",
+      "questionId": "k5_c4_tn_1892"
     }
   ],
   "typeDistributionPercent": {

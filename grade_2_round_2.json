@@ -4,13 +4,13 @@
   "level": "CAP_2_VONG_TRUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1117,
+  "totalQuestions": 1125,
   "typeDistribution": {
-    "TN": 680,
-    "DT": 135,
-    "CHON": 40,
     "SX": 142,
-    "NOI": 120
+    "DT": 143,
+    "TN": 680,
+    "NOI": 120,
+    "CHON": 40
   },
   "knowledgeSource": "Phạm vi kiến thức Lớp 2 – Vòng Cấp Trường do người dùng cung cấp trong cuộc trò chuyện; ảnh minh họa dạng bài tham khảo; tệp grade 2_round 2.json đã rà soát.",
   "knowledgeReport": {
@@ -1318,8 +1318,8 @@
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 17):",
       "elements": [
         "Bạn Lan",
-        "tưới cây trong vườn",
-        "cùng các bạn."
+        "cùng các bạn.",
+        "tưới cây trong vườn"
       ],
       "answer": "Bạn Lan tưới cây trong vườn cùng các bạn.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan tưới cây trong vườn cùng các bạn.”."
@@ -3160,9 +3160,9 @@
       "questionId": "k2_c2_sx_0019",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 68):",
       "elements": [
-        "Bạn Lan",
+        "để giúp đỡ gia đình.",
         "xếp hàng ngay ngắn",
-        "để giúp đỡ gia đình."
+        "Bạn Lan"
       ],
       "answer": "Bạn Lan xếp hàng ngay ngắn để giúp đỡ gia đình.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan xếp hàng ngay ngắn để giúp đỡ gia đình.”."
@@ -6548,8 +6548,8 @@
       "questionId": "k2_c2_sx_0046",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 30):",
       "elements": [
-        "Bạn Lan",
         "quét nhà giúp mẹ",
+        "Bạn Lan",
         "một cách chăm chỉ."
       ],
       "answer": "Bạn Lan quét nhà giúp mẹ một cách chăm chỉ.",
@@ -6939,8 +6939,8 @@
       "questionId": "k2_c2_sx_0051",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 57):",
       "elements": [
-        "Bạn Lan",
         "kể chuyện cho em nghe",
+        "Bạn Lan",
         "cùng các bạn."
       ],
       "answer": "Bạn Lan kể chuyện cho em nghe cùng các bạn.",
@@ -7065,9 +7065,9 @@
       "questionId": "k2_c2_sx_0054",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 22):",
       "elements": [
+        "sau giờ học.",
         "Bạn Lan",
-        "quét nhà giúp mẹ",
-        "sau giờ học."
+        "quét nhà giúp mẹ"
       ],
       "answer": "Bạn Lan quét nhà giúp mẹ sau giờ học.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan quét nhà giúp mẹ sau giờ học.”."
@@ -7538,8 +7538,8 @@
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 38):",
       "elements": [
         "Bạn Lan",
-        "viết bài thật cẩn thận",
-        "để giúp đỡ gia đình."
+        "để giúp đỡ gia đình.",
+        "viết bài thật cẩn thận"
       ],
       "answer": "Bạn Lan viết bài thật cẩn thận để giúp đỡ gia đình.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan viết bài thật cẩn thận để giúp đỡ gia đình.”."
@@ -9638,9 +9638,9 @@
       "questionId": "k2_c2_sx_0079",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 79):",
       "elements": [
-        "Bạn Lan",
+        "rất vui vẻ.",
         "hát vang bài ca",
-        "rất vui vẻ."
+        "Bạn Lan"
       ],
       "answer": "Bạn Lan hát vang bài ca rất vui vẻ.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan hát vang bài ca rất vui vẻ.”."
@@ -10162,9 +10162,9 @@
       "questionId": "k2_c2_sx_0084",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 20):",
       "elements": [
+        "một cách chăm chỉ.",
         "Bạn Lan",
-        "tưới cây trong vườn",
-        "một cách chăm chỉ."
+        "tưới cây trong vườn"
       ],
       "answer": "Bạn Lan tưới cây trong vườn một cách chăm chỉ.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan tưới cây trong vườn một cách chăm chỉ.”."
@@ -10256,8 +10256,8 @@
       "questionId": "k2_c2_sx_0087",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 53):",
       "elements": [
-        "Bạn Lan",
         "kể chuyện cho em nghe",
+        "Bạn Lan",
         "vào ngày Chủ nhật."
       ],
       "answer": "Bạn Lan kể chuyện cho em nghe vào ngày Chủ nhật.",
@@ -10827,9 +10827,9 @@
       "questionId": "k2_c2_sx_0090",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 92):",
       "elements": [
-        "Bạn Lan",
         "vẽ bức tranh đẹp",
-        "sau giờ học."
+        "sau giờ học.",
+        "Bạn Lan"
       ],
       "answer": "Bạn Lan vẽ bức tranh đẹp sau giờ học.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan vẽ bức tranh đẹp sau giờ học.”."
@@ -13663,9 +13663,9 @@
       "questionId": "k2_c2_sx_0121",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 45):",
       "elements": [
-        "Bạn Lan",
+        "khi trời nắng đẹp.",
         "chăm sóc luống rau",
-        "khi trời nắng đẹp."
+        "Bạn Lan"
       ],
       "answer": "Bạn Lan chăm sóc luống rau khi trời nắng đẹp.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan chăm sóc luống rau khi trời nắng đẹp.”."
@@ -13710,9 +13710,9 @@
       "questionId": "k2_c2_sx_0122",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh (bài 31):",
       "elements": [
-        "Bạn Lan",
+        "mỗi buổi sáng.",
         "viết bài thật cẩn thận",
-        "mỗi buổi sáng."
+        "Bạn Lan"
       ],
       "answer": "Bạn Lan viết bài thật cẩn thận mỗi buổi sáng.",
       "explanation": "Câu hoàn chỉnh: “Bạn Lan viết bài thật cẩn thận mỗi buổi sáng.”."
@@ -19256,6 +19256,94 @@
       ],
       "answer": "Cả gia đình em cùng nhau dọn dẹp nhà cửa sạch sẽ đón Tết về.",
       "explanation": "Câu hoàn chỉnh đúng ngữ pháp là: 'Cả gia đình em cùng nhau dọn dẹp nhà cửa sạch sẽ đón Tết về.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Kiến tha lâu cũng đầy ____.\"",
+      "blankAnswer": "tổ",
+      "answer": "tổ",
+      "explanation": "Câu tục ngữ \"Kiến tha lâu cũng đầy tổ\".",
+      "questionId": "k2_c2_dt_0136"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Năng ____ chặt bị.\"",
+      "blankAnswer": "nhặt",
+      "answer": "nhặt",
+      "explanation": "Câu tục ngữ \"Năng nhặt chặt bị\".",
+      "questionId": "k2_c2_dt_0137"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Tích ____ thành đại.\"",
+      "blankAnswer": "tiểu",
+      "answer": "tiểu",
+      "explanation": "Thành ngữ \"Tích tiểu thành đại\".",
+      "questionId": "k2_c2_dt_0138"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Thuận buồm ____ gió.\"",
+      "blankAnswer": "xuôi",
+      "answer": "xuôi",
+      "explanation": "Thành ngữ \"Thuận buồm xuôi gió\".",
+      "questionId": "k2_c2_dt_0139"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Đồng tâm ____ lực.\"",
+      "blankAnswer": "hiệp",
+      "answer": "hiệp",
+      "explanation": "Thành ngữ \"Đồng tâm hiệp lực\".",
+      "questionId": "k2_c2_dt_0140"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chung lưng đấu ____.\"",
+      "blankAnswer": "cật",
+      "answer": "cật",
+      "explanation": "Thành ngữ \"Chung lưng đấu cật\".",
+      "questionId": "k2_c2_dt_0141"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Lên thác xuống ____.\"",
+      "blankAnswer": "ghềnh",
+      "answer": "ghềnh",
+      "explanation": "Thành ngữ \"Lên thác xuống ghềnh\".",
+      "questionId": "k2_c2_dt_0142"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Góp gió thành ____.\"",
+      "blankAnswer": "bão",
+      "answer": "bão",
+      "explanation": "Thành ngữ \"Góp gió thành bão\".",
+      "questionId": "k2_c2_dt_0143"
     }
   ]
 }

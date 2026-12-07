@@ -4,12 +4,12 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1697,
+  "totalQuestions": 1730,
   "typeDistribution": {
-    "TN": 1045,
-    "DT": 228,
-    "NOI": 132,
-    "SX": 145,
+    "TN": 1049,
+    "DT": 241,
+    "NOI": 136,
+    "SX": 157,
     "CHON": 147
   },
   "requestedRatio": {
@@ -23244,9 +23244,9 @@
       "type": "SX",
       "question": "Sắp xếp các tiếng/từ sau thành câu hoàn chỉnh:",
       "elements": [
+        "sách.",
         "An",
-        "đọc",
-        "sách."
+        "đọc"
       ],
       "answer": "An đọc sách.",
       "explanation": "Câu đúng là: “An đọc sách.”",
@@ -23274,9 +23274,9 @@
       "type": "SX",
       "question": "Sắp xếp các tiếng/từ sau thành câu hoàn chỉnh:",
       "elements": [
-        "An",
+        "cây.",
         "tưới",
-        "cây."
+        "An"
       ],
       "answer": "An tưới cây.",
       "explanation": "Câu đúng là: “An tưới cây.”",
@@ -23411,10 +23411,10 @@
       "type": "SX",
       "question": "Sắp xếp các tiếng/từ sau thành câu hoàn chỉnh:",
       "elements": [
-        "Bình",
         "xếp",
-        "đồ",
-        "chơi."
+        "chơi.",
+        "Bình",
+        "đồ"
       ],
       "answer": "Bình xếp đồ chơi.",
       "explanation": "Câu đúng là: “Bình xếp đồ chơi.”",
@@ -23442,8 +23442,8 @@
       "type": "SX",
       "question": "Sắp xếp các tiếng/từ sau thành câu hoàn chỉnh:",
       "elements": [
-        "Bình",
         "viết",
+        "Bình",
         "chữ."
       ],
       "answer": "Bình viết chữ.",
@@ -30170,14 +30170,14 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
       "elements": [
-        "h",
-        "i",
-        "ề",
-        "n",
         "l",
-        "à",
+        "h",
         "n",
-        "h"
+        "h",
+        "ề",
+        "i",
+        "n",
+        "à"
       ],
       "answer": "hiền lành",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"hiền lành\".",
@@ -30191,12 +30191,12 @@
       "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
       "elements": [
         "d",
-        "ũ",
+        "m",
         "n",
-        "g",
         "c",
+        "g",
         "ả",
-        "m"
+        "ũ"
       ],
       "answer": "dũng cảm",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"dũng cảm\".",
@@ -30209,13 +30209,13 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ phẩm chất.",
       "elements": [
-        "t",
         "ố",
         "t",
+        "n",
         "b",
         "ụ",
-        "n",
-        "g"
+        "g",
+        "t"
       ],
       "answer": "tốt bụng",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"tốt bụng\".",
@@ -30228,13 +30228,13 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ đức tính tốt.",
       "elements": [
+        "n",
+        "n",
+        "g",
         "g",
         "ọ",
-        "n",
         "g",
-        "à",
-        "n",
-        "g"
+        "à"
       ],
       "answer": "gọn gàng",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"gọn gàng\".",
@@ -30247,15 +30247,15 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ tình cảm gia đình.",
       "elements": [
-        "y",
-        "ê",
-        "u",
         "t",
         "h",
-        "ư",
-        "ơ",
         "n",
-        "g"
+        "u",
+        "g",
+        "y",
+        "ư",
+        "ê",
+        "ơ"
       ],
       "answer": "yêu thương",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"yêu thương\".",
@@ -30268,13 +30268,13 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ hoạt động học tập.",
       "elements": [
-        "l",
+        "o",
         "à",
         "m",
+        "l",
         "t",
-        "o",
-        "á",
-        "n"
+        "n",
+        "á"
       ],
       "answer": "làm toán",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"làm toán\".",
@@ -30287,12 +30287,12 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ cảnh vật.",
       "elements": [
+        "i",
         "b",
+        "ố",
         "ờ",
         "s",
-        "u",
-        "ố",
-        "i"
+        "u"
       ],
       "answer": "bờ suối",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"bờ suối\".",
@@ -30305,13 +30305,13 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ loại quả.",
       "elements": [
-        "q",
-        "u",
+        "ở",
+        "i",
         "ả",
         "b",
+        "u",
         "ư",
-        "ở",
-        "i"
+        "q"
       ],
       "answer": "quả bưởi",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"quả bưởi\".",
@@ -30444,6 +30444,551 @@
       "answer": "A",
       "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"d, i, ô, s\" được sắp xếp đúng.",
       "questionId": "k1_c3_tn_1053"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "Dòng",
+        "như",
+        "lụa",
+        "sông",
+        "mềm",
+        "đào.",
+        "dải"
+      ],
+      "answer": "Dòng sông mềm như dải lụa đào.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Dòng sông mềm như dải lụa đào.\"",
+      "questionId": "k1_c3_sx_148"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "hót",
+        "Đàn",
+        "vang",
+        "khế.",
+        "chim",
+        "trên",
+        "cành"
+      ],
+      "answer": "Đàn chim hót vang trên cành khế.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Đàn chim hót vang trên cành khế.\"",
+      "questionId": "k1_c3_sx_149"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "giúp",
+        "bếp.",
+        "rau",
+        "trong",
+        "mẹ",
+        "Em",
+        "nhặt"
+      ],
+      "answer": "Em giúp mẹ nhặt rau trong bếp.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Em giúp mẹ nhặt rau trong bếp.\"",
+      "questionId": "k1_c3_sx_150"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "tấm",
+        "như",
+        "phẳng",
+        "gương.",
+        "Mặt",
+        "lặng",
+        "hồ"
+      ],
+      "answer": "Mặt hồ phẳng lặng như tấm gương.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Mặt hồ phẳng lặng như tấm gương.\"",
+      "questionId": "k1_c3_sx_151"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "mai",
+        "giọt",
+        "trên",
+        "Những",
+        "sương",
+        "đọng",
+        "lá."
+      ],
+      "answer": "Những giọt sương mai đọng trên lá.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Những giọt sương mai đọng trên lá.\"",
+      "questionId": "k1_c3_sx_152"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "dân",
+        "đang",
+        "ruộng",
+        "nông",
+        "cày",
+        "sớm.",
+        "Bác"
+      ],
+      "answer": "Bác nông dân đang cày ruộng sớm.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Bác nông dân đang cày ruộng sớm.\"",
+      "questionId": "k1_c3_sx_153"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ nghề nghiệp:",
+      "elements": [
+        "o",
+        "g",
+        "h",
+        "t",
+        "i",
+        "ầ",
+        "á",
+        "y"
+      ],
+      "answer": "thầy giáo",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"thầy giáo\".",
+      "questionId": "k1_c3_sx_154"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ nghề nghiệp:",
+      "elements": [
+        "ế",
+        "đ",
+        "b",
+        "u",
+        "ầ",
+        "p"
+      ],
+      "answer": "đầu bếp",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"đầu bếp\".",
+      "questionId": "k1_c3_sx_155"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ nghề nghiệp:",
+      "elements": [
+        "h",
+        "t",
+        "m",
+        "ợ",
+        "ộ",
+        "c"
+      ],
+      "answer": "thợ mộc",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"thợ mộc\".",
+      "questionId": "k1_c3_sx_156"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ phẩm chất:",
+      "elements": [
+        "h",
+        "n",
+        "ô",
+        "h",
+        "t",
+        "g",
+        "i",
+        "n",
+        "m"
+      ],
+      "answer": "thông minh",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"thông minh\".",
+      "questionId": "k1_c3_sx_157"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ phẩm chất:",
+      "elements": [
+        "ẹ",
+        "n",
+        "h",
+        "n",
+        "a",
+        "h",
+        "n",
+        "n",
+        "h"
+      ],
+      "answer": "nhanh nhẹn",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"nhanh nhẹn\".",
+      "questionId": "k1_c3_sx_158"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ chỉ phẩm chất:",
+      "elements": [
+        "n",
+        "g",
+        "ị",
+        "i",
+        "d",
+        "ả"
+      ],
+      "answer": "giản dị",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"giản dị\".",
+      "questionId": "k1_c3_sx_159"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh sắc):\nQuả ch____ chín vàng thơm ngọt trên nải.",
+      "blankAnswer": "uôi",
+      "answer": "uôi",
+      "explanation": "Tiếng cần điền là \"chuối\", vần \"uôi\".",
+      "questionId": "k1_c3_dt_463"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh huyền):\nBé rất thích thả d____ trên bãi cỏ rộng.",
+      "blankAnswer": "iêu",
+      "answer": "iêu",
+      "explanation": "Tiếng cần điền là \"diều\", vần \"iêu\".",
+      "questionId": "k1_c3_dt_464"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh huyền):\nKhu v____ nhà bà trồng rất nhiều cây ăn quả.",
+      "blankAnswer": "ươn",
+      "answer": "ươn",
+      "explanation": "Tiếng cần điền là \"vườn\", vần \"ươn\".",
+      "questionId": "k1_c3_dt_465"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh sắc):\nĐàn b____ sặc sỡ bay lượn quanh khóm hoa.",
+      "blankAnswer": "ươm",
+      "answer": "ươm",
+      "explanation": "Tiếng cần điền là \"bướm\", vần \"ươm\".",
+      "questionId": "k1_c3_dt_466"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh nặng):\nMùa hạ đến, hoa ph____ nở đỏ rực sân trường.",
+      "blankAnswer": "ương",
+      "answer": "ương",
+      "explanation": "Tiếng cần điền là \"phượng\", vần \"ương\".",
+      "questionId": "k1_c3_dt_467"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh ngang):\nĐêm kh____, cả xóm làng chìm vào giấc ngủ say.",
+      "blankAnswer": "uya",
+      "answer": "uya",
+      "explanation": "Tiếng cần điền là \"khuya\", vần \"uya\".",
+      "questionId": "k1_c3_dt_468"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh sắc):\nCon suối nhỏ chảy r____ rách qua khe đá.",
+      "blankAnswer": "oc",
+      "answer": "oc",
+      "explanation": "Tiếng cần điền là \"róc\", vần \"oc\".",
+      "questionId": "k1_c3_dt_469"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Em hãy điền vần thích hợp vào chỗ trống (thanh sắc):\nChú chim chích bông hót l____ lo trên cành.",
+      "blankAnswer": "iu",
+      "answer": "iu",
+      "explanation": "Tiếng cần điền là \"líu\", vần \"iu\".",
+      "questionId": "k1_c3_dt_470"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối mỗi vần ở Cột A với từ chứa vần đó ở Cột B:",
+      "columnA": {
+        "1": "oan",
+        "2": "oăn",
+        "3": "oat",
+        "4": "oăt"
+      },
+      "columnB": {
+        "A": "tóc xoăn",
+        "B": "đoạt cúp",
+        "C": "nhọn hoắt",
+        "D": "bé ngoan"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "bé ngoan (oan), tóc xoăn (oăn), đoạt cúp (oat), nhọn hoắt (oăt).",
+      "questionId": "k1_c3_noi_140"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối mỗi vần ở Cột A với từ chứa vần đó ở Cột B:",
+      "columnA": {
+        "1": "oang",
+        "2": "oanh",
+        "3": "oac",
+        "4": "oach"
+      },
+      "columnB": {
+        "A": "khoanh tay",
+        "B": "áo khoác",
+        "C": "kế hoạch",
+        "D": "khoảng sân"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "khoảng sân (oang), khoanh tay (oanh), áo khoác (oac), kế hoạch (oach).",
+      "questionId": "k1_c3_noi_141"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối mỗi vần ở Cột A với từ chứa vần đó ở Cột B:",
+      "columnA": {
+        "1": "uê",
+        "2": "uy",
+        "3": "uân",
+        "4": "uât"
+      },
+      "columnB": {
+        "A": "tuần lễ",
+        "B": "hoa huệ",
+        "C": "luật lệ",
+        "D": "chỉ huy"
+      },
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C"
+      },
+      "explanation": "hoa huệ (uê), chỉ huy (uy), tuần lễ (uân), luật lệ (uât).",
+      "questionId": "k1_c3_noi_142"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối mỗi vần ở Cột A với từ chứa vần đó ở Cột B:",
+      "columnA": {
+        "1": "uyên",
+        "2": "uyêt",
+        "3": "uyt",
+        "4": "uya"
+      },
+      "columnB": {
+        "A": "đêm khuya",
+        "B": "xe buýt",
+        "C": "tuyết rơi",
+        "D": "kể chuyện"
+      },
+      "answer": {
+        "1": "D",
+        "2": "C",
+        "3": "B",
+        "4": "A"
+      },
+      "explanation": "kể chuyện (uyên), tuyết rơi (uyêt), xe buýt (uyt), đêm khuya (uya).",
+      "questionId": "k1_c3_noi_143"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào dưới đây có tiếng chứa vần \"oach\"?",
+      "options": {
+        "A": "áo khoác",
+        "B": "thu hoạch",
+        "C": "khoanh tay",
+        "D": "hoạt bát"
+      },
+      "answer": "B",
+      "explanation": "Tiếng \"hoạch\" trong \"thu hoạch\" chứa vần \"oach\".",
+      "questionId": "k1_c3_tn_1054"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào dưới đây có tiếng chứa vần \"uân\"?",
+      "options": {
+        "A": "sản xuất",
+        "B": "hoa huệ",
+        "C": "mùa xuân",
+        "D": "chỉ huy"
+      },
+      "answer": "C",
+      "explanation": "Tiếng \"xuân\" trong \"mùa xuân\" chứa vần \"uân\".",
+      "questionId": "k1_c3_tn_1055"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào dưới đây có tiếng chứa vần \"uyêt\"?",
+      "options": {
+        "A": "con thuyền",
+        "B": "xe buýt",
+        "C": "bông tuyết",
+        "D": "đêm khuya"
+      },
+      "answer": "C",
+      "explanation": "Tiếng \"tuyết\" trong \"bông tuyết\" chứa vần \"uyêt\".",
+      "questionId": "k1_c3_tn_1056"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào dưới đây có tiếng chứa vần \"oay\"?",
+      "options": {
+        "A": "loay hoay",
+        "B": "xoài chín",
+        "C": "chích chòe",
+        "D": "chìa khóa"
+      },
+      "answer": "A",
+      "explanation": "Hai tiếng \"loay\", \"hoay\" đều chứa vần \"oay\".",
+      "questionId": "k1_c3_tn_1057"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Có ____ thì nên.\"",
+      "blankAnswer": "chí",
+      "answer": "chí",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Có chí thì nên\".",
+      "questionId": "k1_c3_dt_0471"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Nhanh như ____.\"",
+      "blankAnswer": "sóc",
+      "answer": "sóc",
+      "explanation": "Thành ngữ \"Nhanh như sóc\" chỉ sự nhanh nhẹn.",
+      "questionId": "k1_c3_dt_0472"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chậm như ____.\"",
+      "blankAnswer": "rùa",
+      "answer": "rùa",
+      "explanation": "Thành ngữ \"Chậm như rùa\" chỉ sự chậm chạp.",
+      "questionId": "k1_c3_dt_0473"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Khỏe như ____.\"",
+      "blankAnswer": "voi",
+      "answer": "voi",
+      "explanation": "Thành ngữ \"Khỏe như voi\" chỉ sức khỏe tốt.",
+      "questionId": "k1_c3_dt_0474"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Nhát như ____ đế.\"",
+      "blankAnswer": "thỏ",
+      "answer": "thỏ",
+      "explanation": "Thành ngữ \"Nhát như thỏ đế\".",
+      "questionId": "k1_c3_dt_0475"
     }
   ],
   "deduplicationReport": {

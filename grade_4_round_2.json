@@ -4,12 +4,12 @@
   "level": "CAP_2_VONG_TRUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1671,
+  "totalQuestions": 1679,
   "typeDistribution": {
-    "TN": 962,
+    "TN": 961,
+    "DT": 284,
     "SX": 66,
     "NOI": 220,
-    "DT": 275,
     "CHON": 148
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
@@ -1510,8 +1510,8 @@
       "questionId": "k4_c2_sx_016",
       "question": "Hãy sắp xếp các từ/cụm từ sau để tạo thành một câu  hoàn chỉnh và có nghĩa:",
       "elements": [
-        "Uống nước",
-        "nhớ nguồn"
+        "nhớ nguồn",
+        "Uống nước"
       ],
       "answer": "Uống nước nhớ nguồn",
       "explanation": "Câu tục ngữ đúng là: 'Uống nước nhớ nguồn'. Khuyên nhủ con người khi được hưởng thành quả phải luôn biết ơn cội nguồn, nhớ người đi trước."
@@ -28289,16 +28289,16 @@
       "questionId": "k4_c2_sx_182",
       "question": "Hãy sắp xếp các tiếng/từ sau thành một câu văn có hình ảnh so sánh hoàn chỉnh:",
       "elements": [
-        "Cuốn",
-        "sách",
-        "giống",
-        "như",
-        "người",
         "bạn",
+        "Cuốn",
+        "người",
         "thân",
         "thiết",
-        "của",
-        "em."
+        "sách",
+        "em.",
+        "giống",
+        "như",
+        "của"
       ],
       "answer": "Cuốn sách giống như người bạn thân thiết của em.",
       "explanation": "Câu văn hoàn chỉnh là: 'Cuốn sách giống như người bạn thân thiết của em.'"
@@ -30695,6 +30695,99 @@
       },
       "answer": "A",
       "explanation": "“Dõi theo” biểu thị hành động hướng mắt theo một vật chuyển động nên là động từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Tiên học lễ, ____ học văn.\"",
+      "blankAnswer": "hậu",
+      "answer": "hậu",
+      "explanation": "Câu tục ngữ \"Tiên học lễ, hậu học văn\" đề cao đạo đức trước tri thức.",
+      "questionId": "k4_c2_dt_283"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tài cao ____ cả.\"",
+      "blankAnswer": "chí",
+      "answer": "chí",
+      "explanation": "Thành ngữ \"Tài cao chí cả\" chỉ người có tài năng và hoài bão lớn.",
+      "questionId": "k4_c2_dt_284"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Học ____ tài cao.\"",
+      "blankAnswer": "rộng",
+      "answer": "rộng",
+      "explanation": "Thành ngữ \"Học rộng tài cao\".",
+      "questionId": "k4_c2_dt_285"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Trung quân ái ____.\"",
+      "blankAnswer": "quốc",
+      "answer": "quốc",
+      "explanation": "Thành ngữ \"Trung quân ái quốc\": trung thành, yêu nước.",
+      "questionId": "k4_c2_dt_286"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tự lực ____ sinh.\"",
+      "blankAnswer": "cánh",
+      "answer": "cánh",
+      "explanation": "Thành ngữ \"Tự lực cánh sinh\": tự mình cố gắng vươn lên.",
+      "questionId": "k4_c2_dt_287"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Công thành ____ toại.\"",
+      "blankAnswer": "danh",
+      "answer": "danh",
+      "explanation": "Thành ngữ \"Công thành danh toại\".",
+      "questionId": "k4_c2_dt_288"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Danh bất hư ____.\"",
+      "blankAnswer": "truyền",
+      "answer": "truyền",
+      "explanation": "Thành ngữ \"Danh bất hư truyền\": tiếng tăm đúng với thực tế.",
+      "questionId": "k4_c2_dt_289"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Danh chính ngôn thuận\" dùng để chỉ điều gì?",
+      "options": {
+        "A": "Nói năng nhỏ nhẹ",
+        "B": "Có địa vị, lý do chính đáng để hành động",
+        "C": "Học giỏi môn Ngữ văn",
+        "D": "Giữ bí mật"
+      },
+      "answer": "B",
+      "explanation": "\"Danh chính ngôn thuận\" chỉ việc làm có lý do chính đáng, hợp lẽ.",
+      "questionId": "k4_c2_tn_963"
     }
   ]
 }

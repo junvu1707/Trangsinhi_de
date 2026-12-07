@@ -2,11 +2,11 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 2100,
+  "totalQuestions": 2110,
   "typeDistribution": {
-    "TN": 1284,
-    "DT": 392,
+    "TN": 1286,
     "CHON": 143,
+    "DT": 400,
     "SX": 138,
     "NOI": 143
   },
@@ -22726,11 +22726,11 @@
       "answer": "Mẹ em đang nấu cơm.",
       "explanation": "Câu đúng là: “Mẹ em đang nấu cơm.”",
       "elements": [
-        "Mẹ",
-        "em",
-        "đang",
         "nấu",
-        "cơm."
+        "em",
+        "cơm.",
+        "đang",
+        "Mẹ"
       ],
       "questionId": "k2_c1_sx_0104"
     },
@@ -22893,9 +22893,9 @@
       "answer": "Nam nhanh nhẹn.",
       "explanation": "Câu đúng là: “Nam nhanh nhẹn.”",
       "elements": [
-        "Nam",
         "nhanh",
-        "nhẹn."
+        "nhẹn.",
+        "Nam"
       ],
       "questionId": "k2_c1_sx_0105"
     },
@@ -28389,10 +28389,10 @@
       "answer": "Vườn hoa thơm ngát.",
       "explanation": "Câu đúng là: “Vườn hoa thơm ngát.”",
       "elements": [
-        "Vườn",
-        "hoa",
+        "ngát.",
         "thơm",
-        "ngát."
+        "Vườn",
+        "hoa"
       ],
       "questionId": "k2_c1_sx_0125"
     },
@@ -36356,6 +36356,126 @@
       ],
       "answer": "Sáng mùng 5 tháng 9, chúng em mặc đồng phục tinh tươm dự lễ khai giảng năm học mới.",
       "explanation": "Câu đúng là: “Sáng mùng 5 tháng 9, chúng em mặc đồng phục tinh tươm dự lễ khai giảng năm học mới.”"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Kiến tha lâu cũng đầy ____.\"",
+      "blankAnswer": "tổ",
+      "answer": "tổ",
+      "explanation": "Câu tục ngữ \"Kiến tha lâu cũng đầy tổ\".",
+      "questionId": "k2_c1_dt_0393"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Thuận buồm ____ gió.\"",
+      "blankAnswer": "xuôi",
+      "answer": "xuôi",
+      "explanation": "Thành ngữ \"Thuận buồm xuôi gió\".",
+      "questionId": "k2_c1_dt_0394"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Kề vai ____ cánh.\"",
+      "blankAnswer": "sát",
+      "answer": "sát",
+      "explanation": "Thành ngữ \"Kề vai sát cánh\".",
+      "questionId": "k2_c1_dt_0395"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chung lưng đấu ____.\"",
+      "blankAnswer": "cật",
+      "answer": "cật",
+      "explanation": "Thành ngữ \"Chung lưng đấu cật\".",
+      "questionId": "k2_c1_dt_0396"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chân cứng đá ____.\"",
+      "blankAnswer": "mềm",
+      "answer": "mềm",
+      "explanation": "Thành ngữ \"Chân cứng đá mềm\".",
+      "questionId": "k2_c1_dt_0397"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Lên thác xuống ____.\"",
+      "blankAnswer": "ghềnh",
+      "answer": "ghềnh",
+      "explanation": "Thành ngữ \"Lên thác xuống ghềnh\".",
+      "questionId": "k2_c1_dt_0398"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Cây có cội, nước có ____.\"",
+      "blankAnswer": "nguồn",
+      "answer": "nguồn",
+      "explanation": "Câu tục ngữ \"Cây có cội, nước có nguồn\".",
+      "questionId": "k2_c1_dt_0399"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Nhà sạch thì mát, bát sạch ____ cơm.\"",
+      "blankAnswer": "ngon",
+      "answer": "ngon",
+      "explanation": "Câu tục ngữ \"Nhà sạch thì mát, bát sạch ngon cơm\".",
+      "questionId": "k2_c1_dt_0400"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "question": "Chọn từ thích hợp điền vào câu tục ngữ: \"Một chữ cũng là thầy, _____ chữ cũng là thầy.\"",
+      "options": {
+        "A": "hai",
+        "B": "ba",
+        "C": "nửa",
+        "D": "trăm"
+      },
+      "answer": "C",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Một chữ cũng là thầy, nửa chữ cũng là thầy\".",
+      "questionId": "k2_c1_tn_1285"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "question": "Chọn từ thích hợp điền vào câu tục ngữ: \"Cái nết đánh chết cái _____.\"",
+      "options": {
+        "A": "đẹp",
+        "B": "xấu",
+        "C": "giàu",
+        "D": "sang"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Cái nết đánh chết cái đẹp\".",
+      "questionId": "k2_c1_tn_1286"
     }
   ]
 }

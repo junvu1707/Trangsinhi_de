@@ -4,12 +4,12 @@
   "level": "CAP_1_VONG_LOAI",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1805,
+  "totalQuestions": 1814,
   "typeDistribution": {
-    "TN": 1171,
+    "TN": 1164,
     "SX": 124,
     "NOI": 134,
-    "DT": 293,
+    "DT": 309,
     "CHON": 83
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
@@ -28776,16 +28776,16 @@
       "questionId": "k4_c1_sx_0124",
       "question": "Hãy sắp xếp các tiếng/từ sau thành một câu văn có hình ảnh so sánh hoàn chỉnh:",
       "elements": [
-        "Cuốn",
-        "sách",
-        "giống",
-        "như",
         "người",
-        "bạn",
-        "thân",
-        "thiết",
+        "Cuốn",
         "của",
-        "em."
+        "giống",
+        "thân",
+        "em.",
+        "thiết",
+        "bạn",
+        "sách",
+        "như"
       ],
       "answer": "Cuốn sách giống như người bạn thân thiết của em.",
       "explanation": "Câu văn hoàn chỉnh là: 'Cuốn sách giống như người bạn thân thiết của em.'"
@@ -29236,7 +29236,6 @@
       "answer": "như",
       "explanation": "Thành ngữ đúng là \"Vui như Tết\"."
     },
-
     {
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_4",
@@ -30518,6 +30517,116 @@
       },
       "answer": "B",
       "explanation": "“Dõi theo” chỉ hoạt động nhìn theo chăm chú nên là động từ, không phải tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Cần kiệm liêm ____.\"",
+      "blankAnswer": "chính",
+      "answer": "chính",
+      "explanation": "Thành ngữ \"Cần kiệm liêm chính\" nêu bốn đức tính tốt đẹp.",
+      "questionId": "k4_c1_dt_0509"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Tiên học lễ, ____ học văn.\"",
+      "blankAnswer": "hậu",
+      "answer": "hậu",
+      "explanation": "Câu tục ngữ \"Tiên học lễ, hậu học văn\" đề cao đạo đức trước tri thức.",
+      "questionId": "k4_c1_dt_0510"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Kính ____ đắc thọ.\"",
+      "blankAnswer": "lão",
+      "answer": "lão",
+      "explanation": "Thành ngữ \"Kính lão đắc thọ\": kính trọng người già.",
+      "questionId": "k4_c1_dt_0511"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tôn sư ____ đạo.\"",
+      "blankAnswer": "trọng",
+      "answer": "trọng",
+      "explanation": "Thành ngữ \"Tôn sư trọng đạo\": kính trọng thầy cô và đạo lý.",
+      "questionId": "k4_c1_dt_0512"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Nhất tự vi sư, bán tự vi ____.\"",
+      "blankAnswer": "sư",
+      "answer": "sư",
+      "explanation": "Câu tục ngữ \"Nhất tự vi sư, bán tự vi sư\": một chữ cũng là thầy, nửa chữ cũng là thầy.",
+      "questionId": "k4_c1_dt_0513"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tài cao ____ cả.\"",
+      "blankAnswer": "chí",
+      "answer": "chí",
+      "explanation": "Thành ngữ \"Tài cao chí cả\" chỉ người có tài năng và hoài bão lớn.",
+      "questionId": "k4_c1_dt_0514"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Học ____ tài cao.\"",
+      "blankAnswer": "rộng",
+      "answer": "rộng",
+      "explanation": "Thành ngữ \"Học rộng tài cao\".",
+      "questionId": "k4_c1_dt_0515"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Trọng nghĩa ____ tài.\"",
+      "blankAnswer": "khinh",
+      "answer": "khinh",
+      "explanation": "Thành ngữ \"Trọng nghĩa khinh tài\": coi trọng tình nghĩa hơn tiền bạc.",
+      "questionId": "k4_c1_dt_0516"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Trung quân ái ____.\"",
+      "blankAnswer": "quốc",
+      "answer": "quốc",
+      "explanation": "Thành ngữ \"Trung quân ái quốc\": trung thành, yêu nước.",
+      "questionId": "k4_c1_dt_0517"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tự lực ____ sinh.\"",
+      "blankAnswer": "cánh",
+      "answer": "cánh",
+      "explanation": "Thành ngữ \"Tự lực cánh sinh\": tự mình cố gắng vươn lên.",
+      "questionId": "k4_c1_dt_0518"
     }
   ],
   "reviewReport": {

@@ -4,12 +4,13 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1000,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 754,
+  "totalQuestions": 795,
   "typeDistribution": {
-    "TN": 626,
-    "DT": 64,
-    "SX": 32,
-    "NOI": 32
+    "TN": 625,
+    "DT": 86,
+    "SX": 44,
+    "NOI": 38,
+    "CHON": 2
   },
   "knowledgeSource": "Nội dung nhập trực tiếp",
   "sampleExamReport": {
@@ -8669,10 +8670,10 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau để tạo thành câu hoàn chỉnh:",
       "elements": [
+        "được gọt nhọn.",
         "Chiếc bút chì",
         "có thân bằng gỗ",
-        "và ruột đen",
-        "được gọt nhọn."
+        "và ruột đen"
       ],
       "answer": "Chiếc bút chì có thân bằng gỗ và ruột đen được gọt nhọn.",
       "explanation": "Sắp xếp câu miêu tả tự nhiên, hoàn chỉnh: 'Chiếc bút chì có thân bằng gỗ và ruột đen được gọt nhọn.'",
@@ -11653,10 +11654,10 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ ngữ sau thành câu nói về niềm tự hào khăn quàng đỏ:",
       "elements": [
-        "Khăn quàng đỏ",
         "thắm tươi",
-        "trên vai",
-        "người đội viên."
+        "Khăn quàng đỏ",
+        "người đội viên.",
+        "trên vai"
       ],
       "answer": "Khăn quàng đỏ thắm tươi trên vai người đội viên.",
       "explanation": "Sắp xếp chuẩn: 'Khăn quàng đỏ thắm tươi trên vai người đội viên.'",
@@ -11766,9 +11767,9 @@
       "question": "Hãy sắp xếp các từ/cụm từ sau để tạo thành câu hoàn chỉnh:",
       "elements": [
         "Con đường học vấn",
-        "chắp cánh",
+        "ước mơ của em.",
         "cho những",
-        "ước mơ của em."
+        "chắp cánh"
       ],
       "answer": "Con đường học vấn chắp cánh cho những ước mơ của em.",
       "explanation": "Sắp xếp hoàn chỉnh, hợp nghĩa: 'Con đường học vấn chắp cánh cho những ước mơ của em.'",
@@ -12088,6 +12089,772 @@
       "grade": "KHOI_3",
       "level": "CAP_3_VONG_HUONG",
       "questionId": "k3_c3_noi_1801"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "đã",
+        "ra",
+        "rộn",
+        "trống",
+        "báo",
+        "chơi",
+        "rã",
+        "Tiếng",
+        "giờ",
+        "đến.",
+        "trường",
+        "hiệu"
+      ],
+      "answer": "Tiếng trống trường rộn rã báo hiệu giờ ra chơi đã đến.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Tiếng trống trường rộn rã báo hiệu giờ ra chơi đã đến.\"",
+      "questionId": "k3_c3_sx_1788"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "rặng",
+        "rào",
+        "trong",
+        "gió",
+        "hè.",
+        "Những",
+        "làn",
+        "xanh",
+        "tre",
+        "trưa",
+        "buổi",
+        "mát",
+        "rì"
+      ],
+      "answer": "Những rặng tre xanh rì rào trong làn gió mát buổi trưa hè.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Những rặng tre xanh rì rào trong làn gió mát buổi trưa hè.\"",
+      "questionId": "k3_c3_sx_1789"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "Em",
+        "quanh",
+        "và",
+        "xanh",
+        "trồng",
+        "thêm",
+        "trường.",
+        "nhiều",
+        "các",
+        "cùng",
+        "cây",
+        "bạn",
+        "nhau"
+      ],
+      "answer": "Em và các bạn cùng nhau trồng thêm nhiều cây xanh quanh trường.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Em và các bạn cùng nhau trồng thêm nhiều cây xanh quanh trường.\"",
+      "questionId": "k3_c3_sx_1790"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "Hoàng",
+        "của",
+        "Việt",
+        "thiêng",
+        "Quần",
+        "phần",
+        "là",
+        "thổ",
+        "lãnh",
+        "Nam.",
+        "đảo",
+        "Sa",
+        "liêng"
+      ],
+      "answer": "Quần đảo Hoàng Sa là phần lãnh thổ thiêng liêng của Việt Nam.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Quần đảo Hoàng Sa là phần lãnh thổ thiêng liêng của Việt Nam.\"",
+      "questionId": "k3_c3_sx_1791"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "Cô",
+        "dẫn",
+        "cần",
+        "hướng",
+        "từng",
+        "giải",
+        "ân",
+        "bài",
+        "giáo",
+        "chúng",
+        "khó.",
+        "em",
+        "toán"
+      ],
+      "answer": "Cô giáo ân cần hướng dẫn chúng em giải từng bài toán khó.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Cô giáo ân cần hướng dẫn chúng em giải từng bài toán khó.\"",
+      "questionId": "k3_c3_sx_1792"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các tiếng để tạo thành câu hoàn chỉnh:",
+      "elements": [
+        "qua",
+        "đồng",
+        "Dòng",
+        "lúa.",
+        "uốn",
+        "hương",
+        "những",
+        "sông",
+        "hiền",
+        "hòa",
+        "lượn",
+        "cánh",
+        "quê"
+      ],
+      "answer": "Dòng sông quê hương hiền hòa uốn lượn qua những cánh đồng lúa.",
+      "explanation": "Sắp xếp các tiếng theo đúng trật tự tạo thành câu: \"Dòng sông quê hương hiền hòa uốn lượn qua những cánh đồng lúa.\"",
+      "questionId": "k3_c3_sx_1793"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "ứ",
+        "k",
+        "t",
+        "n",
+        "h",
+        "c",
+        "i",
+        "ế"
+      ],
+      "answer": "kiến thức",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"kiến thức\".",
+      "questionId": "k3_c3_sx_1794"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "n",
+        "r",
+        "t",
+        "ố",
+        "g",
+        "u",
+        "ề",
+        "y",
+        "n",
+        "h",
+        "t"
+      ],
+      "answer": "truyền thống",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"truyền thống\".",
+      "questionId": "k3_c3_sx_1795"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "n",
+        "o",
+        "ể",
+        "b",
+        "đ",
+        "ả",
+        "i"
+      ],
+      "answer": "biển đảo",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"biển đảo\".",
+      "questionId": "k3_c3_sx_1796"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "g",
+        "x",
+        "â",
+        "ự",
+        "d",
+        "n",
+        "y"
+      ],
+      "answer": "xây dựng",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"xây dựng\".",
+      "questionId": "k3_c3_sx_1797"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "g",
+        "à",
+        "ữ",
+        "v",
+        "v",
+        "n",
+        "g",
+        "n"
+      ],
+      "answer": "vững vàng",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"vững vàng\".",
+      "questionId": "k3_c3_sx_1798"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "question": "Hãy sắp xếp các chữ cái sau để tạo thành từ hoàn chỉnh:",
+      "elements": [
+        "h",
+        "t",
+        "ự",
+        "à",
+        "o"
+      ],
+      "answer": "tự hào",
+      "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"tự hào\".",
+      "questionId": "k3_c3_sx_1799"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối các từ ở Cột A với từ có nghĩa trái ngược ở Cột B:",
+      "columnA": {
+        "1": "dễ dàng",
+        "2": "tích cực",
+        "3": "hào phóng",
+        "4": "ngăn nắp"
+      },
+      "columnB": {
+        "A": "keo kiệt",
+        "B": "lộn xộn",
+        "C": "khó khăn",
+        "D": "tiêu cực"
+      },
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "dễ dàng >< khó khăn; tích cực >< tiêu cực; hào phóng >< keo kiệt; ngăn nắp >< lộn xộn.",
+      "questionId": "k3_c3_noi_1802"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối các từ ở Cột A với từ có nghĩa trái ngược ở Cột B:",
+      "columnA": {
+        "1": "an toàn",
+        "2": "minh bạch",
+        "3": "thuận lợi",
+        "4": "cố định"
+      },
+      "columnB": {
+        "A": "trở ngại",
+        "B": "di động",
+        "C": "nguy hiểm",
+        "D": "mập mờ"
+      },
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "an toàn >< nguy hiểm; minh bạch >< mập mờ; thuận lợi >< trở ngại; cố định >< di động.",
+      "questionId": "k3_c3_noi_1803"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối các từ ở Cột A với từ có nghĩa trái ngược ở Cột B:",
+      "columnA": {
+        "1": "trung thực",
+        "2": "khoan dung",
+        "3": "tự tin",
+        "4": "lạc quan"
+      },
+      "columnB": {
+        "A": "bi quan",
+        "B": "ích kỷ",
+        "C": "dối trá",
+        "D": "tự ti"
+      },
+      "answer": {
+        "1": "C",
+        "2": "B",
+        "3": "D",
+        "4": "A"
+      },
+      "explanation": "trung thực >< dối trá; khoan dung >< ích kỷ; tự tin >< tự ti; lạc quan >< bi quan.",
+      "questionId": "k3_c3_noi_1804"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối từ Hán – Việt ở Cột A với nghĩa thuần Việt tương ứng ở Cột B:",
+      "columnA": {
+        "1": "thảo",
+        "2": "tử",
+        "3": "niên",
+        "4": "nguyệt"
+      },
+      "columnB": {
+        "A": "năm",
+        "B": "tháng / trăng",
+        "C": "cỏ",
+        "D": "con"
+      },
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "thảo (cỏ), tử (con), niên (năm), nguyệt (tháng / trăng).",
+      "questionId": "k3_c3_noi_1805"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối từ địa phương ở Cột A với từ toàn dân có nghĩa giống nhau ở Cột B:",
+      "columnA": {
+        "1": "bông",
+        "2": "mắc cỡ",
+        "3": "kiếng",
+        "4": "tô"
+      },
+      "columnB": {
+        "A": "xấu hổ",
+        "B": "bát lớn",
+        "C": "hoa",
+        "D": "kính"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "D",
+        "4": "B"
+      },
+      "explanation": "bông = hoa; mắc cỡ = xấu hổ; kiếng = kính; tô = bát lớn.",
+      "questionId": "k3_c3_noi_1806"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "question": "Nối các từ ở Cột A với từ có nghĩa giống nhau ở Cột B:",
+      "columnA": {
+        "1": "nhân hậu",
+        "2": "lễ độ",
+        "3": "tinh anh",
+        "4": "yên ả"
+      },
+      "columnB": {
+        "A": "êm đềm",
+        "B": "hiền từ",
+        "C": "nhanh nhạy",
+        "D": "lịch sự"
+      },
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "nhân hậu = hiền từ; lễ độ = lịch sự; tinh anh = nhanh nhạy; yên ả = êm đềm.",
+      "questionId": "k3_c3_noi_1807"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào trái nghĩa với từ \"tích cực\"?",
+      "options": {
+        "A": "nhiệt tình",
+        "B": "hăng hái",
+        "C": "tiêu cực",
+        "D": "năng nổ"
+      },
+      "answer": "C",
+      "explanation": "\"Tích cực\" trái nghĩa với \"tiêu cực\".",
+      "questionId": "k3_c3_tn_1794"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào trái nghĩa với từ \"hào phóng\"?",
+      "options": {
+        "A": "rộng rãi",
+        "B": "keo kiệt",
+        "C": "cởi mở",
+        "D": "nhân ái"
+      },
+      "answer": "B",
+      "explanation": "\"Hào phóng\" trái nghĩa với \"keo kiệt\".",
+      "questionId": "k3_c3_tn_1795"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào trái nghĩa với từ \"lạc quan\"?",
+      "options": {
+        "A": "vui tươi",
+        "B": "yêu đời",
+        "C": "phấn khởi",
+        "D": "bi quan"
+      },
+      "answer": "D",
+      "explanation": "\"Lạc quan\" trái nghĩa với \"bi quan\".",
+      "questionId": "k3_c3_tn_1796"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Yếu tố Hán – Việt \"phong\" trong \"phong ba\" có nghĩa là gì?",
+      "options": {
+        "A": "mưa",
+        "B": "gió",
+        "C": "mây",
+        "D": "sấm"
+      },
+      "answer": "B",
+      "explanation": "\"Phong\" có nghĩa là \"gió\".",
+      "questionId": "k3_c3_tn_1797"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ nào đồng nghĩa với từ \"nhân hậu\"?",
+      "options": {
+        "A": "hiền từ",
+        "B": "hung dữ",
+        "C": "cộc cằn",
+        "D": "lạnh lùng"
+      },
+      "answer": "A",
+      "explanation": "\"Nhân hậu\" đồng nghĩa với \"hiền từ\".",
+      "questionId": "k3_c3_tn_1798"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Từ địa phương \"mắc cỡ\" tương ứng với từ toàn dân nào sau đây?",
+      "options": {
+        "A": "tự tin",
+        "B": "vui sướng",
+        "C": "xấu hổ",
+        "D": "tức giận"
+      },
+      "answer": "C",
+      "explanation": "\"Mắc cỡ\" có nghĩa là \"xấu hổ / e thẹn\".",
+      "questionId": "k3_c3_tn_1799"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "question": "Xếp các cặp từ sau vào hai nhóm thích hợp:",
+      "words": [
+        "tích cực – tiêu cực",
+        "nhân hậu – hiền từ",
+        "hào phóng – keo kiệt",
+        "lễ độ – lịch sự",
+        "lạc quan – bi quan",
+        "yên ả – êm đềm"
+      ],
+      "groups": {
+        "G1": "Cặp từ có nghĩa giống nhau",
+        "G2": "Cặp từ có nghĩa trái ngược nhau"
+      },
+      "answer": {
+        "G1": [
+          "nhân hậu – hiền từ",
+          "lễ độ – lịch sự",
+          "yên ả – êm đềm"
+        ],
+        "G2": [
+          "tích cực – tiêu cực",
+          "hào phóng – keo kiệt",
+          "lạc quan – bi quan"
+        ]
+      },
+      "explanation": "Nhóm G1 gồm các cặp từ đồng nghĩa; nhóm G2 gồm các cặp từ trái nghĩa.",
+      "questionId": "k3_c3_chon_0001"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "question": "Xếp các từ sau vào hai nhóm thích hợp:",
+      "words": [
+        "hoa",
+        "bông",
+        "xấu hổ",
+        "mắc cỡ",
+        "kính",
+        "kiếng"
+      ],
+      "groups": {
+        "G1": "Từ địa phương",
+        "G2": "Từ toàn dân tương ứng"
+      },
+      "answer": {
+        "G1": [
+          "bông",
+          "mắc cỡ",
+          "kiếng"
+        ],
+        "G2": [
+          "hoa",
+          "xấu hổ",
+          "kính"
+        ]
+      },
+      "explanation": "bông/hoa, mắc cỡ/xấu hổ, kiếng/kính là các cặp từ địa phương – toàn dân.",
+      "questionId": "k3_c3_chon_0002"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Cày sâu cuốc ____.\"",
+      "blankAnswer": "bẫm",
+      "answer": "bẫm",
+      "explanation": "Thành ngữ \"Cày sâu cuốc bẫm\" chỉ sự chăm chỉ làm ruộng.",
+      "questionId": "k3_c3_dt_1776"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Ăn kỹ no lâu, cày ____ tốt lúa.\"",
+      "blankAnswer": "sâu",
+      "answer": "sâu",
+      "explanation": "Câu tục ngữ \"Ăn kỹ no lâu, cày sâu tốt lúa\".",
+      "questionId": "k3_c3_dt_1777"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Nắng tốt dưa, mưa tốt ____.\"",
+      "blankAnswer": "lúa",
+      "answer": "lúa",
+      "explanation": "Câu tục ngữ \"Nắng tốt dưa, mưa tốt lúa\".",
+      "questionId": "k3_c3_dt_1778"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Khoai đất lạ, ____ đất quen.\"",
+      "blankAnswer": "mạ",
+      "answer": "mạ",
+      "explanation": "Câu tục ngữ \"Khoai đất lạ, mạ đất quen\".",
+      "questionId": "k3_c3_dt_1779"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Mau sao thì nắng, ____ sao thì mưa.\"",
+      "blankAnswer": "vắng",
+      "answer": "vắng",
+      "explanation": "Câu tục ngữ \"Mau sao thì nắng, vắng sao thì mưa\".",
+      "questionId": "k3_c3_dt_1780"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Chớp đông nhay nháy, gà ____ thì mưa.\"",
+      "blankAnswer": "gáy",
+      "answer": "gáy",
+      "explanation": "Câu tục ngữ \"Chớp đông nhay nháy, gà gáy thì mưa\".",
+      "questionId": "k3_c3_dt_1781"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Quạ tắm thì ráo, ____ tắm thì mưa.\"",
+      "blankAnswer": "sáo",
+      "answer": "sáo",
+      "explanation": "Câu tục ngữ \"Quạ tắm thì ráo, sáo tắm thì mưa\".",
+      "questionId": "k3_c3_dt_1782"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Trăng quầng thì hạn, trăng ____ thì mưa.\"",
+      "blankAnswer": "tán",
+      "answer": "tán",
+      "explanation": "Câu tục ngữ \"Trăng quầng thì hạn, trăng tán thì mưa\".",
+      "questionId": "k3_c3_dt_1783"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Tháng bảy kiến đàn, đại ____ hồng thủy.\"",
+      "blankAnswer": "ngàn",
+      "answer": "ngàn",
+      "explanation": "Câu tục ngữ \"Tháng bảy kiến đàn, đại ngàn hồng thủy\".",
+      "questionId": "k3_c3_dt_1784"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Mưa dầm ____ lâu.\"",
+      "blankAnswer": "thấm",
+      "answer": "thấm",
+      "explanation": "Câu tục ngữ \"Mưa dầm thấm lâu\".",
+      "questionId": "k3_c3_dt_1785"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Vàng thật không sợ ____.\"",
+      "blankAnswer": "lửa",
+      "answer": "lửa",
+      "explanation": "Câu tục ngữ \"Vàng thật không sợ lửa\".",
+      "questionId": "k3_c3_dt_1786"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Thắng không kiêu, bại không ____.\"",
+      "blankAnswer": "nản",
+      "answer": "nản",
+      "explanation": "Câu tục ngữ \"Thắng không kiêu, bại không nản\".",
+      "questionId": "k3_c3_dt_1787"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Một điều nhịn, chín điều ____.\"",
+      "blankAnswer": "lành",
+      "answer": "lành",
+      "explanation": "Câu tục ngữ \"Một điều nhịn, chín điều lành\".",
+      "questionId": "k3_c3_dt_1788"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Chọn từ thích hợp điền vào câu tục ngữ: \"Đêm tháng năm chưa nằm đã sáng, ngày tháng mười chưa _____ đã tối.\"",
+      "options": {
+        "A": "cười",
+        "B": "ăn",
+        "C": "chơi",
+        "D": "nghỉ"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ đầy đủ là: \"ngày tháng mười chưa cười đã tối\".",
+      "questionId": "k3_c3_tn_1800"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Thành ngữ \"Ếch ngồi đáy giếng\" khuyên chúng ta điều gì?",
+      "options": {
+        "A": "Phải biết tiết kiệm nước",
+        "B": "Không nên kiêu ngạo, hiểu biết hạn hẹp",
+        "C": "Nên sống gần gũi thiên nhiên",
+        "D": "Phải biết bơi lội giỏi"
+      },
+      "answer": "B",
+      "explanation": "\"Ếch ngồi đáy giếng\" phê phán người có tầm nhìn hạn hẹp nhưng lại chủ quan, kiêu ngạo.",
+      "questionId": "k3_c3_tn_1801"
     }
   ],
   "reviewReport": {

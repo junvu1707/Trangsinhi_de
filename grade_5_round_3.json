@@ -4,12 +4,12 @@
   "level": "CAP_3_VONG_PHUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 795,
+  "totalQuestions": 805,
   "typeDistribution": {
     "NOI": 75,
     "CHON": 16,
-    "TN": 569,
-    "DT": 103,
+    "TN": 570,
+    "DT": 112,
     "SX": 32
   },
   "typeDistributionPercent": {
@@ -12170,11 +12170,11 @@
       "questionId": "k5_c3_sx_0722",
       "question": "Hãy sắp xếp các từ/Từ sau để tạo thành câu hoàn chỉnh:",
       "elements": [
-        "Lá",
-        "lành",
-        "đùm",
         "lá",
-        "rách."
+        "Lá",
+        "rách.",
+        "đùm",
+        "lành"
       ],
       "answer": "Lá lành đùm lá rách.",
       "explanation": "Truyền thống tương thân tương ái của dân tộc ta."
@@ -12243,11 +12243,11 @@
       "questionId": "k5_c3_sx_0726",
       "question": "Hãy sắp xếp các từ/Từ sau để tạo thành câu hoàn chỉnh:",
       "elements": [
-        "Bảo vệ",
+        "chung của",
+        "tất cả mọi người.",
         "môi trường",
         "là trách nhiệm",
-        "chung của",
-        "tất cả mọi người."
+        "Bảo vệ"
       ],
       "answer": "Bảo vệ môi trường là trách nhiệm chung của tất cả mọi người.",
       "explanation": "Sắp xếp các từ ngữ thành câu hoàn chỉnh đúng ngữ pháp."
@@ -12472,8 +12472,8 @@
       "question": "Sắp xếp các bộ phận sau thành câu hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
         "Ở trường,",
-        "các bạn",
         "học sinh",
+        "các bạn",
         "luôn giúp đỡ bạn bè."
       ],
       "answer": "Ở trường, các bạn học sinh luôn giúp đỡ bạn bè.",
@@ -12502,11 +12502,11 @@
       "questionId": "k5_c3_sx_0748",
       "question": "Sắp xếp các bộ phận sau thành câu hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Chúng em",
-        "cùng nhau",
-        "giữ gìn vệ sinh",
         "để bảo vệ",
-        "môi trường."
+        "giữ gìn vệ sinh",
+        "Chúng em",
+        "môi trường.",
+        "cùng nhau"
       ],
       "answer": "Chúng em cùng nhau giữ gìn vệ sinh để bảo vệ môi trường.",
       "explanation": "Câu hoàn chỉnh: “Chúng em cùng nhau giữ gìn vệ sinh để bảo vệ môi trường.”"
@@ -13341,6 +13341,121 @@
       },
       "answer": "C",
       "explanation": "Cụm từ trả lời câu hỏi “Vì sao?” nên là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ Hán – Việt:\n\"Ôn cố ____ tân.\"",
+      "blankAnswer": "tri",
+      "answer": "tri",
+      "explanation": "Thành ngữ \"Ôn cố tri tân\": ôn lại kiến thức cũ để hiểu biết thêm điều mới.",
+      "questionId": "k5_c3_dt_0714"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tiên trách kỷ, hậu trách ____.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Tiên trách kỷ, hậu trách nhân\": trước hết tự xét lỗi mình, sau mới trách người khác.",
+      "questionId": "k5_c3_dt_0715"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thiên thời địa lợi ____ hòa.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Thiên thời địa lợi nhân hòa\": hội tụ đủ yếu tố thuận lợi.",
+      "questionId": "k5_c3_dt_0716"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thuần phong ____ tục.\"",
+      "blankAnswer": "mỹ",
+      "answer": "mỹ",
+      "explanation": "Thành ngữ \"Thuần phong mỹ tục\": những phong tục, tập quán tốt đẹp.",
+      "questionId": "k5_c3_dt_0717"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Nhân vô ____ toàn.\"",
+      "blankAnswer": "thập",
+      "answer": "thập",
+      "explanation": "Thành ngữ \"Nhân vô thập toàn\": không ai hoàn hảo tuyệt đối.",
+      "questionId": "k5_c3_dt_0718"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bất khả ____ phạm.\"",
+      "blankAnswer": "xâm",
+      "answer": "xâm",
+      "explanation": "Thành ngữ \"Bất khả xâm phạm\": thiêng liêng, không thể bị xâm lấn.",
+      "questionId": "k5_c3_dt_0719"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Phú quý sinh ____ nghĩa.\"",
+      "blankAnswer": "lễ",
+      "answer": "lễ",
+      "explanation": "Câu tục ngữ \"Phú quý sinh lễ nghĩa\".",
+      "questionId": "k5_c3_dt_0720"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bĩ cực ____ lai.\"",
+      "blankAnswer": "thái",
+      "answer": "thái",
+      "explanation": "Thành ngữ \"Bĩ cực thái lai\": hết lúc gian nan sẽ đến lúc thuận lợi.",
+      "questionId": "k5_c3_dt_0721"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Hổ phụ sinh hổ ____.\"",
+      "blankAnswer": "tử",
+      "answer": "tử",
+      "explanation": "Thành ngữ \"Hổ phụ sinh hổ tử\": cha tài giỏi sinh con cũng tài giỏi.",
+      "questionId": "k5_c3_dt_0722"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "question": "Câu tục ngữ \"Mưu cao chẳng bằng chí dày\" đề cao phẩm chất nào?",
+      "options": {
+        "A": "Sự kiên trì, bền chí",
+        "B": "Sự khôn ngoan nhất thời",
+        "C": "Sức mạnh thể chất",
+        "D": "Sự giàu sang"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ nhấn mạnh ý chí bền bỉ quan trọng hơn mưu mẹo.",
+      "questionId": "k5_c3_tn_0661"
     }
   ]
 }

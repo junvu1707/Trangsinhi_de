@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_1",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 1305,
+  "totalQuestions": 1320,
   "typeDistribution": {
     "TN": 814,
     "SX": 186,
     "NOI": 114,
     "CHON": 29,
-    "DT": 162
+    "DT": 177
   },
   "knowledgeSource": "Biên soạn và kiểm định theo phạm vi kiến thức do người dùng cung cấp",
   "questions": [
@@ -13619,10 +13619,10 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh.",
       "elements": [
+        "tranh.",
         "Bé",
-        "An",
         "vẽ",
-        "tranh."
+        "An"
       ],
       "answer": "Bé An vẽ tranh.",
       "explanation": "Sắp xếp các từ theo trật tự để tạo thành câu có nghĩa.",
@@ -13925,9 +13925,9 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh.",
       "elements": [
-        "Em",
         "đọc",
-        "sách."
+        "sách.",
+        "Em"
       ],
       "answer": "Em đọc sách.",
       "explanation": "Sắp xếp các từ theo trật tự để tạo thành câu có nghĩa.",
@@ -14021,9 +14021,9 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh.",
       "elements": [
-        "Em",
         "đánh",
-        "răng."
+        "răng.",
+        "Em"
       ],
       "answer": "Em đánh răng.",
       "explanation": "Sắp xếp các từ theo trật tự để tạo thành câu có nghĩa.",
@@ -14136,8 +14136,8 @@
       "type": "SX",
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh.",
       "elements": [
-        "Bạn",
         "Nam",
+        "Bạn",
         "tưới",
         "cây."
       ],
@@ -14257,8 +14257,8 @@
       "elements": [
         "Bạn",
         "Hoa",
-        "đọc",
-        "sách."
+        "sách.",
+        "đọc"
       ],
       "answer": "Bạn Hoa đọc sách.",
       "explanation": "Sắp xếp các từ theo trật tự để tạo thành câu có nghĩa.",
@@ -14545,9 +14545,9 @@
       "question": "Hãy sắp xếp các từ/cụm từ sau thành câu hoàn chỉnh.",
       "elements": [
         "Bạn",
-        "nhỏ",
+        "cơm.",
         "ăn",
-        "cơm."
+        "nhỏ"
       ],
       "answer": "Bạn nhỏ ăn cơm.",
       "explanation": "Sắp xếp các từ theo trật tự để tạo thành câu có nghĩa.",
@@ -23097,12 +23097,12 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ đồ vật.",
       "elements": [
-        "b",
         "ú",
-        "t",
-        "c",
         "h",
-        "ì"
+        "t",
+        "b",
+        "ì",
+        "c"
       ],
       "answer": "bút chì",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"bút chì\".",
@@ -23116,11 +23116,11 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ loại quả.",
       "elements": [
-        "q",
-        "u",
         "ả",
-        "n",
-        "a"
+        "u",
+        "a",
+        "q",
+        "n"
       ],
       "answer": "quả na",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"quả na\".",
@@ -23134,8 +23134,8 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ người thân.",
       "elements": [
-        "ô",
         "n",
+        "ô",
         "g",
         "b",
         "à"
@@ -23153,8 +23153,8 @@
       "question": "Sắp xếp các chữ cái sau thành từ chỉ loài hoa.",
       "elements": [
         "h",
-        "o",
         "a",
+        "o",
         "s",
         "e",
         "n"
@@ -23171,12 +23171,12 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ hoạt động.",
       "elements": [
-        "đ",
-        "ọ",
         "c",
+        "ọ",
+        "i",
+        "đ",
         "b",
-        "à",
-        "i"
+        "à"
       ],
       "answer": "đọc bài",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"đọc bài\".",
@@ -23190,11 +23190,11 @@
       "type": "SX",
       "question": "Sắp xếp các chữ cái sau thành từ chỉ con vật.",
       "elements": [
-        "c",
-        "o",
         "n",
+        "à",
         "g",
-        "à"
+        "c",
+        "o"
       ],
       "answer": "con gà",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"con gà\".",
@@ -23209,10 +23209,10 @@
       "question": "Sắp xếp các chữ cái sau thành từ chỉ đồ dùng học tập.",
       "elements": [
         "v",
-        "ở",
-        "ô",
+        "i",
         "l",
-        "i"
+        "ở",
+        "ô"
       ],
       "answer": "vở ô li",
       "explanation": "Ghép các chữ cái theo đúng trật tự được từ \"vở ô li\".",
@@ -23354,6 +23354,186 @@
       "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, dãy \"v, x, y\" được sắp xếp đúng.",
       "questionId": "k1_c1_tn_0966",
       "id": 1480
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Có ____ thì nên.\"",
+      "blankAnswer": "chí",
+      "answer": "chí",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Có chí thì nên\".",
+      "questionId": "k1_c1_dt_0186",
+      "id": 1481
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Ở ____ gặp lành.\"",
+      "blankAnswer": "hiền",
+      "answer": "hiền",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Ở hiền gặp lành\".",
+      "questionId": "k1_c1_dt_0187",
+      "id": 1482
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Nhanh như ____.\"",
+      "blankAnswer": "sóc",
+      "answer": "sóc",
+      "explanation": "Thành ngữ \"Nhanh như sóc\" chỉ sự nhanh nhẹn.",
+      "questionId": "k1_c1_dt_0188",
+      "id": 1483
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chậm như ____.\"",
+      "blankAnswer": "rùa",
+      "answer": "rùa",
+      "explanation": "Thành ngữ \"Chậm như rùa\" chỉ sự chậm chạp.",
+      "questionId": "k1_c1_dt_0189",
+      "id": 1484
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Khỏe như ____.\"",
+      "blankAnswer": "voi",
+      "answer": "voi",
+      "explanation": "Thành ngữ \"Khỏe như voi\" chỉ sức khỏe tốt.",
+      "questionId": "k1_c1_dt_0190",
+      "id": 1485
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Nhát như ____ đế.\"",
+      "blankAnswer": "thỏ",
+      "answer": "thỏ",
+      "explanation": "Thành ngữ \"Nhát như thỏ đế\".",
+      "questionId": "k1_c1_dt_0191",
+      "id": 1486
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Đen như ____.\"",
+      "blankAnswer": "quạ",
+      "answer": "quạ",
+      "explanation": "Thành ngữ \"Đen như quạ\".",
+      "questionId": "k1_c1_dt_0192",
+      "id": 1487
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Trắng như ____ gà bóc.\"",
+      "blankAnswer": "trứng",
+      "answer": "trứng",
+      "explanation": "Thành ngữ \"Trắng như trứng gà bóc\".",
+      "questionId": "k1_c1_dt_0193",
+      "id": 1488
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Chị ngã em ____.\"",
+      "blankAnswer": "nâng",
+      "answer": "nâng",
+      "explanation": "Câu tục ngữ \"Chị ngã em nâng\" khuyên chị em yêu thương nhau.",
+      "questionId": "k1_c1_dt_0194",
+      "id": 1489
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Kính trên nhường ____.\"",
+      "blankAnswer": "dưới",
+      "answer": "dưới",
+      "explanation": "Thành ngữ \"Kính trên nhường dưới\" dạy lễ phép.",
+      "questionId": "k1_c1_dt_0195",
+      "id": 1490
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Kính thầy yêu ____.\"",
+      "blankAnswer": "bạn",
+      "answer": "bạn",
+      "explanation": "Thành ngữ \"Kính thầy yêu bạn\".",
+      "questionId": "k1_c1_dt_0196",
+      "id": 1491
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Uống nước nhớ ____.\"",
+      "blankAnswer": "nguồn",
+      "answer": "nguồn",
+      "explanation": "Câu tục ngữ \"Uống nước nhớ nguồn\" khuyên biết ơn.",
+      "questionId": "k1_c1_dt_0197",
+      "id": 1492
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Ăn quả nhớ kẻ ____ cây.\"",
+      "blankAnswer": "trồng",
+      "answer": "trồng",
+      "explanation": "Câu tục ngữ \"Ăn quả nhớ kẻ trồng cây\".",
+      "questionId": "k1_c1_dt_0198",
+      "id": 1493
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Lá lành đùm lá ____.\"",
+      "blankAnswer": "rách",
+      "answer": "rách",
+      "explanation": "Câu tục ngữ \"Lá lành đùm lá rách\" khuyên đùm bọc lẫn nhau.",
+      "questionId": "k1_c1_dt_0199",
+      "id": 1494
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_1",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Lá ____ về cội.\"",
+      "blankAnswer": "rụng",
+      "answer": "rụng",
+      "explanation": "Thành ngữ \"Lá rụng về cội\".",
+      "questionId": "k1_c1_dt_0200",
+      "id": 1495
     }
   ]
 }

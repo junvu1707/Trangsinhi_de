@@ -2,12 +2,12 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_3_VONG_HUONG",
-  "totalQuestions": 2353,
+  "totalQuestions": 2363,
   "typeDistribution": {
-    "TN": 1200,
-    "DT": 431,
-    "SX": 375,
+    "TN": 1202,
     "NOI": 194,
+    "DT": 439,
+    "SX": 375,
     "CHON": 153
   },
   "knowledgeSource": "Nội dung nhập trực tiếp",
@@ -22818,9 +22818,9 @@
       "questionId": "k2_c3_sx_0046",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 45):",
       "elements": [
+        "cây ở",
         "Bạn Minh",
         "tưới",
-        "cây ở",
         "sân trường."
       ],
       "answer": "Bạn Minh tưới cây ở sân trường.",
@@ -22930,10 +22930,10 @@
       "questionId": "k2_c3_sx_0053",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 52):",
       "elements": [
-        "Bạn Minh",
-        "hát vang",
         "bài ca",
-        "thiếu nhi."
+        "hát vang",
+        "thiếu nhi.",
+        "Bạn Minh"
       ],
       "answer": "Bạn Minh hát vang bài ca thiếu nhi.",
       "explanation": "Trật tự đúng tạo thành câu: “Bạn Minh hát vang bài ca thiếu nhi.”."
@@ -23138,9 +23138,9 @@
       "questionId": "k2_c3_sx_0066",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 65):",
       "elements": [
-        "Bạn Minh",
         "thu",
         "gom",
+        "Bạn Minh",
         "giấy vụn."
       ],
       "answer": "Bạn Minh thu gom giấy vụn.",
@@ -23284,8 +23284,8 @@
       "elements": [
         "Bạn Minh",
         "đưa",
-        "thư đến",
-        "từng nhà."
+        "từng nhà.",
+        "thư đến"
       ],
       "answer": "Bạn Minh đưa thư đến từng nhà.",
       "explanation": "Trật tự đúng tạo thành câu: “Bạn Minh đưa thư đến từng nhà.”."
@@ -23330,10 +23330,10 @@
       "questionId": "k2_c3_sx_0078",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 77):",
       "elements": [
-        "Bạn Minh",
-        "tập hát",
+        "biểu diễn.",
         "cho buổi",
-        "biểu diễn."
+        "Bạn Minh",
+        "tập hát"
       ],
       "answer": "Bạn Minh tập hát cho buổi biểu diễn.",
       "explanation": "Trật tự đúng tạo thành câu: “Bạn Minh tập hát cho buổi biểu diễn.”."
@@ -24131,9 +24131,9 @@
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 127):",
       "elements": [
         "Bác bảo vệ",
+        "trên sân.",
         "nhặt",
-        "rác",
-        "trên sân."
+        "rác"
       ],
       "answer": "Bác bảo vệ nhặt rác trên sân.",
       "explanation": "Trật tự đúng tạo thành câu: “Bác bảo vệ nhặt rác trên sân.”."
@@ -25714,9 +25714,9 @@
       "questionId": "k2_c3_sx_0227",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 226):",
       "elements": [
+        "nom",
         "Các chiến sĩ",
         "chăm",
-        "nom",
         "vật nuôi."
       ],
       "answer": "Các chiến sĩ chăm nom vật nuôi.",
@@ -25812,8 +25812,8 @@
       "elements": [
         "Các chiến sĩ",
         "sửa",
-        "lại chiếc",
-        "ghế gỗ."
+        "ghế gỗ.",
+        "lại chiếc"
       ],
       "answer": "Các chiến sĩ sửa lại chiếc ghế gỗ.",
       "explanation": "Trật tự đúng tạo thành câu: “Các chiến sĩ sửa lại chiếc ghế gỗ.”."
@@ -25922,10 +25922,10 @@
       "questionId": "k2_c3_sx_0240",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 239):",
       "elements": [
-        "Các chiến sĩ",
-        "chia sẻ",
+        "với em.",
         "đồ chơi",
-        "với em."
+        "chia sẻ",
+        "Các chiến sĩ"
       ],
       "answer": "Các chiến sĩ chia sẻ đồ chơi với em.",
       "explanation": "Trật tự đúng tạo thành câu: “Các chiến sĩ chia sẻ đồ chơi với em.”."
@@ -26002,10 +26002,10 @@
       "questionId": "k2_c3_sx_0245",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 244):",
       "elements": [
-        "Nhóm bạn thân",
-        "chăm",
         "sóc",
-        "vườn rau."
+        "chăm",
+        "vườn rau.",
+        "Nhóm bạn thân"
       ],
       "answer": "Nhóm bạn thân chăm sóc vườn rau.",
       "explanation": "Trật tự đúng tạo thành câu: “Nhóm bạn thân chăm sóc vườn rau.”."
@@ -26339,9 +26339,9 @@
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 265):",
       "elements": [
         "Nhóm bạn thân",
-        "thu",
+        "giấy vụn.",
         "gom",
-        "giấy vụn."
+        "thu"
       ],
       "answer": "Nhóm bạn thân thu gom giấy vụn.",
       "explanation": "Trật tự đúng tạo thành câu: “Nhóm bạn thân thu gom giấy vụn.”."
@@ -26498,10 +26498,10 @@
       "questionId": "k2_c3_sx_0276",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 275):",
       "elements": [
-        "Nhóm bạn thân",
         "chèo",
         "thuyền trên",
-        "dòng sông."
+        "dòng sông.",
+        "Nhóm bạn thân"
       ],
       "answer": "Nhóm bạn thân chèo thuyền trên dòng sông.",
       "explanation": "Trật tự đúng tạo thành câu: “Nhóm bạn thân chèo thuyền trên dòng sông.”."
@@ -26867,9 +26867,9 @@
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 298):",
       "elements": [
         "Lớp 2A",
-        "đi",
         "thăm",
-        "ông bà."
+        "ông bà.",
+        "đi"
       ],
       "answer": "Lớp 2A đi thăm ông bà.",
       "explanation": "Trật tự đúng tạo thành câu: “Lớp 2A đi thăm ông bà.”."
@@ -27170,10 +27170,10 @@
       "questionId": "k2_c3_sx_0318",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 317):",
       "elements": [
-        "Lớp 2A",
-        "tập hát",
         "cho buổi",
-        "biểu diễn."
+        "biểu diễn.",
+        "Lớp 2A",
+        "tập hát"
       ],
       "answer": "Lớp 2A tập hát cho buổi biểu diễn.",
       "explanation": "Trật tự đúng tạo thành câu: “Lớp 2A tập hát cho buổi biểu diễn.”."
@@ -27314,9 +27314,9 @@
       "questionId": "k2_c3_sx_0327",
       "question": "Sắp xếp các cụm từ sau thành câu hoàn chỉnh, đúng ngữ pháp (bài 326):",
       "elements": [
+        "dọn",
         "Thầy hiệu trưởng",
         "quét",
-        "dọn",
         "lớp học."
       ],
       "answer": "Thầy hiệu trưởng quét dọn lớp học.",
@@ -40417,6 +40417,126 @@
         ]
       },
       "explanation": "G1 (Câu kể): Hôm nay trời nắng đẹp., Cả lớp em cùng nhau trồng cây.; G2 (Câu hỏi): Vì sao lá bàng chuyển màu đỏ?, Cậu đã mượn được truyện chưa?; G3 (Câu cảm / khiến): Ôi, bức tranh đẹp quá!, Hãy giữ gìn vệ sinh chung nhé!."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Năng ____ chặt bị.\"",
+      "blankAnswer": "nhặt",
+      "answer": "nhặt",
+      "explanation": "Câu tục ngữ \"Năng nhặt chặt bị\".",
+      "questionId": "k2_c3_dt_0432"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Tích ____ thành đại.\"",
+      "blankAnswer": "tiểu",
+      "answer": "tiểu",
+      "explanation": "Thành ngữ \"Tích tiểu thành đại\".",
+      "questionId": "k2_c3_dt_0433"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Thuận buồm ____ gió.\"",
+      "blankAnswer": "xuôi",
+      "answer": "xuôi",
+      "explanation": "Thành ngữ \"Thuận buồm xuôi gió\".",
+      "questionId": "k2_c3_dt_0434"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Đồng tâm ____ lực.\"",
+      "blankAnswer": "hiệp",
+      "answer": "hiệp",
+      "explanation": "Thành ngữ \"Đồng tâm hiệp lực\".",
+      "questionId": "k2_c3_dt_0435"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Chung lưng đấu ____.\"",
+      "blankAnswer": "cật",
+      "answer": "cật",
+      "explanation": "Thành ngữ \"Chung lưng đấu cật\".",
+      "questionId": "k2_c3_dt_0436"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu thành ngữ:\n\"Lên thác xuống ____.\"",
+      "blankAnswer": "ghềnh",
+      "answer": "ghềnh",
+      "explanation": "Thành ngữ \"Lên thác xuống ghềnh\".",
+      "questionId": "k2_c3_dt_0437"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Cây có cội, nước có ____.\"",
+      "blankAnswer": "nguồn",
+      "answer": "nguồn",
+      "explanation": "Câu tục ngữ \"Cây có cội, nước có nguồn\".",
+      "questionId": "k2_c3_dt_0438"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Nhà sạch thì mát, bát sạch ____ cơm.\"",
+      "blankAnswer": "ngon",
+      "answer": "ngon",
+      "explanation": "Câu tục ngữ \"Nhà sạch thì mát, bát sạch ngon cơm\".",
+      "questionId": "k2_c3_dt_0439"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Chọn từ thích hợp điền vào câu thành ngữ: \"Học một biết _____.\"",
+      "options": {
+        "A": "hai",
+        "B": "mười",
+        "C": "năm",
+        "D": "trăm"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ đầy đủ là: \"Học một biết mười\".",
+      "questionId": "k2_c3_tn_1201"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "question": "Chọn từ thích hợp điền vào câu tục ngữ: \"Một chữ cũng là thầy, _____ chữ cũng là thầy.\"",
+      "options": {
+        "A": "hai",
+        "B": "ba",
+        "C": "nửa",
+        "D": "trăm"
+      },
+      "answer": "C",
+      "explanation": "Câu tục ngữ đầy đủ là: \"Một chữ cũng là thầy, nửa chữ cũng là thầy\".",
+      "questionId": "k2_c3_tn_1202"
     }
   ],
   "auditAndExpansionReport": {

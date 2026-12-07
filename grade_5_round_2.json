@@ -4,12 +4,12 @@
   "level": "CAP_2_VONG_TRUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 848,
+  "totalQuestions": 858,
   "typeDistribution": {
     "NOI": 60,
     "CHON": 40,
     "SX": 85,
-    "DT": 213,
+    "DT": 223,
     "TN": 450
   },
   "knowledgeSource": "Phạm vi kiến thức lớp 5 vòng trường do người dùng cung cấp + ngân hàng câu hỏi lớp 5 vòng 2 + ngân hàng ca dao, thành ngữ, tục ngữ đính kèm",
@@ -3524,8 +3524,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Bác nông dân",
-        "miệt mài làm việc trên cánh đồng."
+        "miệt mài làm việc trên cánh đồng.",
+        "Bác nông dân"
       ],
       "answer": "Bác nông dân miệt mài làm việc trên cánh đồng.",
       "explanation": "Câu hoàn chỉnh: “Bác nông dân miệt mài làm việc trên cánh đồng.”",
@@ -3552,8 +3552,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Ánh trăng",
-        "tỏa sáng dịu dàng trên mái nhà."
+        "tỏa sáng dịu dàng trên mái nhà.",
+        "Ánh trăng"
       ],
       "answer": "Ánh trăng tỏa sáng dịu dàng trên mái nhà.",
       "explanation": "Câu hoàn chỉnh: “Ánh trăng tỏa sáng dịu dàng trên mái nhà.”",
@@ -3580,8 +3580,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Đội văn nghệ",
-        "say sưa tập hát cho ngày hội."
+        "say sưa tập hát cho ngày hội.",
+        "Đội văn nghệ"
       ],
       "answer": "Đội văn nghệ say sưa tập hát cho ngày hội.",
       "explanation": "Câu hoàn chỉnh: “Đội văn nghệ say sưa tập hát cho ngày hội.”",
@@ -3594,8 +3594,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Thầy giáo",
-        "ân cần giảng bài cho chúng em."
+        "ân cần giảng bài cho chúng em.",
+        "Thầy giáo"
       ],
       "answer": "Thầy giáo ân cần giảng bài cho chúng em.",
       "explanation": "Câu hoàn chỉnh: “Thầy giáo ân cần giảng bài cho chúng em.”",
@@ -3608,8 +3608,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Cánh đồng lúa",
-        "chín vàng dưới ánh nắng mùa hè."
+        "chín vàng dưới ánh nắng mùa hè.",
+        "Cánh đồng lúa"
       ],
       "answer": "Cánh đồng lúa chín vàng dưới ánh nắng mùa hè.",
       "explanation": "Câu hoàn chỉnh: “Cánh đồng lúa chín vàng dưới ánh nắng mùa hè.”",
@@ -3622,8 +3622,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Đàn cá",
-        "bơi lội tung tăng dưới mặt ao."
+        "bơi lội tung tăng dưới mặt ao.",
+        "Đàn cá"
       ],
       "answer": "Đàn cá bơi lội tung tăng dưới mặt ao.",
       "explanation": "Câu hoàn chỉnh: “Đàn cá bơi lội tung tăng dưới mặt ao.”",
@@ -3650,8 +3650,8 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Mặt trời",
-        "từ từ nhô lên sau rặng núi."
+        "từ từ nhô lên sau rặng núi.",
+        "Mặt trời"
       ],
       "answer": "Mặt trời từ từ nhô lên sau rặng núi.",
       "explanation": "Câu hoàn chỉnh: “Mặt trời từ từ nhô lên sau rặng núi.”",
@@ -3751,8 +3751,8 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
         "Sáng sớm,",
-        "mẹ em",
-        "đang chuẩn bị bữa tối trong căn bếp."
+        "đang chuẩn bị bữa tối trong căn bếp.",
+        "mẹ em"
       ],
       "answer": "Sáng sớm, mẹ em đang chuẩn bị bữa tối trong căn bếp.",
       "explanation": "Câu hoàn chỉnh: “Sáng sớm, mẹ em đang chuẩn bị bữa tối trong căn bếp.”",
@@ -3795,9 +3795,9 @@
       "type": "SX",
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
-        "Sáng sớm,",
         "ánh trăng",
-        "tỏa sáng dịu dàng trên mái nhà."
+        "tỏa sáng dịu dàng trên mái nhà.",
+        "Sáng sớm,"
       ],
       "answer": "Sáng sớm, ánh trăng tỏa sáng dịu dàng trên mái nhà.",
       "explanation": "Câu hoàn chỉnh: “Sáng sớm, ánh trăng tỏa sáng dịu dàng trên mái nhà.”",
@@ -3826,8 +3826,8 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu văn hoàn chỉnh, đúng ngữ pháp:",
       "elements": [
         "Sáng sớm,",
-        "đội văn nghệ",
-        "say sưa tập hát cho ngày hội."
+        "say sưa tập hát cho ngày hội.",
+        "đội văn nghệ"
       ],
       "answer": "Sáng sớm, đội văn nghệ say sưa tập hát cho ngày hội.",
       "explanation": "Câu hoàn chỉnh: “Sáng sớm, đội văn nghệ say sưa tập hát cho ngày hội.”",
@@ -13987,6 +13987,116 @@
       },
       "answer": "A",
       "explanation": "Mở đầu bằng “Vì...”, bộ phận này là trạng ngữ chỉ nguyên nhân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ Hán – Việt:\n\"Ôn cố ____ tân.\"",
+      "blankAnswer": "tri",
+      "answer": "tri",
+      "explanation": "Thành ngữ \"Ôn cố tri tân\": ôn lại kiến thức cũ để hiểu biết thêm điều mới.",
+      "questionId": "k5_c2_dt_0399"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tiên trách kỷ, hậu trách ____.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Tiên trách kỷ, hậu trách nhân\": trước hết tự xét lỗi mình, sau mới trách người khác.",
+      "questionId": "k5_c2_dt_0400"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thiên thời địa lợi ____ hòa.\"",
+      "blankAnswer": "nhân",
+      "answer": "nhân",
+      "explanation": "Thành ngữ \"Thiên thời địa lợi nhân hòa\": hội tụ đủ yếu tố thuận lợi.",
+      "questionId": "k5_c2_dt_0401"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thuần phong ____ tục.\"",
+      "blankAnswer": "mỹ",
+      "answer": "mỹ",
+      "explanation": "Thành ngữ \"Thuần phong mỹ tục\": những phong tục, tập quán tốt đẹp.",
+      "questionId": "k5_c2_dt_0402"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Nhân vô ____ toàn.\"",
+      "blankAnswer": "thập",
+      "answer": "thập",
+      "explanation": "Thành ngữ \"Nhân vô thập toàn\": không ai hoàn hảo tuyệt đối.",
+      "questionId": "k5_c2_dt_0403"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bất khả ____ phạm.\"",
+      "blankAnswer": "xâm",
+      "answer": "xâm",
+      "explanation": "Thành ngữ \"Bất khả xâm phạm\": thiêng liêng, không thể bị xâm lấn.",
+      "questionId": "k5_c2_dt_0404"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Thiên biến ____ hóa.\"",
+      "blankAnswer": "vạn",
+      "answer": "vạn",
+      "explanation": "Thành ngữ \"Thiên biến vạn hóa\": biến đổi vô cùng đa dạng.",
+      "questionId": "k5_c2_dt_0405"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào câu tục ngữ:\n\"Phú quý sinh ____ nghĩa.\"",
+      "blankAnswer": "lễ",
+      "answer": "lễ",
+      "explanation": "Câu tục ngữ \"Phú quý sinh lễ nghĩa\".",
+      "questionId": "k5_c2_dt_0406"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Bĩ cực ____ lai.\"",
+      "blankAnswer": "thái",
+      "answer": "thái",
+      "explanation": "Thành ngữ \"Bĩ cực thái lai\": hết lúc gian nan sẽ đến lúc thuận lợi.",
+      "questionId": "k5_c2_dt_0407"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_2_VONG_TRUONG",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Hổ phụ sinh hổ ____.\"",
+      "blankAnswer": "tử",
+      "answer": "tử",
+      "explanation": "Thành ngữ \"Hổ phụ sinh hổ tử\": cha tài giỏi sinh con cũng tài giỏi.",
+      "questionId": "k5_c2_dt_0408"
     }
   ],
   "typeDistributionPercent": {

@@ -18838,16 +18838,16 @@
       "questionId": "k4_c4_sx_060",
       "question": "Hãy sắp xếp các tiếng/từ sau thành một câu văn có hình ảnh so sánh hoàn chỉnh:",
       "elements": [
-        "Cuốn",
-        "sách",
-        "giống",
+        "của",
         "như",
+        "sách",
+        "Cuốn",
+        "thiết",
         "người",
         "bạn",
-        "thân",
-        "thiết",
-        "của",
-        "em."
+        "giống",
+        "em.",
+        "thân"
       ],
       "answer": "Cuốn sách giống như người bạn thân thiết của em.",
       "explanation": "Câu văn hoàn chỉnh là: 'Cuốn sách giống như người bạn thân thiết của em.'"
@@ -21598,16 +21598,131 @@
       },
       "answer": "D",
       "explanation": "“Dõi theo” là động từ; “ánh mắt”, “trẻ thơ”, “cánh diều” là danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Cần kiệm liêm ____.\"",
+      "blankAnswer": "chính",
+      "answer": "chính",
+      "explanation": "Thành ngữ \"Cần kiệm liêm chính\" nêu bốn đức tính tốt đẹp.",
+      "questionId": "k4_c4_dt_312"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Kính ____ đắc thọ.\"",
+      "blankAnswer": "lão",
+      "answer": "lão",
+      "explanation": "Thành ngữ \"Kính lão đắc thọ\": kính trọng người già.",
+      "questionId": "k4_c4_dt_313"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tôn sư ____ đạo.\"",
+      "blankAnswer": "trọng",
+      "answer": "trọng",
+      "explanation": "Thành ngữ \"Tôn sư trọng đạo\": kính trọng thầy cô và đạo lý.",
+      "questionId": "k4_c4_dt_314"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tài cao ____ cả.\"",
+      "blankAnswer": "chí",
+      "answer": "chí",
+      "explanation": "Thành ngữ \"Tài cao chí cả\" chỉ người có tài năng và hoài bão lớn.",
+      "questionId": "k4_c4_dt_315"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Học ____ tài cao.\"",
+      "blankAnswer": "rộng",
+      "answer": "rộng",
+      "explanation": "Thành ngữ \"Học rộng tài cao\".",
+      "questionId": "k4_c4_dt_316"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Trung quân ái ____.\"",
+      "blankAnswer": "quốc",
+      "answer": "quốc",
+      "explanation": "Thành ngữ \"Trung quân ái quốc\": trung thành, yêu nước.",
+      "questionId": "k4_c4_dt_317"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Tự lực ____ sinh.\"",
+      "blankAnswer": "cánh",
+      "answer": "cánh",
+      "explanation": "Thành ngữ \"Tự lực cánh sinh\": tự mình cố gắng vươn lên.",
+      "questionId": "k4_c4_dt_318"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Chí công ____ tư.\"",
+      "blankAnswer": "vô",
+      "answer": "vô",
+      "explanation": "Thành ngữ \"Chí công vô tư\": công bằng, không thiên vị vì lợi ích riêng.",
+      "questionId": "k4_c4_dt_319"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "question": "Điền từ còn thiếu vào thành ngữ:\n\"Công thành ____ toại.\"",
+      "blankAnswer": "danh",
+      "answer": "danh",
+      "explanation": "Thành ngữ \"Công thành danh toại\".",
+      "questionId": "k4_c4_dt_320"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "question": "Thành ngữ \"Mã đáo thành công\" thường dùng để chúc điều gì?",
+      "options": {
+        "A": "Chúc đi đường chậm rãi",
+        "B": "Chúc khỏe mạnh",
+        "C": "Chúc mọi việc thuận lợi, thắng lợi trở về",
+        "D": "Chúc học thuộc bài"
+      },
+      "answer": "C",
+      "explanation": "\"Mã đáo thành công\" là lời chúc thành công, thắng lợi.",
+      "questionId": "k4_c4_tn_927"
     }
   ],
   "grade": "KHOI_4",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1254,
+  "totalQuestions": 1264,
   "typeDistribution": {
-    "TN": 877,
+    "TN": 876,
+    "DT": 182,
     "SX": 45,
     "NOI": 85,
-    "DT": 171,
     "CHON": 76
   }
 }
