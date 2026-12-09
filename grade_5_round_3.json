@@ -4,13 +4,13 @@
   "level": "CAP_3_VONG_PHUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 805,
+  "totalQuestions": 895,
   "typeDistribution": {
-    "NOI": 75,
-    "CHON": 16,
-    "TN": 570,
-    "DT": 112,
-    "SX": 32
+    "TN": 602,
+    "SX": 44,
+    "NOI": 88,
+    "DT": 132,
+    "CHON": 29
   },
   "typeDistributionPercent": {
     "NOI": "9.86%",
@@ -13456,6 +13456,1751 @@
       "answer": "A",
       "explanation": "Câu tục ngữ nhấn mạnh ý chí bền bỉ quan trọng hơn mưu mẹo.",
       "questionId": "k5_c3_tn_0661"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0662",
+      "question": "Câu nào dưới đây là câu ghép?",
+      "options": {
+        "A": "Mùa xuân đến, cây cối đâm chồi nảy lộc.",
+        "B": "Sáng nay, em và bạn Nam cùng đi bộ đến trường.",
+        "C": "Những chú chim hót líu lo trên cành cây cao.",
+        "D": "Trong vườn, hoa hồng và hoa cúc đua nhau khoe sắc."
+      },
+      "answer": "A",
+      "explanation": "Câu A có 2 vế câu (2 cụm C-V): 'Mùa xuân / đến' và 'cây cối / đâm chồi nảy lộc'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0663",
+      "question": "Câu nào dưới đây là câu đơn có hai chủ ngữ?",
+      "options": {
+        "A": "Trời mưa to nhưng đường vẫn không bị ngập.",
+        "B": "Hoa hồng và hoa huệ cùng tỏa hương thơm ngát.",
+        "C": "Gió thổi mạnh, lá vàng rơi đầy sân.",
+        "D": "Vì trời nắng gắt nên mặt đường như bốc hơi."
+      },
+      "answer": "B",
+      "explanation": "Câu B chỉ có 1 vế câu với 2 danh từ làm chủ ngữ ('Hoa hồng và hoa huệ') và 1 vị ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0664",
+      "question": "Cặp kết từ 'Tuy ... nhưng ...' biểu thị quan hệ gì giữa các vế câu ghép?",
+      "options": {
+        "A": "Nguyên nhân - kết quả",
+        "B": "Giả thiết - kết quả",
+        "C": "Tương phản",
+        "D": "Tăng tiến"
+      },
+      "answer": "C",
+      "explanation": "'Tuy ... nhưng ...' biểu thị quan hệ tương phản giữa hai vế câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0665",
+      "question": "Cặp kết từ 'Không những ... mà ... còn' biểu thị quan hệ ý nghĩa nào?",
+      "options": {
+        "A": "Tương phản",
+        "B": "Điều kiện - kết quả",
+        "C": "Tăng tiến",
+        "D": "Nguyên nhân - kết quả"
+      },
+      "answer": "C",
+      "explanation": "'Không những ... mà ... còn' biểu thị quan hệ tăng tiến (mức độ sau cao hơn/bổ sung thêm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0666",
+      "question": "Các vế trong câu ghép 'Vì bạn Nam chăm chỉ luyện tập nên bạn ấy đạt giải Nhất.' được nối với nhau bằng cách nào?",
+      "options": {
+        "A": "Nối trực tiếp bằng dấu phẩy",
+        "B": "Nối bằng một kết từ",
+        "C": "Nối bằng cặp kết từ",
+        "D": "Nối bằng đại từ"
+      },
+      "answer": "C",
+      "explanation": "Hai vế câu được nối bằng cặp kết từ 'Vì ... nên ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0667",
+      "question": "Trong đoạn văn: 'Quê hương em có dòng sông xanh biếc. Dòng sông ấy như người bạn thân thiết của tuổi thơ.', hai câu được liên kết với nhau bằng cách nào?",
+      "options": {
+        "A": "Chỉ dùng từ ngữ nối",
+        "B": "Lặp từ ngữ ('dòng sông') và dùng từ thay thế",
+        "C": "Dùng câu hỏi tu từ",
+        "D": "Dùng biện pháp so sánh"
+      },
+      "answer": "B",
+      "explanation": "Câu 2 lặp lại từ 'Dòng sông' và kết hợp chỉ từ 'ấy' để liên kết với câu 1."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0668",
+      "question": "Trong đoạn văn: 'Bác Hồ rất yêu thiếu nhi. Người luôn dành cho các cháu tình thương bao la.', hai câu được liên kết bằng biện pháp nào?",
+      "options": {
+        "A": "Dùng từ ngữ nối",
+        "B": "Lặp từ ngữ",
+        "C": "Thay thế từ ngữ ('Người' thay cho 'Bác Hồ')",
+        "D": "Đảo ngữ"
+      },
+      "answer": "C",
+      "explanation": "Từ 'Người' ở câu 2 thay thế cho 'Bác Hồ' ở câu 1 giúp tránh lặp từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0669",
+      "question": "Từ 'nhưng' đứng đầu câu thứ hai trong đoạn: 'Trời đã vào thu. Nhưng cái nắng buổi trưa vẫn còn gay gắt.' có tác dụng gì?",
+      "options": {
+        "A": "Liên kết hai câu bằng cách dùng từ ngữ nối biểu thị ý tương phản",
+        "B": "Làm chủ ngữ cho câu thứ hai",
+        "C": "Thay thế cho từ 'thu'",
+        "D": "Làm trạng ngữ chỉ thời gian"
+      },
+      "answer": "A",
+      "explanation": "'Nhưng' là kết từ dùng để nối câu 2 với câu 1, biểu thị quan hệ tương phản."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0670",
+      "question": "Đọc đoạn văn sau:\n(1) Nghề làm muối ở Bạc Liêu có từ rất lâu đời. (2) Dưới cái nắng gay gắt của miền Tây, diêm dân vẫn miệt mài bên những ruộng muối trắng tinh. (3) Những hạt muối kết tinh lấp lánh như những viên ngọc nhỏ. (4) Tuy công việc vất vả nhưng nụ cười vẫn luôn nở trên môi họ. (5) Nghề muối không chỉ mang lại thu nhập mà còn là nét văn hóa đặc trưng của vùng biển nơi đây.\nĐoạn văn trên có mấy câu ghép?",
+      "options": {
+        "A": "1 câu",
+        "B": "2 câu",
+        "C": "3 câu",
+        "D": "4 câu"
+      },
+      "answer": "B",
+      "explanation": "Có 2 câu ghép: câu (4) dùng cặp kết từ 'Tuy... nhưng...' và câu (5) dùng cặp kết từ 'không chỉ... mà còn...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0671",
+      "question": "Trong đoạn văn về Nghề làm muối Bạc Liêu ở trên, câu nào có trạng ngữ chỉ nơi chốn?",
+      "options": {
+        "A": "Câu (1)",
+        "B": "Câu (2)",
+        "C": "Câu (3)",
+        "D": "Câu (4)"
+      },
+      "answer": "B",
+      "explanation": "Câu (2) có trạng ngữ 'Dưới cái nắng gay gắt của miền Tây' (chỉ nơi chốn/hoàn cảnh không gian)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0672",
+      "question": "Trong câu 'Những hạt muối kết tinh lấp lánh như những viên ngọc nhỏ.', từ 'lấp lánh' thuộc từ loại nào?",
+      "options": {
+        "A": "Danh từ",
+        "B": "Động từ",
+        "C": "Tính từ",
+        "D": "Kết từ"
+      },
+      "answer": "C",
+      "explanation": "'lấp lánh' miêu tả tính chất ánh sáng của hạt muối nên là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0673",
+      "question": "Trong câu (4) của đoạn văn trên: 'Tuy công việc vất vả nhưng nụ cười vẫn luôn nở trên môi họ.', từ 'họ' thay thế cho danh từ nào ở câu trước?",
+      "options": {
+        "A": "những ruộng muối",
+        "B": "diêm dân",
+        "C": "những hạt muối",
+        "D": "vùng biển"
+      },
+      "answer": "B",
+      "explanation": "Đại từ 'họ' thay thế cho 'diêm dân' đã xuất hiện ở câu (2)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0674",
+      "question": "Đọc đoạn văn sau:\n(1) Mùa thu ở Hà Nội mang một vẻ đẹp dịu dàng khó tả. (2) Gió heo may khẽ thổi qua từng con phố cổ rêu phong. (3) Trên vỉa hè, hương hoa sữa thoang thoảng làm say lòng người qua lại. (4) Nếu ai từng một lần ghé thăm Thủ đô vào độ thu sang thì chắc chắn sẽ nhớ mãi khoảnh khắc ấy.\nCâu nào là câu ghép trong đoạn văn trên?",
+      "options": {
+        "A": "Câu (1)",
+        "B": "Câu (2)",
+        "C": "Câu (3)",
+        "D": "Câu (4)"
+      },
+      "answer": "D",
+      "explanation": "Câu (4) là câu ghép điều kiện - kết quả nối bằng cặp kết từ 'Nếu ... thì ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0675",
+      "question": "Trong đoạn văn Mùa thu Hà Nội ở trên, câu (3) sử dụng trạng ngữ nào?",
+      "options": {
+        "A": "Trạng ngữ chỉ thời gian",
+        "B": "Trạng ngữ chỉ nơi chốn",
+        "C": "Trạng ngữ chỉ nguyên nhân",
+        "D": "Trạng ngữ chỉ mục đích"
+      },
+      "answer": "B",
+      "explanation": "'Trên vỉa hè' là trạng ngữ chỉ nơi chốn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0676",
+      "question": "Từ 'mặt' trong câu nào dưới đây mang nghĩa gốc?",
+      "options": {
+        "A": "Mặt đồng hồ sáng bóng.",
+        "B": "Mặt sông phẳng lặng như gương.",
+        "C": "Bé rửa mặt sạch sẽ vào mỗi sáng.",
+        "D": "Mặt bàn được lau chùi gọn gàng."
+      },
+      "answer": "C",
+      "explanation": "'Bé rửa mặt' chỉ phần phía trước đầu người (nghĩa gốc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0677",
+      "question": "Từ 'đầu' trong cụm từ nào sau đây mang nghĩa chuyển?",
+      "options": {
+        "A": "đầu tóc gọn gàng",
+        "B": "đau đầu",
+        "C": "đầu sóng ngọn gió",
+        "D": "cúi đầu chào"
+      },
+      "answer": "C",
+      "explanation": "'đầu sóng ngọn gió' dùng 'đầu' với nghĩa chuyển (nơi tiên phong, chịu nhiều thử thách)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0678",
+      "question": "Trong câu 'Cô giáo thưởng cho em một quyển sách hay.', từ 'hay' thuộc từ loại nào? Còn trong câu 'Em thích đọc truyện hay nghe nhạc?', từ 'hay' thuộc từ loại nào?",
+      "options": {
+        "A": "Tính từ - Kết từ",
+        "B": "Động từ - Danh từ",
+        "C": "Tính từ - Đại từ",
+        "D": "Danh từ - Kết từ"
+      },
+      "answer": "A",
+      "explanation": "'quyển sách hay' -> 'hay' là tính từ; 'đọc truyện hay nghe nhạc' -> 'hay' là kết từ (hoặc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0679",
+      "question": "Biện pháp điệp ngữ trong hai dòng thơ 'Tre giữ làng, giữ nước, giữ mái nhà tranh, giữ đồng lúa chín' (Thép Mới) có tác dụng gì?",
+      "options": {
+        "A": "Làm câu thơ ngắn lại",
+        "B": "Nhấn mạnh vai trò gắn bó, bảo vệ quê hương đất nước của cây tre",
+        "C": "Tạo vần điệu vui nhộn",
+        "D": "So sánh cây tre với mái nhà"
+      },
+      "answer": "B",
+      "explanation": "Điệp từ 'giữ' lặp lại 4 lần nhấn mạnh sức mạnh và công lao bảo vệ của cây tre."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0680",
+      "question": "Chọn kết từ thích hợp điền vào chỗ trống: 'Trời mưa rất to ... các bạn học sinh vẫn đến lớp đúng giờ.'",
+      "options": {
+        "A": "vì",
+        "B": "nên",
+        "C": "nhưng",
+        "D": "hoặc"
+      },
+      "answer": "C",
+      "explanation": "Hai vế mang ý tương phản nên dùng kết từ 'nhưng'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0681",
+      "question": "Từ nào không phải là từ ghép?",
+      "options": {
+        "A": "xanh ngắt",
+        "B": "lung linh",
+        "C": "bình minh",
+        "D": "kiến thiết"
+      },
+      "answer": "B",
+      "explanation": "'lung linh' là từ láy; các từ còn lại là từ ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0682",
+      "question": "Nghĩa của từ 'kiên cường' là gì?",
+      "options": {
+        "A": "Yếu đuối, dễ bỏ cuộc",
+        "B": "Vững vàng, bền gan, không chịu khuất phục trước khó khăn",
+        "C": "Vội vàng, hấp tấp",
+        "D": "Vui tính, cởi mở"
+      },
+      "answer": "B",
+      "explanation": "'kiên cường' chỉ tinh thần vững vàng, không lùi bước trước thử thách."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0683",
+      "question": "Từ 'bảo tồn' khác với 'bảo vệ' ở điểm nào?",
+      "options": {
+        "A": "'Bảo tồn' nhấn mạnh giữ lại nguyên vẹn những giá trị cũ, quý giá",
+        "B": "'Bảo tồn' chỉ dùng cho đồ ăn",
+        "C": "'Bảo vệ' chỉ dùng cho cây cối",
+        "D": "Hai từ hoàn toàn trái nghĩa nhau"
+      },
+      "answer": "A",
+      "explanation": "'bảo tồn' thường dùng cho di sản, văn hóa, thiên nhiên quý cần giữ nguyên giá trị."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0684",
+      "question": "Câu nào dưới đây dùng sai cặp kết từ?",
+      "options": {
+        "A": "Vì trời nắng nên cây cối héo úa.",
+        "B": "Tuy nhà xa nhưng bạn Lan luôn đi học đúng giờ.",
+        "C": "Mặc dù trời mưa to nên chúng em vẫn đi lao động.",
+        "D": "Nếu em chăm chỉ ôn tập thì em sẽ tiến bộ."
+      },
+      "answer": "C",
+      "explanation": "Không kết hợp 'Mặc dù ... nên ...'; phải sửa thành 'Mặc dù ... nhưng ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0685",
+      "question": "Thành ngữ nào nói về tinh thần tự lực, kiên trì vượt khó?",
+      "options": {
+        "A": "Môi hở răng lạnh",
+        "B": "Lửa thử vàng, gian nan thử sức",
+        "C": "Chị ngã em nâng",
+        "D": "Nhiễu điều phủ lấy giá gương"
+      },
+      "answer": "B",
+      "explanation": "'Lửa thử vàng, gian nan thử sức' nói về thử thách rèn luyện bản lĩnh con người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0686",
+      "question": "Tìm từ đồng nghĩa với 'lấp lánh' trong câu thơ: 'Ánh trăng lấp lánh trên mặt hồ thu.'",
+      "options": {
+        "A": "tối om",
+        "B": "óng ánh",
+        "C": "âm u",
+        "D": "mờ mịt"
+      },
+      "answer": "B",
+      "explanation": "'lấp lánh' và 'óng ánh' đều gợi ánh sáng phản chiếu đẹp mắt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0687",
+      "question": "Trong câu 'Khi tiếng trống trường vang lên, chúng em nhanh chóng xếp hàng vào lớp.', bộ phận nào là chủ ngữ của vế chính?",
+      "options": {
+        "A": "Khi tiếng trống trường vang lên",
+        "B": "chúng em",
+        "C": "nhanh chóng",
+        "D": "xếp hàng vào lớp"
+      },
+      "answer": "B",
+      "explanation": "'Khi tiếng trống trường vang lên' là trạng ngữ chỉ thời gian; chủ ngữ là 'chúng em'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0688",
+      "question": "Dấu phẩy trong câu 'Cảnh vật quê hương vào buổi sớm thật yên bình, trong trẻo và tràn đầy sức sống.' có tác dụng gì?",
+      "options": {
+        "A": "Ngăn cách trạng ngữ với chủ ngữ",
+        "B": "Ngăn cách các bộ phận cùng chức vụ vị ngữ",
+        "C": "Ngăn cách hai vế câu ghép",
+        "D": "Đánh dấu lời nói trực tiếp"
+      },
+      "answer": "B",
+      "explanation": "Dấu phẩy ngăn cách các tính từ cùng làm vị ngữ ('yên bình', 'trong trẻo')."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0689",
+      "question": "Từ nào viết đúng chính tả?",
+      "options": {
+        "A": "sáp nhập",
+        "B": "xáp nhập",
+        "C": "sát nhập",
+        "D": "xát nhập"
+      },
+      "answer": "A",
+      "explanation": "Từ chuẩn chính tả tiếng Việt là 'sáp nhập'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0690",
+      "question": "Tìm từ trái nghĩa với từ 'khoan dung'?",
+      "options": {
+        "A": "rộng lượng",
+        "B": "ích kỉ, hẹp hòi",
+        "C": "nhân hậu",
+        "D": "hiền lành"
+      },
+      "answer": "B",
+      "explanation": "Trái nghĩa với 'khoan dung' (rộng lòng tha thứ) là 'hẹp hòi, ích kỉ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0691",
+      "question": "Đoạn thơ: 'Mẹ là ngọn gió của con suốt đời' sử dụng biện pháp nghệ thuật nào?",
+      "options": {
+        "A": "Nhân hóa",
+        "B": "So sánh",
+        "C": "Điệp ngữ",
+        "D": "Chơi chữ"
+      },
+      "answer": "B",
+      "explanation": "'Mẹ' được so sánh ngang bằng với 'ngọn gió' qua từ 'là'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0692",
+      "question": "Từ 'xuân' trong 'tuổi xuân' và 'mùa xuân' có quan hệ gì?",
+      "options": {
+        "A": "Từ đồng âm",
+        "B": "Từ trái nghĩa",
+        "C": "Từ đa nghĩa",
+        "D": "Từ láy"
+      },
+      "answer": "C",
+      "explanation": "'tuổi xuân' là nghĩa chuyển từ 'mùa xuân' (chỉ tuổi trẻ tươi đẹp, tràn đầy sức sống)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0693",
+      "question": "Trong các từ sau, từ nào là danh từ chỉ khái niệm trừu tượng?",
+      "options": {
+        "A": "bàn học",
+        "B": "cánh đồng",
+        "C": "hạnh phúc",
+        "D": "ngọn núi"
+      },
+      "answer": "C",
+      "explanation": "'hạnh phúc' là danh từ chỉ trạng thái tinh thần, khái niệm trừu tượng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0723",
+      "question": "Điền kết từ thích hợp hoàn thành câu ghép: 'Tuy trời mưa rất lớn [...] các chú bộ đội vẫn hành quân qua rừng.'",
+      "blankAnswer": "nhưng",
+      "answer": "nhưng",
+      "explanation": "Cặp kết từ biểu thị quan hệ tương phản là 'Tuy ... nhưng ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0724",
+      "question": "Điền kết từ thích hợp hoàn thành câu ghép: 'Vì bạn Hùng chăm chỉ đọc sách [...] vốn từ ngữ của bạn rất phong phú.'",
+      "blankAnswer": "nên",
+      "answer": "nên",
+      "explanation": "Cặp kết từ chỉ nguyên nhân - kết quả là 'Vì ... nên ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0725",
+      "question": "Điền một kết từ thích hợp để nối hai vế câu: 'Nếu chúng ta biết bảo vệ rừng [...] thiên nhiên sẽ mãi xanh tươi.'",
+      "blankAnswer": "thì",
+      "answer": "thì",
+      "explanation": "Cặp kết từ điều kiện - kết quả là 'Nếu ... thì ...'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0726",
+      "question": "Điền từ thay thế thích hợp để liên kết hai câu sau: 'Quê hương em có một bến đò nhỏ. Nơi [...] gắn liền với tuổi thơ êm đềm của em.'",
+      "blankAnswer": "ấy",
+      "answer": "ấy",
+      "explanation": "'Nơi ấy' thay thế cho 'bến đò nhỏ' ở câu trước."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0727",
+      "question": "Điền đại từ thích hợp để liên kết câu: 'Lan là lớp trưởng gương mẫu. [...] luôn sẵn lòng giúp đỡ các bạn trong lớp.'",
+      "blankAnswer": "Bạn ấy",
+      "answer": "Bạn ấy",
+      "explanation": "'Bạn ấy' (hoặc 'Cô bé') thay thế cho 'Lan'; 'Bạn ấy' là cụm đại từ chuẩn nhất trong ngữ cảnh lớp học."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0728",
+      "question": "Trong câu 'Em thích học vẽ hay học hát?', từ 'hay' là kết từ. Còn trong câu 'Bài hát này thật hay.', từ 'hay' thuộc từ loại là [...].",
+      "blankAnswer": "tính từ",
+      "answer": "tính từ",
+      "explanation": "'thật hay' chỉ tính chất của bài hát nên 'hay' là tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0729",
+      "question": "Trong câu 'Bác thợ săn bắn một phát trúng đích.', từ 'bắn' là động từ. Còn trong câu 'Mẹ mua cho em một chiếc đồng hồ có mặt kính sáng bóng.', từ 'mặt' mang nghĩa [...].",
+      "blankAnswer": "chuyển",
+      "answer": "chuyển",
+      "explanation": "'mặt kính' đồng hồ là nghĩa chuyển từ 'mặt' (bộ phận cơ thể)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0730",
+      "question": "Điền từ còn thiếu để hoàn chỉnh câu tục ngữ: 'Lửa thử [...], gian nan thử sức.'",
+      "blankAnswer": "vàng",
+      "answer": "vàng",
+      "explanation": "Tục ngữ: 'Lửa thử vàng, gian nan thử sức.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0731",
+      "question": "Điền từ còn thiếu để hoàn chỉnh câu tục ngữ: 'Nhiễu điều phủ lấy giá gương / Người trong một nước phải [...] nhau cùng.'",
+      "blankAnswer": "thương",
+      "answer": "thương",
+      "explanation": "Ca dao: 'Người trong một nước phải thương nhau cùng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0732",
+      "question": "Điền từ còn thiếu vào chỗ trống: 'Môi hở răng [...].'",
+      "blankAnswer": "lạnh",
+      "answer": "lạnh",
+      "explanation": "Thành ngữ: 'Môi hở răng lạnh.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0733",
+      "question": "Điền tiếng thích hợp bắt đầu bằng 'ch' hoặc 'tr': 'Những dòng sông [...] nặng phù sa bồi đắp cho đồng bằng.'",
+      "blankAnswer": "chở",
+      "answer": "chở",
+      "explanation": "Từ đúng là 'chở' (chở nặng phù sa)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0734",
+      "question": "Điền tiếng thích hợp bắt đầu bằng 'r', 'd' hoặc 'gi': 'Bác Hồ luôn căn [...] các cháu thiếu niên phải chăm ngoan, học giỏi.'",
+      "blankAnswer": "dặn",
+      "answer": "dặn",
+      "explanation": "Từ đúng là 'căn dặn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0735",
+      "question": "Từ 4 tiếng 'quốc, gia, dân, tộc', em ghép được bao nhiêu từ ghép 2 tiếng có nghĩa? (Chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Các từ ghép 2 tiếng có nghĩa: quốc gia, dân tộc, quốc dân (3 từ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0736",
+      "question": "Điền từ ghép bắt đầu bằng tiếng 'bảo' có nghĩa là 'giữ lại nguyên vẹn những giá trị quý báu của truyền thống': '[...]'",
+      "blankAnswer": "bảo tồn",
+      "answer": "bảo tồn",
+      "explanation": "'bảo tồn' là giữ lại không để mất đi những giá trị quý của lịch sử, văn hóa, tự nhiên."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0737",
+      "question": "Trong câu 'Mùa thu, lá vàng rơi đầy sân.', có mấy cụm chủ - vị? (Chỉ điền số)",
+      "blankAnswer": "1",
+      "answer": "1",
+      "explanation": "Câu này là câu đơn có trạng ngữ 'Mùa thu', chỉ có 1 cụm chủ - vị ('lá vàng / rơi đầy sân')."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0738",
+      "question": "Trong câu ghép 'Gió thổi mạnh, mây đen ùn ùn kéo đến.', có mấy vế câu? (Chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Câu ghép gồm 2 vế: (1) Gió thổi mạnh; (2) mây đen ùn ùn kéo đến."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0739",
+      "question": "Điền kết từ thích hợp: 'Bạn Nam không chỉ học giỏi [...] còn rất chăm làm việc nhà.'",
+      "blankAnswer": "mà",
+      "answer": "mà",
+      "explanation": "Cặp kết từ tăng tiến là 'không chỉ ... mà ... còn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0740",
+      "question": "Điền từ còn thiếu để hoàn chỉnh đoạn thơ: 'Quê hương là chùm khế [...] / Cho con trèo hái mỗi ngày.' (Đỗ Trung Quân)",
+      "blankAnswer": "ngọt",
+      "answer": "ngọt",
+      "explanation": "Câu thơ nổi tiếng: 'Quê hương là chùm khế ngọt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0741",
+      "question": "Điền tên dòng sông nổi tiếng ở phố cổ Hội An vào chỗ trống: 'Sông [...] lặng lẽ chảy qua phố cổ Hội An thơ mộng.'",
+      "blankAnswer": "Hoài",
+      "answer": "Hoài",
+      "explanation": "Sông Hoài là nhánh sông chảy qua phố cổ Hội An."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0742",
+      "question": "Điền một từ thích hợp: 'Biện pháp lặp lại một từ ngữ hoặc cả một câu để làm nổi bật ý và gây cảm xúc mạnh gọi là biện pháp [...].'",
+      "blankAnswer": "điệp ngữ",
+      "answer": "điệp ngữ",
+      "explanation": "Định nghĩa biện pháp điệp ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0076",
+      "question": "Nối mỗi câu ghép với quan hệ ý nghĩa giữa các vế câu:",
+      "columnA": [
+        "1. Vì trời mưa nên đường trơn.",
+        "2. Tuy trời lạnh nhưng em vẫn đi học sớm.",
+        "3. Nếu bạn chăm chỉ thì bạn sẽ tiến bộ.",
+        "4. Không những Lan hát hay mà bạn còn múa dẻo."
+      ],
+      "columnB": [
+        "a. Quan hệ tương phản",
+        "b. Quan hệ điều kiện - kết quả",
+        "c. Quan hệ tăng tiến",
+        "d. Quan hệ nguyên nhân - kết quả"
+      ],
+      "answer": {
+        "1": "d",
+        "2": "a",
+        "3": "b",
+        "4": "c"
+      },
+      "explanation": "Nhận diện 4 kiểu quan hệ ý nghĩa phổ biến trong câu ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0077",
+      "question": "Nối mỗi đoạn văn nhỏ với phép liên kết câu được sử dụng:",
+      "columnA": [
+        "1. Em có một chú mèo. Chú mèo ấy rất thích nằm sưởi nắng.",
+        "2. Bác Hồ sống rất giản dị. Người luôn quan tâm đến nhân dân.",
+        "3. Trời đã khuya. Nhưng ánh đèn bàn học của Minh vẫn sáng."
+      ],
+      "columnB": [
+        "a. Liên kết bằng từ ngữ nối",
+        "b. Liên kết bằng thay thế từ ngữ",
+        "c. Liên kết bằng lặp từ ngữ"
+      ],
+      "answer": {
+        "1": "c",
+        "2": "b",
+        "3": "a"
+      },
+      "explanation": "3 phép liên kết câu cơ bản ở lớp 5: lặp, thay thế, nối."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0078",
+      "question": "Nối mỗi từ 'hay' trong câu với từ loại đúng:",
+      "columnA": [
+        "1. Câu chuyện này rất HAY.",
+        "2. Bạn thích uống trà HAY cà phê?",
+        "3. Ông ấy HAY kể chuyện cổ tích cho cháu nghe."
+      ],
+      "columnB": [
+        "a. Phó từ chỉ thói quen (thường)",
+        "b. Kết từ",
+        "c. Tính từ"
+      ],
+      "answer": {
+        "1": "c",
+        "2": "b",
+        "3": "a"
+      },
+      "explanation": "Phân biệt từ đồng âm 'hay' theo ngữ cảnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0079",
+      "question": "Nối mỗi cụm từ có từ 'đầu' với loại nghĩa tương ứng:",
+      "columnA": [
+        "1. đầu gối",
+        "2. đầu tàu hỏa",
+        "3. đầu năm học mới"
+      ],
+      "columnB": [
+        "a. Nghĩa chuyển",
+        "b. Nghĩa gốc",
+        "c. Nghĩa chuyển"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "c"
+      },
+      "explanation": "Phân biệt nghĩa gốc và nghĩa chuyển của từ 'đầu'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0080",
+      "question": "Nối mỗi thành ngữ ở cột A với ý nghĩa phù hợp ở cột B:",
+      "columnA": [
+        "1. Lửa thử vàng, gian nan thử sức",
+        "2. Môi hở răng lạnh",
+        "3. Chị ngã em nâng"
+      ],
+      "columnB": [
+        "a. Gắn bó mật thiết, người này gặp nạn thì người kia cũng bị ảnh hưởng",
+        "b. Thử thách giúp bộc lộ và rèn luyện bản lĩnh",
+        "c. Anh chị em yêu thương, đùm bọc lẫn nhau"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "c"
+      },
+      "explanation": "Hiểu nghĩa các thành ngữ truyền thống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0081",
+      "question": "Nối mỗi từ Hán Việt với nghĩa phù hợp:",
+      "columnA": [
+        "1. kiên cường",
+        "2. khoan dung",
+        "3. khiêm tốn",
+        "4. giản dị"
+      ],
+      "columnB": [
+        "a. rộng lòng tha thứ cho người khác",
+        "b. vững vàng, không khuất phục",
+        "c. nhún nhường, không tự đề cao bản thân",
+        "d. đơn giản một cách tự nhiên, không cầu kì"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "c",
+        "4": "d"
+      },
+      "explanation": "Giải nghĩa các từ Hán Việt chỉ phẩm chất."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0082",
+      "question": "Nối mỗi câu thơ với biện pháp tu từ nổi bật:",
+      "columnA": [
+        "1. Tre giữ làng, giữ nước, giữ mái nhà tranh.",
+        "2. Mặt trời xuống biển như hòn lửa.",
+        "3. Sóng đã cài then, đêm sập cửa."
+      ],
+      "columnB": [
+        "a. So sánh",
+        "b. Điệp ngữ",
+        "c. Nhân hóa"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "c"
+      },
+      "explanation": "Nhận diện điệp ngữ, so sánh, nhân hóa trong thơ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0083",
+      "question": "Nối mỗi từ với nhóm từ loại tương ứng:",
+      "columnA": [
+        "1. tuy nhiên",
+        "2. chúng mình",
+        "3. kiến thiết",
+        "4. nguy nga"
+      ],
+      "columnB": [
+        "a. Kết từ",
+        "b. Tính từ",
+        "c. Đại từ",
+        "d. Động từ"
+      ],
+      "answer": {
+        "1": "a",
+        "2": "c",
+        "3": "d",
+        "4": "b"
+      },
+      "explanation": "Phân loại chính xác kết từ, đại từ, động từ, tính từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0084",
+      "question": "Nối mỗi dòng sông với địa danh gắn liền:",
+      "columnA": [
+        "1. Sông Hương",
+        "2. Sông Hoài",
+        "3. Sông Hồng",
+        "4. Sông Cửu Long"
+      ],
+      "columnB": [
+        "a. Phố cổ Hội An",
+        "b. Thành phố Huế",
+        "c. Đồng bằng sông Cửu Long",
+        "d. Thủ đô Hà Nội"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "d",
+        "4": "c"
+      },
+      "explanation": "Các dòng sông lớn gắn với địa phương Việt Nam."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0085",
+      "question": "Nối mỗi câu với dấu câu cần điền ở vị trí [...]:",
+      "columnA": [
+        "1. Trời mưa to [...] nhưng các bạn vẫn đến lớp đúng giờ.",
+        "2. Ôi, quê hương ta đẹp biết bao [...]",
+        "3. Bạn đã đọc cuốn sách 'Dế Mèn phiêu lưu kí' chưa [...]"
+      ],
+      "columnB": [
+        "a. Dấu chấm than (!)",
+        "b. Dấu phẩy (,)",
+        "c. Dấu chấm hỏi (?)"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "a",
+        "3": "c"
+      },
+      "explanation": "Dùng dấu câu đúng quy tắc ngữ pháp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0086",
+      "question": "Nối mỗi cặp từ với quan hệ ngữ nghĩa đúng:",
+      "columnA": [
+        "1. bảo vệ - giữ gìn",
+        "2. trung thực - giả dối",
+        "3. quả mơ - giấc mơ"
+      ],
+      "columnB": [
+        "a. Từ đồng nghĩa",
+        "b. Từ đồng âm",
+        "c. Từ trái nghĩa"
+      ],
+      "answer": {
+        "1": "a",
+        "2": "c",
+        "3": "b"
+      },
+      "explanation": "Phân biệt đồng nghĩa, trái nghĩa, đồng âm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0087",
+      "question": "Nối mỗi tiếng với tiếng 'quốc' để tạo từ ghép và nghĩa đúng:",
+      "columnA": [
+        "1. quốc kì",
+        "2. quốc ca",
+        "3. quốc huy"
+      ],
+      "columnB": [
+        "a. biểu tượng chính thức của một nước",
+        "b. lá cờ tượng trưng cho một nước",
+        "c. bài hát chính thức của một nước"
+      ],
+      "answer": {
+        "1": "b",
+        "2": "c",
+        "3": "a"
+      },
+      "explanation": "Các từ ghép có tiếng 'quốc' (đất nước)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "NOI",
+      "questionId": "k5_c3_noi_0088",
+      "question": "Nối mỗi kiểu câu với ví dụ tương ứng:",
+      "columnA": [
+        "1. Câu đơn",
+        "2. Câu ghép nối bằng kết từ",
+        "3. Câu ghép nối trực tiếp"
+      ],
+      "columnB": [
+        "a. Mùa xuân đến, trăm hoa đua nở.",
+        "b. Trời nắng gắt nhưng bà con vẫn ra đồng.",
+        "c. Những chú chim hót líu lo trên cành."
+      ],
+      "answer": {
+        "1": "c",
+        "2": "b",
+        "3": "a"
+      },
+      "explanation": "Phân biệt câu đơn và hai cách nối câu ghép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0762",
+      "question": "Sắp xếp các chữ cái sau thành một tính từ chỉ đức tính rộng lượng: 'k, h, o, a, n, d, u, n, g'",
+      "elements": [
+        "g",
+        " ",
+        "u",
+        "k",
+        "n",
+        "d",
+        "h",
+        "o",
+        "a",
+        "n"
+      ],
+      "answer": "khoan dung",
+      "explanation": "Ghép các chữ cái ta được từ 'khoan dung'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0763",
+      "question": "Sắp xếp các chữ cái sau thành một tính từ chỉ tinh thần vững vàng: 'k, i, ê, n, c, ư, ờ, n, g'",
+      "elements": [
+        "g",
+        "ê",
+        "k",
+        "i",
+        " ",
+        "ư",
+        "ờ",
+        "n",
+        "c",
+        "n"
+      ],
+      "answer": "kiên cường",
+      "explanation": "Ghép các chữ cái ta được từ 'kiên cường'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0764",
+      "question": "Sắp xếp các tiếng sau thành một câu ghép hoàn chỉnh:",
+      "elements": [
+        "đúng",
+        "luôn",
+        "giờ.",
+        "ở",
+        "đi",
+        "học",
+        "bạn",
+        "Tuy",
+        "nhà",
+        "Lan",
+        "rất",
+        "xa",
+        "nhưng"
+      ],
+      "answer": "Tuy nhà ở rất xa nhưng bạn Lan luôn đi học đúng giờ.",
+      "explanation": "Câu ghép hoàn chỉnh: 'Tuy nhà ở rất xa nhưng bạn Lan luôn đi học đúng giờ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0765",
+      "question": "Sắp xếp các tiếng sau thành một câu ghép chỉ nguyên nhân - kết quả:",
+      "elements": [
+        "nên",
+        "Vì",
+        "mưa",
+        "nước.",
+        "bị",
+        "dài",
+        "trời",
+        "kéo",
+        "to",
+        "ngập",
+        "con",
+        "đường"
+      ],
+      "answer": "Vì trời mưa to kéo dài nên con đường bị ngập nước.",
+      "explanation": "Câu ghép hoàn chỉnh: 'Vì trời mưa to kéo dài nên con đường bị ngập nước.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0766",
+      "question": "Sắp xếp các tiếng sau thành một câu ghép chỉ điều kiện - kết quả:",
+      "elements": [
+        "xanh",
+        "ta",
+        "tươi.",
+        "sẽ",
+        "biết",
+        "bảo",
+        "trường",
+        "rừng",
+        "thì",
+        "vệ",
+        "chúng",
+        "Nếu",
+        "môi"
+      ],
+      "answer": "Nếu chúng ta biết bảo vệ rừng thì môi trường sẽ xanh tươi.",
+      "explanation": "Câu ghép hoàn chỉnh: 'Nếu chúng ta biết bảo vệ rừng thì môi trường sẽ xanh tươi.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0767",
+      "question": "Sắp xếp các tiếng sau thành câu có cặp kết từ tăng tiến:",
+      "elements": [
+        "bụng.",
+        "học",
+        "không",
+        "tốt",
+        "Nam",
+        "những",
+        "còn",
+        "giỏi",
+        "rất",
+        "mà"
+      ],
+      "answer": "Nam không những học giỏi mà còn rất tốt bụng.",
+      "explanation": "Câu hoàn chỉnh: 'Nam không những học giỏi mà còn rất tốt bụng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0768",
+      "question": "Sắp xếp các từ theo đúng thứ tự nhóm: Đại từ -> Kết từ -> Động từ -> Tính từ -> Danh từ.",
+      "elements": [
+        "chúng em",
+        "trong lành",
+        "bảo vệ",
+        "nhưng",
+        "bầu trời"
+      ],
+      "answer": "chúng em nhưng bảo vệ trong lành bầu trời",
+      "explanation": "Thứ tự đúng: chúng em (đại từ) -> nhưng (kết từ) -> bảo vệ (động từ) -> trong lành (tính từ) -> bầu trời (danh từ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0769",
+      "question": "Sắp xếp các tiếng sau thành câu ca dao đúng:",
+      "elements": [
+        "giá",
+        "lấy",
+        "phủ",
+        "nhau",
+        "gương",
+        "nước",
+        "trong",
+        "/",
+        "Người",
+        "Nhiễu",
+        "phải",
+        "điều",
+        "cùng.",
+        "một",
+        "thương"
+      ],
+      "answer": "Nhiễu điều phủ lấy giá gương / Người trong một nước phải thương nhau cùng.",
+      "explanation": "Câu ca dao hoàn chỉnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0770",
+      "question": "Sắp xếp các tiếng sau thành câu sử dụng biện pháp điệp ngữ:",
+      "elements": [
+        "Tre",
+        "làng,",
+        "nước,",
+        "giữ",
+        "đồng",
+        "tranh,",
+        "mái",
+        "chín.",
+        "nhà",
+        "giữ",
+        "giữ",
+        "giữ",
+        "lúa"
+      ],
+      "answer": "Tre giữ làng, giữ nước, giữ mái nhà tranh, giữ đồng lúa chín.",
+      "explanation": "Câu văn nổi tiếng của Thép Mới sử dụng điệp từ 'giữ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0771",
+      "question": "Sắp xếp các câu sau thành một đoạn văn hợp lí:",
+      "elements": [
+        "Đúng bảy giờ, em cùng bạn đi bộ đến trường.",
+        "Sau đó, em ăn sáng và chuẩn bị sách vở.",
+        "Sáng sớm, em thức dậy hít thở không khí trong lành."
+      ],
+      "answer": "Sáng sớm, em thức dậy hít thở không khí trong lành. Sau đó, em ăn sáng và chuẩn bị sách vở. Đúng bảy giờ, em cùng bạn đi bộ đến trường.",
+      "explanation": "Trình tự thời gian buổi sáng: thức dậy -> ăn sáng -> đi học."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0772",
+      "question": "Sắp xếp các tiếng sau thành câu giới thiệu nghề truyền thống:",
+      "elements": [
+        "lâu",
+        "ở",
+        "Nghề",
+        "Liêu",
+        "đời.",
+        "từ",
+        "rất",
+        "muối",
+        "làm",
+        "Bạc",
+        "đã",
+        "có"
+      ],
+      "answer": "Nghề làm muối ở Bạc Liêu đã có từ rất lâu đời.",
+      "explanation": "Câu hoàn chỉnh: 'Nghề làm muối ở Bạc Liêu đã có từ rất lâu đời.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "SX",
+      "questionId": "k5_c3_sx_0773",
+      "question": "Sắp xếp các tiếng sau thành câu miêu tả hạt muối:",
+      "elements": [
+        "muối",
+        "viên",
+        "lấp",
+        "Những",
+        "những",
+        "hạt",
+        "nhỏ.",
+        "tinh",
+        "kết",
+        "lánh",
+        "ngọc",
+        "như"
+      ],
+      "answer": "Những hạt muối kết tinh lấp lánh như những viên ngọc nhỏ.",
+      "explanation": "Câu hoàn chỉnh: 'Những hạt muối kết tinh lấp lánh như những viên ngọc nhỏ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0092",
+      "question": "Phân loại các câu sau vào hai nhóm: Câu đơn và Câu ghép.",
+      "words": [
+        "Trời mưa to nhưng chúng em vẫn đi học đúng giờ.",
+        "Mùa thu, bầu trời trong xanh và mát mẻ.",
+        "Mùa xuân đến, trăm hoa đua nở.",
+        "Bạn Lan và bạn Hoa đều rất chăm học."
+      ],
+      "groups": {
+        "G1": "Câu đơn",
+        "G2": "Câu ghép"
+      },
+      "answer": {
+        "G1": [
+          "Mùa thu, bầu trời trong xanh và mát mẻ.",
+          "Bạn Lan và bạn Hoa đều rất chăm học."
+        ],
+        "G2": [
+          "Trời mưa to nhưng chúng em vẫn đi học đúng giờ.",
+          "Mùa xuân đến, trăm hoa đua nở."
+        ]
+      },
+      "explanation": "Câu đơn có 1 cụm C-V; câu ghép có từ 2 cụm C-V không bao chứa nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0093",
+      "question": "Phân loại các cặp kết từ sau theo quan hệ ý nghĩa: Nguyên nhân - kết quả và Tương phản.",
+      "words": [
+        "vì ... nên ...",
+        "do ... nên ...",
+        "tuy ... nhưng ...",
+        "dù ... nhưng ...",
+        "mặc dù ... nhưng ...",
+        "nhờ ... mà ..."
+      ],
+      "groups": {
+        "G1": "Quan hệ nguyên nhân - kết quả",
+        "G2": "Quan hệ tương phản"
+      },
+      "answer": {
+        "G1": [
+          "vì ... nên ...",
+          "do ... nên ...",
+          "nhờ ... mà ..."
+        ],
+        "G2": [
+          "tuy ... nhưng ...",
+          "mặc dù ... nhưng ...",
+          "dù ... nhưng ..."
+        ]
+      },
+      "explanation": "Nhận diện cặp kết từ theo quan hệ ý nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0094",
+      "question": "Phân loại các câu sau theo phép liên kết câu: Liên kết bằng lặp từ ngữ và Liên kết bằng từ ngữ nối.",
+      "words": [
+        "Nhà em có cây bàng. Cây bàng tỏa bóng mát.",
+        "Bạn An chăm chỉ. Vì vậy, bạn đạt kết quả cao.",
+        "Hà Nội có nhiều hồ đẹp. Hồ nào cũng gắn với lịch sử.",
+        "Trời rất lạnh. Nhưng mọi người vẫn tập thể dục."
+      ],
+      "groups": {
+        "G1": "Liên kết bằng lặp từ ngữ",
+        "G2": "Liên kết bằng từ ngữ nối"
+      },
+      "answer": {
+        "G1": [
+          "Nhà em có cây bàng. Cây bàng tỏa bóng mát.",
+          "Hà Nội có nhiều hồ đẹp. Hồ nào cũng gắn với lịch sử."
+        ],
+        "G2": [
+          "Trời rất lạnh. Nhưng mọi người vẫn tập thể dục.",
+          "Bạn An chăm chỉ. Vì vậy, bạn đạt kết quả cao."
+        ]
+      },
+      "explanation": "Phân biệt phép lặp từ ngữ và phép nối câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0095",
+      "question": "Phân loại các từ sau vào hai nhóm: Đại từ và Kết từ.",
+      "words": [
+        "tuy",
+        "nếu",
+        "đây",
+        "vì",
+        "nhưng",
+        "họ",
+        "nào",
+        "chúng tôi"
+      ],
+      "groups": {
+        "G1": "Đại từ",
+        "G2": "Kết từ"
+      },
+      "answer": {
+        "G1": [
+          "chúng tôi",
+          "họ",
+          "nào",
+          "đây"
+        ],
+        "G2": [
+          "nhưng",
+          "tuy",
+          "nếu",
+          "vì"
+        ]
+      },
+      "explanation": "Đại từ dùng để xưng hô, hỏi, thay thế; kết từ dùng để nối."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0096",
+      "question": "Phân loại các cụm từ sau vào hai nhóm: Chứa từ 'mặt' mang nghĩa gốc và Chứa từ 'mặt' mang nghĩa chuyển.",
+      "words": [
+        "mặt đồng hồ",
+        "rửa mặt",
+        "gương mặt rạng rỡ",
+        "mặt sông phẳng lặng",
+        "mặt trời",
+        "khuôn mặt hiền hậu"
+      ],
+      "groups": {
+        "G1": "Nghĩa gốc",
+        "G2": "Nghĩa chuyển"
+      },
+      "answer": {
+        "G1": [
+          "rửa mặt",
+          "khuôn mặt hiền hậu",
+          "gương mặt rạng rỡ"
+        ],
+        "G2": [
+          "mặt trời",
+          "mặt đồng hồ",
+          "mặt sông phẳng lặng"
+        ]
+      },
+      "explanation": "Nghĩa gốc chỉ bộ phận cơ thể người; nghĩa chuyển chỉ bề mặt sự vật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0097",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ ghép có tiếng 'quốc' và Từ ghép có tiếng 'dân'.",
+      "words": [
+        "nhân dân",
+        "quốc gia",
+        "dân tộc",
+        "quốc ca",
+        "dân ca",
+        "quốc kì"
+      ],
+      "groups": {
+        "G1": "Từ ghép có tiếng 'quốc'",
+        "G2": "Từ ghép có tiếng 'dân'"
+      },
+      "answer": {
+        "G1": [
+          "quốc gia",
+          "quốc kì",
+          "quốc ca"
+        ],
+        "G2": [
+          "nhân dân",
+          "dân tộc",
+          "dân ca"
+        ]
+      },
+      "explanation": "Phân biệt hai họ từ Hán Việt quen thuộc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0098",
+      "question": "Phân loại các câu thơ sau theo biện pháp tu từ: Điệp ngữ và Nhân hóa.",
+      "words": [
+        "Yêu biết mấy những dòng sông, yêu biết mấy những cánh đồng.",
+        "Học, học nữa, học mãi.",
+        "Ông mặt trời thức dậy sớm mai.",
+        "Chị gió thì thầm bên hiên nhà."
+      ],
+      "groups": {
+        "G1": "Biện pháp Điệp ngữ",
+        "G2": "Biện pháp Nhân hóa"
+      },
+      "answer": {
+        "G1": [
+          "Học, học nữa, học mãi.",
+          "Yêu biết mấy những dòng sông, yêu biết mấy những cánh đồng."
+        ],
+        "G2": [
+          "Chị gió thì thầm bên hiên nhà.",
+          "Ông mặt trời thức dậy sớm mai."
+        ]
+      },
+      "explanation": "Điệp ngữ lặp lại từ ngữ nhấn mạnh ý; nhân hóa thổi hồn người vào vật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0099",
+      "question": "Phân loại các từ sau vào hai nhóm: Danh từ trừu tượng và Tính từ chỉ phẩm chất.",
+      "words": [
+        "khoan dung",
+        "niềm tin",
+        "kiên cường",
+        "khiêm tốn",
+        "ước mơ",
+        "hạnh phúc"
+      ],
+      "groups": {
+        "G1": "Danh từ trừu tượng",
+        "G2": "Tính từ chỉ phẩm chất"
+      },
+      "answer": {
+        "G1": [
+          "hạnh phúc",
+          "niềm tin",
+          "ước mơ"
+        ],
+        "G2": [
+          "kiên cường",
+          "khoan dung",
+          "khiêm tốn"
+        ]
+      },
+      "explanation": "Danh từ trừu tượng gọi tên khái niệm; tính từ chỉ tính cách, phẩm chất."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0100",
+      "question": "Phân loại các thành ngữ sau vào hai nhóm: Nói về lòng nhân ái và Nói về ý chí, nghị lực.",
+      "words": [
+        "Thương người như thể thương thân",
+        "Lá lành đùm lá rách",
+        "Lửa thử vàng, gian nan thử sức",
+        "Có chí thì nên"
+      ],
+      "groups": {
+        "G1": "Nói về lòng nhân ái",
+        "G2": "Nói về ý chí, nghị lực"
+      },
+      "answer": {
+        "G1": [
+          "Lá lành đùm lá rách",
+          "Thương người như thể thương thân"
+        ],
+        "G2": [
+          "Có chí thì nên",
+          "Lửa thử vàng, gian nan thử sức"
+        ]
+      },
+      "explanation": "Phân loại thành ngữ theo chủ đề ý nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0101",
+      "question": "Phân loại các từ ghép và từ láy sau vào hai nhóm: Viết đúng chính tả và Viết sai chính tả.",
+      "words": [
+        "giịu dàng",
+        "xáp nhập",
+        "sáp nhập",
+        "rạng ngời",
+        "dịu dàng",
+        "trau dồi",
+        "chau dồi",
+        "dạng ngời"
+      ],
+      "groups": {
+        "G1": "Viết đúng chính tả",
+        "G2": "Viết sai chính tả"
+      },
+      "answer": {
+        "G1": [
+          "sáp nhập",
+          "trau dồi",
+          "rạng ngời",
+          "dịu dàng"
+        ],
+        "G2": [
+          "xáp nhập",
+          "chau dồi",
+          "dạng ngời",
+          "giịu dàng"
+        ]
+      },
+      "explanation": "Kiểm tra chính tả các từ thường dùng trong bài văn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0102",
+      "question": "Phân loại các câu ghép sau theo cách nối vế câu: Nối trực tiếp bằng dấu phẩy và Nối bằng kết từ.",
+      "words": [
+        "Mùa xuân đến, hoa nở rực rỡ.",
+        "Vì em chăm học nên em tiến bộ.",
+        "Trời mưa to nhưng em vẫn đi học.",
+        "Gió thổi mạnh, lá rơi đầy sân."
+      ],
+      "groups": {
+        "G1": "Nối trực tiếp bằng dấu phẩy",
+        "G2": "Nối bằng kết từ"
+      },
+      "answer": {
+        "G1": [
+          "Gió thổi mạnh, lá rơi đầy sân.",
+          "Mùa xuân đến, hoa nở rực rỡ."
+        ],
+        "G2": [
+          "Trời mưa to nhưng em vẫn đi học.",
+          "Vì em chăm học nên em tiến bộ."
+        ]
+      },
+      "explanation": "Hai cách nối các vế câu ghép phổ biến."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0103",
+      "question": "Phân loại các cụm từ sau vào hai nhóm: Trạng ngữ chỉ nguyên nhân và Trạng ngữ chỉ mục đích.",
+      "words": [
+        "Vì mưa bão, chuyến bay bị hoãn.",
+        "Nhờ chăm chỉ, Lan đạt điểm cao.",
+        "Nhằm giúp bạn tiến bộ, cả tổ cùng ôn bài.",
+        "Để bảo vệ môi trường, chúng em trồng cây."
+      ],
+      "groups": {
+        "G1": "Trạng ngữ chỉ nguyên nhân",
+        "G2": "Trạng ngữ chỉ mục đích"
+      },
+      "answer": {
+        "G1": [
+          "Vì mưa bão, chuyến bay bị hoãn.",
+          "Nhờ chăm chỉ, Lan đạt điểm cao."
+        ],
+        "G2": [
+          "Để bảo vệ môi trường, chúng em trồng cây.",
+          "Nhằm giúp bạn tiến bộ, cả tổ cùng ôn bài."
+        ]
+      },
+      "explanation": "Nguyên nhân trả lời 'Vì sao?'; mục đích trả lời 'Để làm gì?'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_PHUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0104",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ láy và Từ ghép.",
+      "words": [
+        "bảng lảng",
+        "vi vu",
+        "phong cảnh",
+        "di sản",
+        "thành phố",
+        "thoang thoảng",
+        "lấp lánh",
+        "văn hóa"
+      ],
+      "groups": {
+        "G1": "Từ láy",
+        "G2": "Từ ghép"
+      },
+      "answer": {
+        "G1": [
+          "thoang thoảng",
+          "lấp lánh",
+          "vi vu",
+          "bảng lảng"
+        ],
+        "G2": [
+          "phong cảnh",
+          "di sản",
+          "thành phố",
+          "văn hóa"
+        ]
+      },
+      "explanation": "Phân biệt cấu tạo từ láy và từ ghép."
     }
   ]
 }

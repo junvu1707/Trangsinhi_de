@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_1_VONG_LOAI",
-  "totalQuestions": 2110,
+  "totalQuestions": 2170,
   "typeDistribution": {
-    "TN": 1286,
-    "CHON": 143,
-    "DT": 400,
-    "SX": 138,
-    "NOI": 143
+    "TN": 1301,
+    "CHON": 155,
+    "DT": 415,
+    "SX": 148,
+    "NOI": 151
   },
   "knowledgeSource": "Phạm vi kiến thức do người dùng cung cấp; câu hỏi bổ sung được biên soạn mới",
   "qualityReport": {
@@ -36476,6 +36476,1235 @@
       "answer": "A",
       "explanation": "Câu tục ngữ đầy đủ là: \"Cái nết đánh chết cái đẹp\".",
       "questionId": "k2_c1_tn_1286"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1287",
+      "question": "Tên con vật nào thích hợp để hoàn thành thành ngữ sau?\n\"Nhanh như (...)\"",
+      "options": {
+        "A": "cắt",
+        "B": "rùa",
+        "C": "sên",
+        "D": "gấu"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ đúng là 'Nhanh như cắt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1288",
+      "question": "Tên con vật nào thích hợp để hoàn thành thành ngữ sau?\n\"Chậm như (...)\"",
+      "options": {
+        "A": "sên",
+        "B": "hổ",
+        "C": "báo",
+        "D": "ngựa"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ đúng là 'Chậm như sên'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1289",
+      "question": "Tên con vật nào thích hợp để hoàn thành thành ngữ sau?\n\"Hiền như (...)\"",
+      "options": {
+        "A": "nai",
+        "B": "hổ",
+        "C": "sói",
+        "D": "báo"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ đúng là 'Hiền như nai'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1290",
+      "question": "Tên con vật nào thích hợp để hoàn thành thành ngữ sau?\n\"Khỏe như (...)\"",
+      "options": {
+        "A": "voi",
+        "B": "chuột",
+        "C": "kiến",
+        "D": "thỏ"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ đúng là 'Khỏe như voi'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1291",
+      "question": "Tên con vật nào thích hợp để hoàn thành thành ngữ sau?\n\"Hót như (...)\"",
+      "options": {
+        "A": "khướu",
+        "B": "vịt",
+        "C": "gà",
+        "D": "ngỗng"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ đúng là 'Hót như khướu'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1292",
+      "question": "Trong các từ \"bút chì, thước kẻ, tẩy, con mèo\", từ nào không cùng nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "bút chì",
+        "B": "thước kẻ",
+        "C": "tẩy",
+        "D": "con mèo"
+      },
+      "answer": "D",
+      "explanation": "'con mèo' là từ chỉ con vật, các từ còn lại chỉ đồ dùng học tập."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1293",
+      "question": "Trong các từ \"hoa hồng, hoa cúc, hoa sen, cái bàn\", từ nào không cùng nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "hoa hồng",
+        "B": "hoa cúc",
+        "C": "hoa sen",
+        "D": "cái bàn"
+      },
+      "answer": "D",
+      "explanation": "'cái bàn' là từ chỉ đồ vật, các từ còn lại chỉ loài hoa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1294",
+      "question": "Trong các từ \"chạy bộ, nhảy dây, đá cầu, quyển vở\", từ nào không cùng nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "chạy bộ",
+        "B": "nhảy dây",
+        "C": "đá cầu",
+        "D": "quyển vở"
+      },
+      "answer": "D",
+      "explanation": "'quyển vở' là từ chỉ đồ vật, các từ còn lại chỉ hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1295",
+      "question": "Trong các từ \"xanh biếc, đỏ thắm, vàng tươi, viết bài\", từ nào không cùng nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "xanh biếc",
+        "B": "đỏ thắm",
+        "C": "vàng tươi",
+        "D": "viết bài"
+      },
+      "answer": "D",
+      "explanation": "'viết bài' là từ chỉ hoạt động, các từ còn lại chỉ màu sắc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1296",
+      "question": "Trong các từ \"cô giáo, bác sĩ, bộ đội, quả cam\", từ nào không cùng nhóm nghĩa với các từ còn lại?",
+      "options": {
+        "A": "cô giáo",
+        "B": "bác sĩ",
+        "C": "bộ đội",
+        "D": "quả cam"
+      },
+      "answer": "D",
+      "explanation": "'quả cam' là từ chỉ quả, các từ còn lại chỉ nghề nghiệp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1297",
+      "question": "Câu văn \"Tớ là Minh Anh, học sinh lớp 2A.\" dùng để làm gì?",
+      "options": {
+        "A": "Giới thiệu về bản thân",
+        "B": "Hỏi thăm bạn bè",
+        "C": "Kể về một đồ chơi",
+        "D": "Miêu tả cảnh đẹp"
+      },
+      "answer": "A",
+      "explanation": "Câu văn dùng để giới thiệu tên và lớp của bản thân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1298",
+      "question": "Câu văn \"Chiếc cặp sách này là món quà bà tặng em ngày khai giảng.\" dùng để làm gì?",
+      "options": {
+        "A": "Giới thiệu một đồ vật",
+        "B": "Giới thiệu một người thân",
+        "C": "Hỏi về ngày khai giảng",
+        "D": "Miêu tả ngôi trường"
+      },
+      "answer": "A",
+      "explanation": "Câu văn dùng để giới thiệu chiếc cặp sách."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1299",
+      "question": "Từ \"tí tách\" trong câu \"Hạt mưa rơi tí tách trên mái ngói.\" là từ chỉ gì?",
+      "options": {
+        "A": "Âm thanh",
+        "B": "Màu sắc",
+        "C": "Hình dáng",
+        "D": "Hương vị"
+      },
+      "answer": "A",
+      "explanation": "'tí tách' là từ gợi tả âm thanh của hạt mưa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1300",
+      "question": "Từ \"tròn xoe\" trong câu \"Đôi mắt chú mèo tròn xoe như hai hòn bi ve.\" là từ chỉ gì?",
+      "options": {
+        "A": "Hình dáng",
+        "B": "Âm thanh",
+        "C": "Hoạt động",
+        "D": "Màu sắc"
+      },
+      "answer": "A",
+      "explanation": "'tròn xoe' là từ chỉ hình dáng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "TN",
+      "questionId": "k2_c1_tn_1301",
+      "question": "Giải câu đố sau:\n\"Da cóc mà bọc bột lọc / Bột lọc mà bọc hòn than.\" Là quả gì?",
+      "options": {
+        "A": "Quả nhãn",
+        "B": "Quả cam",
+        "C": "Quả xoài",
+        "D": "Quả dưa"
+      },
+      "answer": "A",
+      "explanation": "Quả nhãn có vỏ sần, cùi trắng và hạt đen."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0401",
+      "question": "Điền dấu câu thích hợp kết thúc câu sau: \"Hôm nay trời nắng đẹp(...)\"",
+      "blankAnswer": ".",
+      "answer": ".",
+      "explanation": "Đây là câu kể nên kết thúc bằng dấu chấm (.)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0402",
+      "question": "Điền dấu câu thích hợp kết thúc câu hỏi sau: \"Cậu đã làm xong bài tập chưa(...)\"",
+      "blankAnswer": "?",
+      "answer": "?",
+      "explanation": "Đây là câu hỏi nên kết thúc bằng dấu chấm hỏi (?)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0403",
+      "question": "Điền dấu câu thích hợp kết thúc câu cảm sau: \"Ôi, bông hoa hồng này đẹp quá(...)\"",
+      "blankAnswer": "!",
+      "answer": "!",
+      "explanation": "Đây là câu bộc lộ cảm xúc nên kết thúc bằng dấu chấm than (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0404",
+      "question": "Điền dấu câu thích hợp vào chỗ trống để ngăn cách các từ cùng loại:\n\"Trên bàn có sách(...) vở và bút mực.\"",
+      "blankAnswer": ",",
+      "answer": ",",
+      "explanation": "Dùng dấu phẩy (,) để ngăn cách các bộ phận liệt kê."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0405",
+      "question": "Điền dấu câu thích hợp vào chỗ trống:\n\"Em thích học môn Tiếng Việt(...) Toán và Tự nhiên.\"",
+      "blankAnswer": ",",
+      "answer": ",",
+      "explanation": "Dùng dấu phẩy (,) để ngăn cách các môn học."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0406",
+      "question": "Điền 'ng' hoặc 'ngh' vào chỗ trống: \"Bé cùng mẹ đi siêu thị mua (...)ô và cà chua.\"",
+      "blankAnswer": "ng",
+      "answer": "ng",
+      "explanation": "Trước âm 'ô' ta viết 'ng' → 'ngô'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0407",
+      "question": "Điền 'ng' hoặc 'ngh' vào chỗ trống: \"Mẹ mua củ (...)ệ vàng về kho cá.\"",
+      "blankAnswer": "ngh",
+      "answer": "ngh",
+      "explanation": "Trước âm 'ê' ta viết 'ngh' → 'nghệ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0408",
+      "question": "Điền 'l' hoặc 'n' vào chỗ trống: \"Chiếc (...)ón lá của bà che nắng rất mát.\"",
+      "blankAnswer": "n",
+      "answer": "n",
+      "explanation": "Từ đúng chính tả là 'nón lá', điền 'n'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0409",
+      "question": "Điền 'l' hoặc 'n' vào chỗ trống: \"Cây bàng tỏa bóng mát rợp sân trường ngày (...)ắng.\"",
+      "blankAnswer": "n",
+      "answer": "n",
+      "explanation": "Từ đúng chính tả là 'nắng', điền 'n'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0410",
+      "question": "Điền 'l' hoặc 'n' vào chỗ trống: \"Những chiếc (...)á non xanh mướt đong đưa trong gió.\"",
+      "blankAnswer": "l",
+      "answer": "l",
+      "explanation": "Từ đúng chính tả là 'lá', điền 'l'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0411",
+      "question": "Cho câu văn: \"Con mèo và chú chó đang nằm sưởi nắng.\"\nCâu văn trên có bao nhiêu từ ngữ chỉ con vật?",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Có 2 từ chỉ con vật là: con mèo, chú chó."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0412",
+      "question": "Cho câu văn: \"Trên bàn học có quyển sách, cái thước và chiếc bút.\"\nCâu văn trên có bao nhiêu từ ngữ chỉ đồ vật?",
+      "blankAnswer": "4",
+      "answer": "4",
+      "explanation": "Có 4 từ chỉ đồ vật là: bàn học, quyển sách, cái thước, chiếc bút."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0413",
+      "question": "Cho câu văn: \"Buổi sáng, bé đánh răng, rửa mặt rồi ăn sáng.\"\nCâu văn trên có bao nhiêu từ ngữ chỉ hoạt động?",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 từ chỉ hoạt động là: đánh răng, rửa mặt, ăn sáng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0414",
+      "question": "Cho câu văn: \"Đàn gà con chạy nhảy quanh sân tìm mồi.\"\nCâu văn trên có bao nhiêu từ ngữ chỉ hoạt động?",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Có 2 từ chỉ hoạt động là: chạy nhảy, tìm mồi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "DT",
+      "questionId": "k2_c1_dt_0415",
+      "question": "Cho câu văn: \"Vườn nhà bà có cây xoài, cây ổi và cây cam.\"\nCâu văn trên có bao nhiêu từ ngữ chỉ loài cây?",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 từ chỉ loài cây là: cây xoài, cây ổi, cây cam."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0144",
+      "question": "Ghép hai tiếng với nhau để tạo thành từ hoàn chỉnh:",
+      "columnA": {
+        "1": "hiếu",
+        "2": "lanh",
+        "3": "nhanh"
+      },
+      "columnB": {
+        "A": "lợi",
+        "B": "nhẹn",
+        "C": "động"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: hiếu - động, lanh - lợi, nhanh - nhẹn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0145",
+      "question": "Ghép hai tiếng với nhau để tạo thành từ hoàn chỉnh:",
+      "columnA": {
+        "1": "siêng",
+        "2": "hoạt",
+        "3": "chăm"
+      },
+      "columnB": {
+        "A": "bát",
+        "B": "chỉ",
+        "C": "năng"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: siêng - năng, hoạt - bát, chăm - chỉ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0146",
+      "question": "Ghép hai tiếng với nhau để tạo thành từ hoàn chỉnh:",
+      "columnA": {
+        "1": "hài",
+        "2": "dũng",
+        "3": "thật"
+      },
+      "columnB": {
+        "A": "cảm",
+        "B": "thà",
+        "C": "hước"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: hài - hước, dũng - cảm, thật - thà."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0147",
+      "question": "Ghép nội dung ở hai vế để tạo thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Nhường cơm",
+        "2": "Chia ngọt",
+        "3": "Yêu nước"
+      },
+      "columnB": {
+        "A": "sẻ bùi",
+        "B": "thương nòi",
+        "C": "sẻ áo"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: Nhường cơm - sẻ áo, Chia ngọt - sẻ bùi, Yêu nước - thương nòi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0148",
+      "question": "Ghép nội dung ở hai vế để tạo thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Đồng sức",
+        "2": "Đồng cam",
+        "3": "Kề vai"
+      },
+      "columnB": {
+        "A": "cộng khổ",
+        "B": "sát cánh",
+        "C": "đồng lòng"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: Đồng sức - đồng lòng, Đồng cam - cộng khổ, Kề vai - sát cánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0149",
+      "question": "Nối thành viên trong gia đình với việc làm phù hợp:",
+      "columnA": {
+        "1": "Bố",
+        "2": "Mẹ",
+        "3": "Con gái"
+      },
+      "columnB": {
+        "A": "rán cá thơm lừng",
+        "B": "lau bàn thật sạch",
+        "C": "thái thịt thành từng miếng nhỏ"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: Bố thái thịt, Mẹ rán cá, Con gái lau bàn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0150",
+      "question": "Nối đồ vật với công dụng phù hợp:",
+      "columnA": {
+        "1": "Bút mực",
+        "2": "Sáp màu",
+        "3": "Quyển sổ"
+      },
+      "columnB": {
+        "A": "dùng để tô tranh",
+        "B": "dùng để ghi chép",
+        "C": "dùng để viết chữ"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: Bút mực - viết chữ, Sáp màu - tô tranh, Quyển sổ - ghi chép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "NOI",
+      "questionId": "k2_c1_noi_0151",
+      "question": "Nối từ chỉ sự vật với từ chỉ âm thanh phù hợp:",
+      "columnA": {
+        "1": "Dòng suối",
+        "2": "Tiếng trống",
+        "3": "Cơn mưa"
+      },
+      "columnB": {
+        "A": "kêu tùng tùng",
+        "B": "rơi tí tách",
+        "C": "chảy róc rách"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: Dòng suối - róc rách, Tiếng trống - tùng tùng, Cơn mưa - tí tách."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0139",
+      "question": "Sắp xếp các tên riêng sau theo đúng thứ tự xuất hiện trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Ân",
+        "Bắc",
+        "Khánh",
+        "Na",
+        "Hải"
+      ],
+      "answer": "Ân, Bắc, Hải, Khánh, Na",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, thứ tự đúng là: Ân, Bắc, Hải, Khánh, Na."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0140",
+      "question": "Sắp xếp các tên riêng sau theo đúng thứ tự xuất hiện trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Duân",
+        "Hùng",
+        "Sơn",
+        "Nam",
+        "Việt"
+      ],
+      "answer": "Duân, Hùng, Nam, Sơn, Việt",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, thứ tự đúng là: Duân, Hùng, Nam, Sơn, Việt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0141",
+      "question": "Sắp xếp các tên riêng sau theo đúng thứ tự xuất hiện trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Chi",
+        "Dung",
+        "Giang",
+        "Lan",
+        "Tâm"
+      ],
+      "answer": "Chi, Dung, Giang, Lan, Tâm",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, thứ tự đúng là: Chi, Dung, Giang, Lan, Tâm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0142",
+      "question": "Sắp xếp các tên riêng sau theo đúng thứ tự xuất hiện trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Đức",
+        "Hà",
+        "Kiên",
+        "Minh",
+        "Tuấn"
+      ],
+      "answer": "Đức, Hà, Kiên, Minh, Tuấn",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, thứ tự đúng là: Đức, Hà, Kiên, Minh, Tuấn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0143",
+      "question": "Sắp xếp các tên riêng sau theo đúng thứ tự xuất hiện trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Bình",
+        "Cúc",
+        "Đạt",
+        "Oanh",
+        "Quang"
+      ],
+      "answer": "Bình, Cúc, Đạt, Oanh, Quang",
+      "explanation": "Theo thứ tự bảng chữ cái tiếng Việt, thứ tự đúng là: Bình, Cúc, Đạt, Oanh, Quang."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0144",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "ơ",
+        "N",
+        "g",
+        "y",
+        "h",
+        "t",
+        "â"
+      ],
+      "answer": "Ngây thơ",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Ngây thơ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0145",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "h",
+        "ă",
+        "C",
+        "m",
+        "c",
+        "h",
+        "ỉ"
+      ],
+      "answer": "Chăm chỉ",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Chăm chỉ\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0146",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "N",
+        "h",
+        "a",
+        "n",
+        "h",
+        "n",
+        "h",
+        "ẹ",
+        "n"
+      ],
+      "answer": "Nhanh nhẹn",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Nhanh nhẹn\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0147",
+      "question": "Hãy sắp xếp các tiếng/từ sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "mưa",
+        "Nắng",
+        "tốt",
+        "lúa.",
+        "tốt",
+        "dưa,"
+      ],
+      "answer": "Nắng tốt dưa, mưa tốt lúa.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Nắng tốt dưa, mưa tốt lúa.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "SX",
+      "questionId": "k2_c1_sx_0148",
+      "question": "Hãy sắp xếp các tiếng/từ sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Thua",
+        "này,",
+        "khác.",
+        "keo",
+        "keo",
+        "bày"
+      ],
+      "answer": "Thua keo này, bày keo khác.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Thua keo này, bày keo khác.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0144",
+      "question": "Xếp các dòng sau vào nhóm thích hợp theo dấu câu kết thúc:",
+      "words": [
+        "Ôi, chỗ này ở gần đường tàu, nguy hiểm quá",
+        "Chúng ta phải làm gì khi đèn giao thông chuyển sang màu đỏ",
+        "Đường phố dịp lễ đông đúc, nhộn nhịp làm sao",
+        "Cậu có phải thắt dây an toàn khi đi máy bay không",
+        "Chao ôi, bầu trời mùa thu đẹp tuyệt vời",
+        "Bạn có thích đọc truyện cổ tích không"
+      ],
+      "groups": {
+        "G1": "Kết thúc bằng dấu chấm hỏi (?)",
+        "G2": "Kết thúc bằng dấu chấm than (!)"
+      },
+      "answer": {
+        "G1": [
+          "Chúng ta phải làm gì khi đèn giao thông chuyển sang màu đỏ",
+          "Cậu có phải thắt dây an toàn khi đi máy bay không",
+          "Bạn có thích đọc truyện cổ tích không"
+        ],
+        "G2": [
+          "Ôi, chỗ này ở gần đường tàu, nguy hiểm quá",
+          "Đường phố dịp lễ đông đúc, nhộn nhịp làm sao",
+          "Chao ôi, bầu trời mùa thu đẹp tuyệt vời"
+        ]
+      },
+      "explanation": "Câu hỏi kết thúc bằng (?), câu bộc lộ cảm xúc kết thúc bằng (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0145",
+      "question": "Xếp các dòng sau vào nhóm thích hợp theo dấu câu kết thúc:",
+      "words": [
+        "Ôi, hàng cây xanh mát quá",
+        "Tại sao chúng ta phải bảo vệ môi trường",
+        "Không khí ở đây trong lành biết bao",
+        "Cậu có biết phân loại rác không"
+      ],
+      "groups": {
+        "G1": "Kết thúc bằng dấu chấm hỏi (?)",
+        "G2": "Kết thúc bằng dấu chấm than (!)"
+      },
+      "answer": {
+        "G1": [
+          "Tại sao chúng ta phải bảo vệ môi trường",
+          "Cậu có biết phân loại rác không"
+        ],
+        "G2": [
+          "Ôi, hàng cây xanh mát quá",
+          "Không khí ở đây trong lành biết bao"
+        ]
+      },
+      "explanation": "Câu hỏi kết thúc bằng (?), câu cảm kết thúc bằng (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0146",
+      "question": "Xếp các từ ngữ sau vào 2 nhóm: Bắt đầu bằng 'ch' và Bắt đầu bằng 'tr':",
+      "words": [
+        "bức tranh",
+        "chuông đồng",
+        "cái trống",
+        "chổi rơm",
+        "chong chóng",
+        "cái chảo"
+      ],
+      "groups": {
+        "G1": "Bắt đầu bằng 'ch'",
+        "G2": "Bắt đầu bằng 'tr'"
+      },
+      "answer": {
+        "G1": [
+          "chuông đồng",
+          "chổi rơm",
+          "chong chóng",
+          "cái chảo"
+        ],
+        "G2": [
+          "bức tranh",
+          "cái trống"
+        ]
+      },
+      "explanation": "Nhóm 'ch': chuông đồng, chổi rơm, chong chóng, cái chảo. Nhóm 'tr': bức tranh, cái trống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0147",
+      "question": "Xếp các từ ngữ sau vào 2 nhóm: Bắt đầu bằng 'l' và Bắt đầu bằng 'n':",
+      "words": [
+        "nón lá",
+        "cái lược",
+        "cái nơ",
+        "tờ lịch",
+        "cái loa",
+        "lò vi sóng"
+      ],
+      "groups": {
+        "G1": "Bắt đầu bằng 'l'",
+        "G2": "Bắt đầu bằng 'n'"
+      },
+      "answer": {
+        "G1": [
+          "cái lược",
+          "tờ lịch",
+          "cái loa",
+          "lò vi sóng"
+        ],
+        "G2": [
+          "nón lá",
+          "cái nơ"
+        ]
+      },
+      "explanation": "Nhóm 'l': cái lược, tờ lịch, cái loa, lò vi sóng. Nhóm 'n': nón lá, cái nơ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0148",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "nhỏ bé",
+        "đại bàng",
+        "xây tổ",
+        "xinh xắn",
+        "họa mi",
+        "bay lượn",
+        "oai phong",
+        "vàng anh",
+        "kiếm mồi"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "đại bàng",
+          "họa mi",
+          "vàng anh"
+        ],
+        "G2": [
+          "xây tổ",
+          "bay lượn",
+          "kiếm mồi"
+        ],
+        "G3": [
+          "nhỏ bé",
+          "xinh xắn",
+          "oai phong"
+        ]
+      },
+      "explanation": "Sự vật: đại bàng, họa mi, vàng anh. Hoạt động: xây tổ, bay lượn, kiếm mồi. Đặc điểm: nhỏ bé, xinh xắn, oai phong."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0149",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "bổ dưỡng",
+        "nước ngọt",
+        "nấu ăn",
+        "ngọt lịm",
+        "kẹo dẻo",
+        "nướng thịt",
+        "thơm ngon",
+        "bánh bao",
+        "làm bánh"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "nước ngọt",
+          "kẹo dẻo",
+          "bánh bao"
+        ],
+        "G2": [
+          "nấu ăn",
+          "nướng thịt",
+          "làm bánh"
+        ],
+        "G3": [
+          "bổ dưỡng",
+          "ngọt lịm",
+          "thơm ngon"
+        ]
+      },
+      "explanation": "Sự vật: nước ngọt, kẹo dẻo, bánh bao. Hoạt động: nấu ăn, nướng thịt, làm bánh. Đặc điểm: bổ dưỡng, ngọt lịm, thơm ngon."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0150",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "công viên",
+        "bóng bàn",
+        "vợt bóng bàn",
+        "sân bóng",
+        "bóng chày",
+        "quả bóng",
+        "nhà thi đấu",
+        "bóng chuyền",
+        "cung tên"
+      ],
+      "groups": {
+        "G1": "Từ chỉ môn thể thao",
+        "G2": "Từ chỉ dụng cụ chơi thể thao",
+        "G3": "Từ chỉ địa điểm chơi thể thao"
+      },
+      "answer": {
+        "G1": [
+          "bóng bàn",
+          "bóng chày",
+          "bóng chuyền"
+        ],
+        "G2": [
+          "vợt bóng bàn",
+          "quả bóng",
+          "cung tên"
+        ],
+        "G3": [
+          "công viên",
+          "sân bóng",
+          "nhà thi đấu"
+        ]
+      },
+      "explanation": "Môn thể thao: bóng bàn, bóng chày, bóng chuyền. Dụng cụ: vợt bóng bàn, quả bóng, cung tên. Địa điểm: công viên, sân bóng, nhà thi đấu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0151",
+      "question": "Xếp các câu sau vào 3 nhóm thích hợp:",
+      "words": [
+        "Phố cổ Hoa Lư ban đêm đẹp lung linh, huyền ảo.",
+        "Hang Múa là điểm đến được rất nhiều du khách yêu thích.",
+        "Du khách ghé thăm chùa Bái Đính.",
+        "Sông nước Tràng An trong xanh, thơ mộng.",
+        "Cố đô Hoa Lư là di tích nổi tiếng ở tỉnh Ninh Bình.",
+        "Bố mua cơm cháy làm quà cho mọi người."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Hang Múa là điểm đến được rất nhiều du khách yêu thích.",
+          "Cố đô Hoa Lư là di tích nổi tiếng ở tỉnh Ninh Bình."
+        ],
+        "G2": [
+          "Du khách ghé thăm chùa Bái Đính.",
+          "Bố mua cơm cháy làm quà cho mọi người."
+        ],
+        "G3": [
+          "Phố cổ Hoa Lư ban đêm đẹp lung linh, huyền ảo.",
+          "Sông nước Tràng An trong xanh, thơ mộng."
+        ]
+      },
+      "explanation": "Câu giới thiệu có từ 'là'; câu nêu hoạt động kể việc làm; câu nêu đặc điểm miêu tả vẻ đẹp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0152",
+      "question": "Xếp các câu sau vào 3 nhóm thích hợp:",
+      "words": [
+        "Món bánh nậm mềm, ngon và thơm mùi tôm, hành.",
+        "Cầu Rồng là cây cầu nổi tiếng ở Đà Nẵng.",
+        "Cả nhà em đến thăm chùa Linh Ứng vào sáng sớm.",
+        "Bãi tắm Mỹ Khê rất đẹp và trong xanh.",
+        "Đà Nẵng là thành phố được nhiều du khách yêu thích.",
+        "Em và bố mẹ dậy sớm để ra biển đón bình minh."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Cầu Rồng là cây cầu nổi tiếng ở Đà Nẵng.",
+          "Đà Nẵng là thành phố được nhiều du khách yêu thích."
+        ],
+        "G2": [
+          "Cả nhà em đến thăm chùa Linh Ứng vào sáng sớm.",
+          "Em và bố mẹ dậy sớm để ra biển đón bình minh."
+        ],
+        "G3": [
+          "Món bánh nậm mềm, ngon và thơm mùi tôm, hành.",
+          "Bãi tắm Mỹ Khê rất đẹp và trong xanh."
+        ]
+      },
+      "explanation": "Phân loại chuẩn theo 3 kiểu câu Lớp 2."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0153",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "chăm chỉ",
+        "bút chì",
+        "viết bài",
+        "ngoan ngoãn",
+        "thước kẻ",
+        "đọc sách",
+        "lễ phép",
+        "cặp sách",
+        "giơ tay"
+      ],
+      "groups": {
+        "G1": "Từ chỉ đồ dùng học tập",
+        "G2": "Từ chỉ hoạt động học tập",
+        "G3": "Từ chỉ phẩm chất học sinh"
+      },
+      "answer": {
+        "G1": [
+          "bút chì",
+          "thước kẻ",
+          "cặp sách"
+        ],
+        "G2": [
+          "viết bài",
+          "đọc sách",
+          "giơ tay"
+        ],
+        "G3": [
+          "chăm chỉ",
+          "ngoan ngoãn",
+          "lễ phép"
+        ]
+      },
+      "explanation": "Đồ dùng: bút chì, thước kẻ, cặp sách. Hoạt động: viết bài, đọc sách, giơ tay. Phẩm chất: chăm chỉ, ngoan ngoãn, lễ phép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0154",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "tưới nước",
+        "hoa mai",
+        "vàng rực",
+        "nhổ cỏ",
+        "hoa đào",
+        "hồng phai",
+        "bón phân",
+        "hoa cúc",
+        "trắng muốt"
+      ],
+      "groups": {
+        "G1": "Từ chỉ loài hoa",
+        "G2": "Từ chỉ màu sắc",
+        "G3": "Từ chỉ hoạt động chăm cây"
+      },
+      "answer": {
+        "G1": [
+          "hoa mai",
+          "hoa đào",
+          "hoa cúc"
+        ],
+        "G2": [
+          "vàng rực",
+          "hồng phai",
+          "trắng muốt"
+        ],
+        "G3": [
+          "tưới nước",
+          "nhổ cỏ",
+          "bón phân"
+        ]
+      },
+      "explanation": "Loài hoa: mai, đào, cúc. Màu sắc: vàng rực, hồng phai, trắng muốt. Hoạt động: tưới nước, nhổ cỏ, bón phân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_1_VONG_LOAI",
+      "type": "CHON",
+      "questionId": "k2_c1_chon_0155",
+      "question": "Xếp các từ ngữ sau vào 3 nhóm thích hợp:",
+      "words": [
+        "hiền hậu",
+        "ông nội",
+        "yêu thương",
+        "ân cần",
+        "bà ngoại",
+        "kính trọng",
+        "vui tính",
+        "cô út",
+        "quan tâm"
+      ],
+      "groups": {
+        "G1": "Từ chỉ người thân",
+        "G2": "Từ chỉ tình cảm gia đình",
+        "G3": "Từ chỉ đặc điểm tính nết"
+      },
+      "answer": {
+        "G1": [
+          "ông nội",
+          "bà ngoại",
+          "cô út"
+        ],
+        "G2": [
+          "yêu thương",
+          "kính trọng",
+          "quan tâm"
+        ],
+        "G3": [
+          "hiền hậu",
+          "ân cần",
+          "vui tính"
+        ]
+      },
+      "explanation": "Người thân: ông nội, bà ngoại, cô út. Tình cảm: yêu thương, kính trọng, quan tâm. Tính nết: hiền hậu, ân cần, vui tính."
     }
   ]
 }

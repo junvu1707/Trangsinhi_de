@@ -4,13 +4,13 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1000,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 795,
+  "totalQuestions": 895,
   "typeDistribution": {
-    "TN": 625,
-    "DT": 86,
-    "SX": 44,
-    "NOI": 38,
-    "CHON": 2
+    "TN": 640,
+    "DT": 111,
+    "SX": 59,
+    "NOI": 53,
+    "CHON": 32
   },
   "knowledgeSource": "Nội dung nhập trực tiếp",
   "sampleExamReport": {
@@ -12855,6 +12855,2291 @@
       "answer": "B",
       "explanation": "\"Ếch ngồi đáy giếng\" phê phán người có tầm nhìn hạn hẹp nhưng lại chủ quan, kiêu ngạo.",
       "questionId": "k3_c3_tn_1801"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1802",
+      "question": "Đọc đoạn văn sau và chọn đáp án đúng:\n(1) Cánh đồng muối quê em vào buổi trưa như một tấm gương khổng lồ phản chiếu ánh mặt trời. (2) Những ô muối trắng tinh xếp đều tăm tắp thẳng hàng. (3) Các cô bác diêm dân đội nón lá, cần mẫn cào muối thành từng ụ cao. (4) Giọt mồ hôi rơi trên khuôn mặt rám nắng nhưng nụ cười vẫn rạng rỡ. (5) Nghề làm muối tuy vất vả nhưng đã nuôi sống biết bao thế hệ người dân vùng biển.",
+      "options": {
+        "A": "Câu (1) sử dụng biện pháp so sánh, câu (3) là câu nêu hoạt động.",
+        "B": "Câu (2) là câu giới thiệu.",
+        "C": "Từ 'trắng tinh, cần mẫn' là từ chỉ sự vật.",
+        "D": "Câu (5) sử dụng biện pháp so sánh."
+      },
+      "answer": "A",
+      "explanation": "Câu (1) so sánh cánh đồng muối 'như một tấm gương khổng lồ'; câu (3) kể hoạt động cào muối."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1803",
+      "question": "Đọc đoạn văn sau và chọn đáp án đúng:\n(1) Làng gốm Bát Tràng là một làng nghề truyền thống nổi tiếng lâu đời ở Hà Nội. (2) Dưới bàn tay khéo léo của người thợ, đất sét thô sơ biến thành những bình hoa tinh xảo. (3) Những chiếc bình gốm sau khi nung có màu men sáng bóng và bền đẹp. (4) Khách tham quan rất thích tự tay nặn thử một sản phẩm gốm nhỏ xinh. (5) Mỗi món đồ gốm đều mang trong mình tâm huyết và sự sáng tạo của người nghệ nhân.",
+      "options": {
+        "A": "Câu (1) là câu giới thiệu, câu (3) nêu đặc điểm, câu (4) nêu hoạt động.",
+        "B": "Câu (2) là câu giới thiệu.",
+        "C": "Từ 'khéo léo, tinh xảo' là từ chỉ hoạt động.",
+        "D": "Đoạn văn có 2 câu sử dụng biện pháp so sánh."
+      },
+      "answer": "A",
+      "explanation": "Câu (1) giới thiệu làng gốm, câu (3) tả màu men sáng bóng bền đẹp, câu (4) kể hoạt động nặn thử gốm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1804",
+      "question": "Đọc đoạn văn sau và chọn đáp án đúng:\n(1) Mùa nước nổi ở miền Tây mang theo biết bao sản vật quý giá từ thiên nhiên. (2) Những bông điên điển vàng rực nở dọc hai bên bờ kênh như dải hoa rực rỡ. (3) Người dân chèo xuồng hái bông điên điển và giăng lưới bắt cá linh. (4) Chợ nổi buổi sáng sớm tấp nập tiếng nói cười của người mua kẻ bán. (5) Mùa nước nổi là nét văn hóa đặc sắc không thể quên của vùng đất phương Nam.",
+      "options": {
+        "A": "Câu (2) sử dụng biện pháp so sánh, câu (5) là câu giới thiệu.",
+        "B": "Câu (1) là câu giới thiệu.",
+        "C": "Từ 'vàng rực, tấp nập' là từ chỉ sự vật.",
+        "D": "Câu (3) là câu nêu đặc điểm."
+      },
+      "answer": "A",
+      "explanation": "Câu (2) so sánh hoa điên điển 'như dải hoa rực rỡ'; câu (5) giới thiệu mùa nước nổi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1805",
+      "question": "Đọc đoạn văn sau và chọn đáp án đúng:\n(1) Thác Bản Giốc là một trong những thác nước hùng vĩ và đẹp nhất nước ta. (2) Từ trên cao, dòng nước trắng xóa đổ xuống tung bọt trắng như màn sương mờ ảo. (3) Tiếng thác đổ ầm ầm vang vọng khắp núi rừng biên cương. (4) Hai bên bờ thác, thảm cỏ xanh mướt trải dài dưới ánh nắng chan hòa. (5) Du khách đến đây đều trầm trồ trước vẻ đẹp kỳ vĩ của thiên nhiên.",
+      "options": {
+        "A": "Câu (1) là câu giới thiệu, câu (2) có hình ảnh so sánh.",
+        "B": "Câu (3) là câu giới thiệu.",
+        "C": "Từ 'hùng vĩ, trắng xóa' là từ chỉ hoạt động.",
+        "D": "Câu (5) là câu giới thiệu."
+      },
+      "answer": "A",
+      "explanation": "Câu (1) giới thiệu Thác Bản Giốc; câu (2) so sánh bọt nước 'như màn sương mờ ảo'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1806",
+      "question": "Đọc đoạn văn sau và chọn đáp án đúng:\n(1) Đêm trăng trên rừng cọ quê em thật yên tĩnh và thơ mộng. (2) Ánh trăng vàng dịu dàng rải xuống từng tàu lá cọ xòe tròn như chiếc ô. (3) Tiếng gió thổi xào xạc qua tán lá nghe như lời thì thầm của núi rừng. (4) Dưới hiên nhà, ông nội kể cho em nghe những câu chuyện ngày xưa. (5) Kỷ niệm tuổi thơ bên rừng cọ mãi là ký ức đẹp trong tâm trí em.",
+      "options": {
+        "A": "Câu (2) và (3) đều có sử dụng biện pháp so sánh.",
+        "B": "Câu (1) là câu giới thiệu.",
+        "C": "Câu (4) là câu nêu đặc điểm.",
+        "D": "Từ 'yên tĩnh, thơ mộng' là từ chỉ hoạt động."
+      },
+      "answer": "A",
+      "explanation": "Câu (2) so sánh lá cọ 'như chiếc ô'; câu (3) so sánh tiếng gió 'như lời thì thầm'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1807",
+      "question": "Trong câu thơ \"Những ngôi sao thức ngoài kia / Chẳng bằng mẹ đã thức vì chúng con\" (Trần Quốc Minh), tác giả so sánh điều gì?",
+      "options": {
+        "A": "Sự thức khuya của mẹ với những ngôi sao",
+        "B": "Ngôi sao với ánh đèn",
+        "C": "Giấc ngủ của con với ngôi sao",
+        "D": "Mẹ với bầu trời đêm"
+      },
+      "answer": "A",
+      "explanation": "Tác giả so sánh mức độ thức khuya chăm con của mẹ (chẳng bằng) với những ngôi sao."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1808",
+      "question": "Câu thơ nào dưới đây sử dụng biện pháp so sánh?",
+      "options": {
+        "A": "Dòng sông mới điệu làm sao / Nắng lên mặc áo lụa đào thướt tha.",
+        "B": "Mặt trời mọc ở đằng đông / Tỏa tia nắng ấm hồng hồng ban mai.",
+        "C": "Quê hương là con diều biếc / Tuổi thơ con thả trên đồng.",
+        "D": "Đêm khuya tiếng dế kêu vang / Gọi mùa thu đến dịu dàng bên hiên."
+      },
+      "answer": "C",
+      "explanation": "'Quê hương' được so sánh với 'con diều biếc' qua từ 'là'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1809",
+      "question": "Câu văn nào dưới đây dùng từ ghép chưa hợp lí?",
+      "options": {
+        "A": "Bạn Nam có tinh thần dũng cảm khi bênh vực lẽ phải.",
+        "B": "Cô giáo khen em có nhiều tiến bộ trong học tập.",
+        "C": "Cơn gió thổi nhẹ nhàng làm mặt hồ gợn sóng lăn tăn.",
+        "D": "Bức tranh phong cảnh này nghe rất êm tai và dịu nhẹ."
+      },
+      "answer": "D",
+      "explanation": "'êm tai' dùng cho âm thanh, không dùng để nhận xét bức tranh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1810",
+      "question": "Thành ngữ nào nói về tinh thần đoàn kết, đồng lòng vượt qua khó khăn?",
+      "options": {
+        "A": "Đồng cam cộng khổ",
+        "B": "Đứng núi này trông núi nọ",
+        "C": "Nước đến chân mới nhảy",
+        "D": "Cưỡi ngựa xem hoa"
+      },
+      "answer": "A",
+      "explanation": "'Đồng cam cộng khổ' nghĩa là cùng nhau chia sẻ ngọt bùi, gian khổ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1811",
+      "question": "Thành ngữ nào khuyên chúng ta phải biết tự trọng, giữ gìn phẩm chất dù trong hoàn cảnh khó khăn?",
+      "options": {
+        "A": "Giấy rách phải giữ lấy lề",
+        "B": "Múa rìu qua mắt thợ",
+        "C": "Đàn gảy tai trâu",
+        "D": "Bắt cá hai tay"
+      },
+      "answer": "A",
+      "explanation": "'Giấy rách phải giữ lấy lề' khuyên giữ gìn nề nếp, phẩm chất tốt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1812",
+      "question": "Từ nào dưới đây vừa có thể dùng chỉ sự vật, vừa có thể dùng chỉ đặc điểm?",
+      "options": {
+        "A": "bạc",
+        "B": "chạy",
+        "C": "đọc",
+        "D": "viết"
+      },
+      "answer": "A",
+      "explanation": "'bạc' vừa là kim loại (nhẫn bạc - sự vật) vừa chỉ màu sắc (tóc bạc - đặc điểm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1813",
+      "question": "Giải câu đố sau:\n\"Bằng lòng mang nặng kiếp người / Khi vui thì mở, khi buồn thì không / Trên mặt chữ nhật sáng trong / Chứa bao kiến thức mênh mông biển trời.\"\nĐó là vật gì?",
+      "options": {
+        "A": "Quyển sách",
+        "B": "Cái bảng",
+        "C": "Cái ti vi",
+        "D": "Cái gương"
+      },
+      "answer": "A",
+      "explanation": "Quyển sách mở ra chứa đựng kho tàng kiến thức."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1814",
+      "question": "Khi thấy bạn mới chuyển lớp còn rụt rè, chưa quen ai, em nên ứng xử như thế nào?",
+      "options": {
+        "A": "Chủ động mỉm cười làm quen và giới thiệu bạn với cả lớp.",
+        "B": "Ngồi yên nhìn bạn từ xa vì ngại nói chuyện.",
+        "C": "Chỉ chơi với nhóm bạn cũ của mình.",
+        "D": "Đợi bạn tự đến bắt chuyện với mình trước."
+      },
+      "answer": "A",
+      "explanation": "Chủ động làm quen giúp bạn mới hòa nhập nhanh và thân thiện hơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1815",
+      "question": "Đọc đoạn văn sau và cho biết nhân vật 'bác thợ mộc' thể hiện phẩm chất gì?\n\"Bác thợ mộc tỉ mỉ đo từng thớ gỗ, bào nhẵn từng góc cạnh để chiếc bàn học sinh không bị sắc nhọn, đảm bảo an toàn cho các em nhỏ.\"",
+      "options": {
+        "A": "Cẩn thận và tận tâm",
+        "B": "Nóng vội và hấp tấp",
+        "C": "Lười biếng và cẩu thả",
+        "D": "Nhút nhát và rụt rè"
+      },
+      "answer": "A",
+      "explanation": "Việc đo tỉ mỉ, bào nhẵn để an toàn cho học sinh thể hiện sự cẩn thận, tận tâm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k3_c3_tn_1816",
+      "question": "Câu nào dưới đây là câu cảm được đặt dấu câu đúng?",
+      "options": {
+        "A": "Ôi, bức tranh mùa thu này đẹp tuyệt vời!",
+        "B": "Ôi, bức tranh mùa thu này đẹp tuyệt vời?",
+        "C": "Bức tranh mùa thu này được vẽ bằng màu nước!",
+        "D": "Bạn vẽ bức tranh mùa thu này lúc nào!"
+      },
+      "answer": "A",
+      "explanation": "Câu cảm có từ 'Ôi', 'tuyệt vời' và kết thúc bằng dấu chấm than (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1789",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Mùa xuân, hoa ban nở trắng muốt khắp núi rừng.\n2. Nhà trường ban tặng giấy khen cho học sinh xuất sắc.\n3. Ánh nắng ban mai dịu nhẹ chiếu qua kẽ lá.\nTừ 'ban' trong câu số (___) là từ chỉ hoạt động.",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Trong câu 2, 'ban' (ban tặng) là từ chỉ hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1790",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Quần áo sau khi giặt được mẹ là thật phẳng phiu.\n2. Hà Nội là thủ đô của nước Việt Nam.\n3. Hoa sen là loài hoa gắn bó với làng quê.\nTừ 'là' trong câu số (___) là từ chỉ hoạt động.",
+      "blankAnswer": "1",
+      "answer": "1",
+      "explanation": "Trong câu 1, 'là' (là quần áo) là từ chỉ hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1791",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Đàn kiến đang tha mồi về tổ trước cơn mưa.\n2. Bố mua cho em một chiếc đàn ghi-ta mới.\n3. Cô giáo đánh đàn cho cả lớp hát vang.\nTừ 'đàn' trong câu số (___) chỉ tập hợp nhiều con vật.",
+      "blankAnswer": "1",
+      "answer": "1",
+      "explanation": "Trong câu 1, 'đàn kiến' chỉ tập hợp nhiều con kiến."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1792",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Trên bầu trời đêm, những ngôi sao lấp lánh.\n2. Em cẩn thận sao lại bài thơ hay vào sổ tay.\n3. Quả khế có năm cánh giống hình ngôi sao.\nTừ 'sao' trong câu số (___) là từ chỉ hoạt động.",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Trong câu 2, 'sao' (sao chép lại) là từ chỉ hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1793",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Con đường đèo dốc đứng và rất cao.\n2. Chú chim bay vút lên cao giữa bầu trời.\n3. Bà nấu một nồi cao ích mẫu thơm mùi thảo dược.\nTừ 'cao' trong câu số (___) là từ chỉ sự vật.",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Trong câu 3, 'cao' (cao ích mẫu) là một loại thuốc dạng cô đặc (sự vật)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1794",
+      "question": "Điền số thích hợp vào chỗ trống:\n1. Chiếc mũ mới có màu bạc lấp lánh.\n2. Mái tóc của ông nội đã bạc trắng theo năm tháng.\n3. Bác thợ kim hoàn đang chế tác chiếc lắc bằng bạc.\nTừ 'bạc' trong câu số (___) chỉ tên một kim loại quý.",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Trong câu 3, 'bạc' chỉ kim loại quý dùng làm trang sức."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1795",
+      "question": "Điền 'chống' hoặc 'trống' thích hợp: \"Bạn nhỏ một tay (___) gối, một tay lia chổi quét sân.\"",
+      "blankAnswer": "chống",
+      "answer": "chống",
+      "explanation": "'chống gối' viết là 'chống'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1796",
+      "question": "Điền 'sáng' hoặc 'xáng' thích hợp: \"Ánh nắng ban mai (___) rực chiếu qua khung cửa sổ.\"",
+      "blankAnswer": "sáng",
+      "answer": "sáng",
+      "explanation": "'sáng rực' viết là 'sáng'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1797",
+      "question": "Điền 'dấu' hoặc 'giấu' thích hợp: \"Chú mèo con (___) mình sau chiếc rèm cửa để trốn tìm.\"",
+      "blankAnswer": "giấu",
+      "answer": "giấu",
+      "explanation": "'giấu mình' viết là 'giấu'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1798",
+      "question": "Điền 'rất' hoặc 'dất' thích hợp: \"Bạn Minh là một học sinh (___) chăm chỉ và lễ phép.\"",
+      "blankAnswer": "rất",
+      "answer": "rất",
+      "explanation": "'rất chăm chỉ' viết là 'rất'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1799",
+      "question": "Điền 'lẽ' hoặc 'nẽ' thích hợp: \"Chúng ta cần biết bảo vệ (___) phải và yêu thương mọi người.\"",
+      "blankAnswer": "lẽ",
+      "answer": "lẽ",
+      "explanation": "'lẽ phải' viết là 'lẽ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1800",
+      "question": "Điền 'xuất' hoặc 'suất' thích hợp: \"Học sinh (___) sắc được nhà trường tuyên dương đầu tuần.\"",
+      "blankAnswer": "xuất",
+      "answer": "xuất",
+      "explanation": "'xuất sắc' viết là 'xuất'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1801",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên là thực vật có rễ, thân, lá / Thêm dấu sắc thành việc trồng lúa ngoài đồng.\"\nTừ để nguyên là từ gì?",
+      "blankAnswer": "cây",
+      "answer": "cây",
+      "explanation": "'cây' thêm dấu sắc thành 'cấy' (cấy lúa)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1802",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên là màu của bầu trời lúc ban đêm / Thêm dấu huyền thành vật tỏa sáng khi thắp lên.\"\nTừ để nguyên là từ gì?",
+      "blankAnswer": "đen",
+      "answer": "đen",
+      "explanation": "'đen' thêm dấu huyền thành 'đèn' (ngọn đèn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1803",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên là hành động dùng thước tìm chiều dài / Thêm dấu hỏi thành màu của lá cờ Tổ quốc.\"\nTừ để nguyên là từ gì?",
+      "blankAnswer": "đo",
+      "answer": "đo",
+      "explanation": "'đo' thêm dấu hỏi thành 'đỏ' (màu đỏ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1804",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên là con vật thích ăn cà rốt / Thay thanh hỏi bằng thanh nặng thành người làm nghề đóng bàn ghế.\"\nTừ để nguyên là từ gì?",
+      "blankAnswer": "thỏ",
+      "answer": "thỏ",
+      "explanation": "'thỏ' thay thanh hỏi bằng thanh nặng thành 'thợ' (thợ mộc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1805",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên là dòng nước chảy quanh năm / Thêm dấu sắc thành từ trái nghĩa với chết.\"\nTừ để nguyên là từ gì?",
+      "blankAnswer": "sông",
+      "answer": "sông",
+      "explanation": "'sông' thêm dấu sắc thành 'sống'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1806",
+      "question": "Chọn từ thích hợp trong ngoặc (gió thu, ánh nắng, giọt sương) điền vào chỗ trống:\n\"Những (___) mai đọng trên lá cỏ long lanh như những hạt ngọc nhỏ.\"",
+      "blankAnswer": "giọt sương",
+      "answer": "giọt sương",
+      "explanation": "'giọt sương' mai đọng trên lá cỏ long lanh như hạt ngọc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1807",
+      "question": "Chọn từ thích hợp trong ngoặc (bức tranh, bản nhạc, ngọn đèn) điền vào chỗ trống:\n\"Tiếng chim hót buổi sớm trong khu vườn nghe rộn ràng như một (___) vui tươi.\"",
+      "blankAnswer": "bản nhạc",
+      "answer": "bản nhạc",
+      "explanation": "Tiếng chim hót được so sánh với 'bản nhạc'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1808",
+      "question": "Chọn từ thích hợp trong ngoặc (lưng trời, mặt đất, đáy biển) điền vào chỗ trống:\n\"Cánh diều no gió bay cao vút giữa (___) xanh thẳm.\"",
+      "blankAnswer": "lưng trời",
+      "answer": "lưng trời",
+      "explanation": "Cánh diều bay cao ở giữa 'lưng trời'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1809",
+      "question": "Chọn từ thích hợp trong ngoặc (cần cù, lười biếng, kiêu ngạo) điền vào chỗ trống:\n\"Đàn ong (___) bay đi tìm hoa hút mật từ sáng sớm đến chiều tối.\"",
+      "blankAnswer": "cần cù",
+      "answer": "cần cù",
+      "explanation": "Đàn ong chăm chỉ làm việc gọi là 'cần cù'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1810",
+      "question": "Điền dấu câu thích hợp vào chỗ trống:\n\"Em thích nhất môn Tiếng Việt(___) Mỹ thuật và Âm nhạc.\"",
+      "blankAnswer": ",",
+      "answer": ",",
+      "explanation": "Dùng dấu phẩy (,) ngăn cách các môn học được liệt kê."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1811",
+      "question": "Điền dấu câu thích hợp vào chỗ trống:\n\"Bạn đã bao giờ được ngắm cảnh bình minh trên biển chưa(___)\"",
+      "blankAnswer": "?",
+      "answer": "?",
+      "explanation": "Đây là câu hỏi nên dùng dấu chấm hỏi (?)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1812",
+      "question": "Điền dấu câu thích hợp vào chỗ trống:\n\"Ôi, hương hoa bưởi ngoài vườn thơm ngào ngạt quá(___)\"",
+      "blankAnswer": "!",
+      "answer": "!",
+      "explanation": "Câu cảm bộc lộ sự thích thú dùng dấu chấm than (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k3_c3_dt_1813",
+      "question": "Điền dấu câu thích hợp vào chỗ trống:\n\"Mùa thu đến, bầu trời trở nên cao và xanh hơn(___)\"",
+      "blankAnswer": ".",
+      "answer": ".",
+      "explanation": "Kết thúc câu kể dùng dấu chấm (.)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1808",
+      "question": "Ghép từ ở Cột A vào chỗ trống [...] thích hợp ở Cột B:",
+      "columnA": {
+        "1": "tôn trọng",
+        "2": "tôn kính",
+        "3": "tôn vinh"
+      },
+      "columnB": {
+        "A": "Học sinh luôn [...] thầy cô giáo đã dạy dỗ mình.",
+        "B": "Lễ hội nhằm [...] những giá trị văn hóa truyền thống.",
+        "C": "Chúng ta cần [...] ý kiến của bạn bè trong thảo luận."
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: tôn trọng ý kiến, tôn kính thầy cô, tôn vinh giá trị."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1809",
+      "question": "Ghép từ ở Cột A vào chỗ trống [...] thích hợp ở Cột B:",
+      "columnA": {
+        "1": "truyền thống",
+        "2": "truyền đạt",
+        "3": "truyền tin"
+      },
+      "columnB": {
+        "A": "Cô giáo [...] kiến thức thật dễ hiểu và sinh động.",
+        "B": "Chim bồ câu xưa kia từng được dùng để [...] đi xa.",
+        "C": "Áo dài là trang phục [...] của dân tộc Việt Nam."
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: trang phục truyền thống, truyền đạt kiến thức, truyền tin."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1810",
+      "question": "Ghép từ ở Cột A vào chỗ trống [...] thích hợp ở Cột B:",
+      "columnA": {
+        "1": "hòa bình",
+        "2": "hòa quyện",
+        "3": "hòa đồng"
+      },
+      "columnB": {
+        "A": "Hương hoa sen [...] với làn gió mát tạo nên cảm giác dễ chịu.",
+        "B": "Bạn Minh rất [...] nên ai trong lớp cũng quý mến.",
+        "C": "Cả thế giới đều mong muốn một cuộc sống [...] và hạnh phúc."
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: cuộc sống hòa bình, hương hoa hòa quyện, tính cách hòa đồng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1811",
+      "question": "Ghép câu ở Cột A với nhóm kiểu câu thích hợp ở Cột B:",
+      "columnA": {
+        "1": "Lăng Chủ tịch Hồ Chí Minh là công trình kiến trúc trang nghiêm.",
+        "2": "Học sinh cả nước đến thăm lăng Bác vào mỗi dịp lễ.",
+        "3": "Hàng tre quanh lăng luôn xanh tươi và thẳng tắp."
+      },
+      "columnB": {
+        "A": "Câu nêu hoạt động",
+        "B": "Câu nêu đặc điểm",
+        "C": "Câu giới thiệu"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1812",
+      "question": "Ghép câu ở Cột A với nhóm kiểu câu thích hợp ở Cột B:",
+      "columnA": {
+        "1": "Đà Lạt là thành phố ngàn hoa của vùng Tây Nguyên.",
+        "2": "Du khách thích thú dạo chơi quanh hồ Xuân Hương.",
+        "3": "Khí hậu ở Đà Lạt quanh năm mát mẻ, dễ chịu."
+      },
+      "columnB": {
+        "A": "Câu nêu hoạt động",
+        "B": "Câu nêu đặc điểm",
+        "C": "Câu giới thiệu"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1813",
+      "question": "Đọc đoạn văn: \"Vườn cây nhà ông có nhiều loài quả ngon. Cây na mở mắt tròn xoe đón nắng. Cây ổi lủng lẳng những quả chín thơm lừng. Cây mít xù xì ôm những trái to quanh thân.\" và ghép đúng:",
+      "columnA": {
+        "1": "Cây na",
+        "2": "Cây ổi",
+        "3": "Cây mít"
+      },
+      "columnB": {
+        "A": "lủng lẳng những quả chín thơm lừng.",
+        "B": "xù xì ôm những trái to quanh thân.",
+        "C": "mở mắt tròn xoe đón nắng."
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng đặc điểm từng loài cây."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1814",
+      "question": "Ghép hình ảnh so sánh ở Cột A với vế tương ứng ở Cột B:",
+      "columnA": {
+        "1": "Ngọn núi cao sừng sững",
+        "2": "Dòng thác đổ từ trên cao",
+        "3": "Cánh rừng thông xanh rì"
+      },
+      "columnB": {
+        "A": "như dải lụa trắng xóa.",
+        "B": "như biển cả rì rào sóng vỗ.",
+        "C": "như bức tường thành vững chãi."
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng các câu so sánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1815",
+      "question": "Ghép thành ngữ ở Cột A với nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao",
+        "2": "Thất bại là mẹ thành công",
+        "3": "Đi cho biết đó biết đây"
+      },
+      "columnB": {
+        "A": "Không nản lòng trước khó khăn, biết rút kinh nghiệm",
+        "B": "Khám phá nhiều nơi để mở mang hiểu biết",
+        "C": "Đoàn kết sẽ tạo nên sức mạnh to lớn"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng thành ngữ/tục ngữ với ý nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1816",
+      "question": "Ghép từ ở Cột A với từ trái nghĩa ở Cột B:",
+      "columnA": {
+        "1": "dũng cảm",
+        "2": "tiết kiệm",
+        "3": "lịch sự"
+      },
+      "columnB": {
+        "A": "lãng phí",
+        "B": "thô lỗ",
+        "C": "hèn nhát"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng các cặp từ trái nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1817",
+      "question": "Ghép từ ở Cột A với từ cùng nghĩa ở Cột B:",
+      "columnA": {
+        "1": "tận tụy",
+        "2": "kiên trì",
+        "3": "thông minh"
+      },
+      "columnB": {
+        "A": "nhẫn nại",
+        "B": "sáng dạ",
+        "C": "hết lòng"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng các cặp từ cùng nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1818",
+      "question": "Ghép câu đố ở Cột A với đáp án ở Cột B:",
+      "columnA": {
+        "1": "Mình tròn trắng muốt, ruột lại vàng ươm / Nấu chín thơm lừng, bé ăn thích lắm?",
+        "2": "Áo xanh bọc lấy hạt ngọc trắng ngần / Gói thành bánh chưng đón Tết mùa xuân?",
+        "3": "Quả gì vỏ tím ruột hồng / Mùa hè giải nhiệt, trồng vùng miền Nam?"
+      },
+      "columnB": {
+        "A": "Hạt gạo nếp",
+        "B": "Quả thanh long",
+        "C": "Quả trứng"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng câu đố với sự vật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1819",
+      "question": "Ghép câu văn với cảm xúc hoặc mục đích nói phù hợp:",
+      "columnA": {
+        "1": "Ôi, cảnh biển lúc bình minh đẹp quá!",
+        "2": "Cậu có thể chỉ giúp tớ đường ra thư viện không?",
+        "3": "Chiều nay lớp mình tổ chức lao động vệ sinh sân trường."
+      },
+      "columnB": {
+        "A": "Hỏi và nhờ giúp đỡ lịch sự",
+        "B": "Kể lại một sự việc",
+        "C": "Bộc lộ cảm xúc ngạc nhiên, khen ngợi"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng mục đích nói của câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1820",
+      "question": "Ghép từ chỉ nghề nghiệp với nơi làm việc:",
+      "columnA": {
+        "1": "Phi công",
+        "2": "Thủy thủ",
+        "3": "Thủ thư"
+      },
+      "columnB": {
+        "A": "Tàu biển",
+        "B": "Thư viện",
+        "C": "Sân bay và bầu trời"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng nghề nghiệp với nơi làm việc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1821",
+      "question": "Ghép từ láy với nghĩa gợi tả phù hợp:",
+      "columnA": {
+        "1": "tí tách",
+        "2": "xào xạc",
+        "3": "róc rách"
+      },
+      "columnB": {
+        "A": "tiếng lá cây khô va vào nhau",
+        "B": "tiếng nước suối chảy qua khe đá",
+        "C": "tiếng hạt mưa rơi nhẹ"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng từ láy tượng thanh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k3_c3_noi_1822",
+      "question": "Ghép cặp tiếng để tạo thành từ ghép có nghĩa:",
+      "columnA": {
+        "1": "bảo",
+        "2": "dũng",
+        "3": "nhân"
+      },
+      "columnB": {
+        "A": "khí",
+        "B": "ái",
+        "C": "hiểm"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "B"
+      },
+      "explanation": "Ghép đúng: bảo hiểm, dũng khí, nhân ái."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1800",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "T",
+        "r",
+        "u",
+        "n",
+        "g",
+        "h",
+        "ậ",
+        "u"
+      ],
+      "answer": "Trung hậu",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Trung hậu\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1801",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "N",
+        "h",
+        "â",
+        "n",
+        "á",
+        "i"
+      ],
+      "answer": "Nhân ái",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Nhân ái\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1802",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "T",
+        "ậ",
+        "n",
+        "t",
+        "ụ",
+        "y"
+      ],
+      "answer": "Tận tụy",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Tận tụy\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1803",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "K",
+        "i",
+        "ê",
+        "n",
+        "t",
+        "r",
+        "ì"
+      ],
+      "answer": "Kiên trì",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Kiên trì\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1804",
+      "question": "Sắp xếp các chữ cái sau thành từ hoàn chỉnh:",
+      "elements": [
+        "S",
+        "á",
+        "n",
+        "g",
+        "t",
+        "ạ",
+        "o"
+      ],
+      "answer": "Sáng tạo",
+      "explanation": "Ghép các chữ cái đã cho theo đúng trật tự ta được từ \"Sáng tạo\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1805",
+      "question": "Sắp xếp các tiếng sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "hãy",
+        "Thương",
+        "người",
+        "như",
+        "thương",
+        "thể",
+        "thân."
+      ],
+      "answer": "Thương người như thể thương thân.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Thương người như thể thương thân.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1806",
+      "question": "Sắp xếp các tiếng sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "con",
+        "Một",
+        "ngựa",
+        "đau,",
+        "cả",
+        "tàu",
+        "bỏ",
+        "cỏ."
+      ],
+      "answer": "Một con ngựa đau, cả tàu bỏ cỏ.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Một con ngựa đau, cả tàu bỏ cỏ.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1807",
+      "question": "Sắp xếp các tiếng sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "sức",
+        "Đồng",
+        "đồng",
+        "lòng",
+        "tát",
+        "biển",
+        "Đông",
+        "cạn."
+      ],
+      "answer": "Đồng sức đồng lòng tát biển Đông cạn.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Đồng sức đồng lòng tát biển Đông cạn.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1808",
+      "question": "Sắp xếp các tiếng sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "tốt",
+        "Tốt",
+        "gỗ",
+        "hơn",
+        "nước",
+        "sơn."
+      ],
+      "answer": "Tốt gỗ hơn tốt nước sơn.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Tốt gỗ hơn tốt nước sơn.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1809",
+      "question": "Sắp xếp các tiếng sau thành câu tục ngữ hoàn chỉnh:",
+      "elements": [
+        "nết",
+        "Cái",
+        "đánh",
+        "chết",
+        "đẹp.",
+        "cái"
+      ],
+      "answer": "Cái nết đánh chết cái đẹp.",
+      "explanation": "Câu tục ngữ hoàn chỉnh là: \"Cái nết đánh chết cái đẹp.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1810",
+      "question": "Sắp xếp các tiếng/từ sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "sớm,",
+        "Sáng",
+        "nắng",
+        "vàng",
+        "trải",
+        "khắp",
+        "sân."
+      ],
+      "answer": "Sáng sớm, nắng vàng trải khắp sân.",
+      "explanation": "Câu văn hoàn chỉnh là: \"Sáng sớm, nắng vàng trải khắp sân.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1811",
+      "question": "Sắp xếp các tiếng/từ sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "cùng",
+        "Em",
+        "các",
+        "bạn",
+        "trồng",
+        "cây",
+        "xanh."
+      ],
+      "answer": "Em cùng các bạn trồng cây xanh.",
+      "explanation": "Câu văn hoàn chỉnh là: \"Em cùng các bạn trồng cây xanh.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1812",
+      "question": "Sắp xếp các tiếng/từ sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "thích",
+        "Em",
+        "rất",
+        "đọc",
+        "sách",
+        "lịch",
+        "sử."
+      ],
+      "answer": "Em rất thích đọc sách lịch sử.",
+      "explanation": "Câu văn hoàn chỉnh là: \"Em rất thích đọc sách lịch sử.\"."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1813",
+      "question": "Sắp xếp các từ sau theo đúng thứ tự các nhóm: Từ chỉ địa điểm → Từ chỉ loài hoa → Từ chỉ loài cây → Từ chỉ món ăn",
+      "elements": [
+        "cây phượng",
+        "bánh chưng",
+        "hoa đào",
+        "công viên"
+      ],
+      "answer": "công viên, hoa đào, cây phượng, bánh chưng",
+      "explanation": "Thứ tự: công viên (địa điểm), hoa đào (loài hoa), cây phượng (loài cây), bánh chưng (món ăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k3_c3_sx_1814",
+      "question": "Sắp xếp các từ sau theo đúng thứ tự các nhóm: Từ chỉ môn thể thao → Từ chỉ dụng cụ → Từ chỉ người → Từ chỉ địa điểm",
+      "elements": [
+        "sân vận động",
+        "cầu thủ",
+        "bóng đá",
+        "quả bóng"
+      ],
+      "answer": "bóng đá, quả bóng, cầu thủ, sân vận động",
+      "explanation": "Thứ tự: bóng đá (môn thể thao), quả bóng (dụng cụ), cầu thủ (người), sân vận động (địa điểm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0003",
+      "question": "Hãy xếp các dòng sau vào 2 nhóm theo dấu câu kết thúc:",
+      "words": [
+        "Chao ôi, dòng sông quê hương đẹp biết bao",
+        "Làm thế nào để giữ gìn nguồn nước luôn sạch sẽ",
+        "Ôi, tiết mục múa lân hôm nay hấp dẫn quá",
+        "Cậu có muốn tham gia câu lạc bộ đọc sách không"
+      ],
+      "groups": {
+        "G1": "Dòng kết thúc bằng dấu chấm hỏi (?)",
+        "G2": "Dòng kết thúc bằng dấu chấm than (!)"
+      },
+      "answer": {
+        "G1": [
+          "Làm thế nào để giữ gìn nguồn nước luôn sạch sẽ",
+          "Cậu có muốn tham gia câu lạc bộ đọc sách không"
+        ],
+        "G2": [
+          "Chao ôi, dòng sông quê hương đẹp biết bao",
+          "Ôi, tiết mục múa lân hôm nay hấp dẫn quá"
+        ]
+      },
+      "explanation": "Câu hỏi dùng (?), câu cảm dùng (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0004",
+      "question": "Hãy xếp các từ sau vào 2 nhóm chính tả:",
+      "words": [
+        "chân trọng",
+        "trân trọng",
+        "sao xuyến",
+        "xao xuyến",
+        "dản dị",
+        "giản dị"
+      ],
+      "groups": {
+        "G1": "Từ viết đúng chính tả",
+        "G2": "Từ viết sai chính tả"
+      },
+      "answer": {
+        "G1": [
+          "trân trọng",
+          "xao xuyến",
+          "giản dị"
+        ],
+        "G2": [
+          "chân trọng",
+          "sao xuyến",
+          "dản dị"
+        ]
+      },
+      "explanation": "Đúng: trân trọng, xao xuyến, giản dị."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0005",
+      "question": "Hãy xếp các từ sau vào 2 nhóm chính tả:",
+      "words": [
+        "xáng suốt",
+        "sáng suốt",
+        "lồng nàn",
+        "nồng nàn",
+        "dộn ràng",
+        "rộn ràng"
+      ],
+      "groups": {
+        "G1": "Từ viết đúng chính tả",
+        "G2": "Từ viết sai chính tả"
+      },
+      "answer": {
+        "G1": [
+          "sáng suốt",
+          "nồng nàn",
+          "rộn ràng"
+        ],
+        "G2": [
+          "xáng suốt",
+          "lồng nàn",
+          "dộn ràng"
+        ]
+      },
+      "explanation": "Đúng: sáng suốt, nồng nàn, rộn ràng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0006",
+      "question": "Hãy xếp các tiếng sau vào 2 nhóm khi ghép với tiếng 'nhà':",
+      "words": [
+        "báo",
+        "trường",
+        "văn",
+        "ga"
+      ],
+      "groups": {
+        "G1": "Ghép với 'nhà' tạo từ chỉ nơi chốn/công trình",
+        "G2": "Ghép với 'nhà' tạo từ chỉ người/nghề nghiệp"
+      },
+      "answer": {
+        "G1": [
+          "trường",
+          "ga"
+        ],
+        "G2": [
+          "báo",
+          "văn"
+        ]
+      },
+      "explanation": "Công trình: nhà trường, nhà ga. Người/nghề: nhà báo, nhà văn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0007",
+      "question": "Hãy xếp các tiếng sau vào 2 nhóm khi ghép với tiếng 'đồng':",
+      "words": [
+        "cảm",
+        "ruộng",
+        "tình",
+        "hồ"
+      ],
+      "groups": {
+        "G1": "Ghép với 'đồng' tạo từ chỉ sự vật",
+        "G2": "Ghép với 'đồng' tạo từ chỉ hoạt động/trạng thái"
+      },
+      "answer": {
+        "G1": [
+          "ruộng",
+          "hồ"
+        ],
+        "G2": [
+          "cảm",
+          "tình"
+        ]
+      },
+      "explanation": "Sự vật: đồng ruộng, đồng hồ. Hoạt động/trạng thái: đồng cảm, đồng tình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0008",
+      "question": "Hãy xếp các câu sau vào 2 nhóm:",
+      "words": [
+        "Vườn cây nhà ông quanh năm xanh tốt.",
+        "Những chùm hoa khế tim tím như những ngôi sao nhỏ.",
+        "Chiều chiều, đàn chim bay về tổ trên ngọn tre.",
+        "Mặt trăng tròn vành vạnh tựa chiếc bánh đa."
+      ],
+      "groups": {
+        "G1": "Câu có hình ảnh so sánh",
+        "G2": "Câu không có hình ảnh so sánh"
+      },
+      "answer": {
+        "G1": [
+          "Những chùm hoa khế tim tím như những ngôi sao nhỏ.",
+          "Mặt trăng tròn vành vạnh tựa chiếc bánh đa."
+        ],
+        "G2": [
+          "Vườn cây nhà ông quanh năm xanh tốt.",
+          "Chiều chiều, đàn chim bay về tổ trên ngọn tre."
+        ]
+      },
+      "explanation": "Nhận diện câu có biện pháp so sánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0009",
+      "question": "Hãy xếp các câu sau vào 2 nhóm:",
+      "words": [
+        "Bác nông dân đang cày ruộng vào buổi sáng.",
+        "Tiếng sáo diều vi vu như tiếng hát của gió.",
+        "Cả lớp chăm chú nghe cô giáo giảng bài.",
+        "Giọt sương mai long lanh như viên ngọc quý."
+      ],
+      "groups": {
+        "G1": "Câu có hình ảnh so sánh",
+        "G2": "Câu không có hình ảnh so sánh"
+      },
+      "answer": {
+        "G1": [
+          "Tiếng sáo diều vi vu như tiếng hát của gió.",
+          "Giọt sương mai long lanh như viên ngọc quý."
+        ],
+        "G2": [
+          "Bác nông dân đang cày ruộng vào buổi sáng.",
+          "Cả lớp chăm chú nghe cô giáo giảng bài."
+        ]
+      },
+      "explanation": "Nhận diện câu có biện pháp so sánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0010",
+      "question": "Hãy xếp các từ ngữ sau vào 2 nhóm:",
+      "words": [
+        "kiêu ngạo",
+        "khiêm tốn",
+        "gian dối",
+        "trung thực",
+        "ích kỷ",
+        "nhân hậu"
+      ],
+      "groups": {
+        "G1": "Từ dùng để khen ngợi tính cách tốt",
+        "G2": "Từ chỉ tính cách chưa tốt cần tránh"
+      },
+      "answer": {
+        "G1": [
+          "khiêm tốn",
+          "trung thực",
+          "nhân hậu"
+        ],
+        "G2": [
+          "kiêu ngạo",
+          "gian dối",
+          "ích kỷ"
+        ]
+      },
+      "explanation": "Phân loại từ ngữ chỉ phẩm chất."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0011",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "sầm uất",
+        "bến cảng",
+        "neo đậu",
+        "vững chãi",
+        "ngọn hải đăng",
+        "soi đường",
+        "rộng lớn",
+        "con tàu",
+        "ra khơi"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "bến cảng",
+          "ngọn hải đăng",
+          "con tàu"
+        ],
+        "G2": [
+          "neo đậu",
+          "soi đường",
+          "ra khơi"
+        ],
+        "G3": [
+          "sầm uất",
+          "vững chãi",
+          "rộng lớn"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm biển."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0012",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "khéo léo",
+        "làng gốm",
+        "nhào đất",
+        "tinh xảo",
+        "bàn xoay",
+        "vẽ hoa văn",
+        "sáng bóng",
+        "bình hoa",
+        "nung gốm"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "làng gốm",
+          "bàn xoay",
+          "bình hoa"
+        ],
+        "G2": [
+          "nhào đất",
+          "vẽ hoa văn",
+          "nung gốm"
+        ],
+        "G3": [
+          "khéo léo",
+          "tinh xảo",
+          "sáng bóng"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm làng nghề."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0013",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "bạt ngàn",
+        "rừng tràm",
+        "chèo xuồng",
+        "nhẹ nhàng",
+        "xuồng ba lá",
+        "bay lượn",
+        "yên ả",
+        "đàn chim",
+        "làm tổ"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "rừng tràm",
+          "xuồng ba lá",
+          "đàn chim"
+        ],
+        "G2": [
+          "chèo xuồng",
+          "bay lượn",
+          "làm tổ"
+        ],
+        "G3": [
+          "bạt ngàn",
+          "nhẹ nhàng",
+          "yên ả"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm thiên nhiên."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0014",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "tận tâm",
+        "thầy giáo",
+        "giảng bài",
+        "dễ hiểu",
+        "bài giảng",
+        "viết bảng",
+        "ngay ngắn",
+        "bảng đen",
+        "khuyên bảo"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "thầy giáo",
+          "bài giảng",
+          "bảng đen"
+        ],
+        "G2": [
+          "giảng bài",
+          "viết bảng",
+          "khuyên bảo"
+        ],
+        "G3": [
+          "tận tâm",
+          "dễ hiểu",
+          "ngay ngắn"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm thầy cô."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0015",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "ân cần",
+        "bác sĩ",
+        "khám bệnh",
+        "chính xác",
+        "viên thuốc",
+        "đo nhiệt độ",
+        "nhanh nhẹn",
+        "nhiệt kế",
+        "kê đơn"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "bác sĩ",
+          "viên thuốc",
+          "nhiệt kế"
+        ],
+        "G2": [
+          "khám bệnh",
+          "đo nhiệt độ",
+          "kê đơn"
+        ],
+        "G3": [
+          "ân cần",
+          "chính xác",
+          "nhanh nhẹn"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm y tế."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0016",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm từ loại:",
+      "words": [
+        "dịu mát",
+        "mùa thu",
+        "gói cốm",
+        "dẻo thơm",
+        "cốm mới",
+        "thưởng thức",
+        "xanh ngát",
+        "lá sen",
+        "lan tỏa"
+      ],
+      "groups": {
+        "G1": "Từ ngữ chỉ sự vật",
+        "G2": "Từ ngữ chỉ hoạt động",
+        "G3": "Từ ngữ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "mùa thu",
+          "cốm mới",
+          "lá sen"
+        ],
+        "G2": [
+          "gói cốm",
+          "thưởng thức",
+          "lan tỏa"
+        ],
+        "G3": [
+          "dịu mát",
+          "dẻo thơm",
+          "xanh ngát"
+        ]
+      },
+      "explanation": "Phân loại từ loại chủ điểm mùa thu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0017",
+      "question": "Hãy xếp các câu sau vào 3 nhóm kiểu câu:",
+      "words": [
+        "Hạt cốm dẻo thơm và mang màu xanh ngọc.",
+        "Làng Vòng là nơi nổi tiếng với món cốm xanh.",
+        "Người dân làng Vòng giã cốm từ những hạt nếp non.",
+        "Hương cốm dịu nhẹ khiến ai cũng nhớ mãi.",
+        "Cốm là thức quà đặc trưng của mùa thu Hà Nội.",
+        "Bà gói cốm trong chiếc lá sen thơm ngát."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Làng Vòng là nơi nổi tiếng với món cốm xanh.",
+          "Cốm là thức quà đặc trưng của mùa thu Hà Nội."
+        ],
+        "G2": [
+          "Người dân làng Vòng giã cốm từ những hạt nếp non.",
+          "Bà gói cốm trong chiếc lá sen thơm ngát."
+        ],
+        "G3": [
+          "Hạt cốm dẻo thơm và mang màu xanh ngọc.",
+          "Hương cốm dịu nhẹ khiến ai cũng nhớ mãi."
+        ]
+      },
+      "explanation": "Phân loại 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0018",
+      "question": "Hãy xếp các câu sau vào 3 nhóm kiểu câu:",
+      "words": [
+        "Những bức tường vàng cổ kính rất ấn tượng.",
+        "Phố cổ Hội An là di sản văn hóa thế giới.",
+        "Du khách thả đèn hoa đăng trên sông Hoài.",
+        "Đèn lồng thắp sáng rực rỡ cả con phố nhỏ.",
+        "Chùa Cầu là biểu tượng kiến trúc nổi tiếng ở Hội An.",
+        "Mọi người dạo bước ngắm những ngôi nhà cổ."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Phố cổ Hội An là di sản văn hóa thế giới.",
+          "Chùa Cầu là biểu tượng kiến trúc nổi tiếng ở Hội An."
+        ],
+        "G2": [
+          "Du khách thả đèn hoa đăng trên sông Hoài.",
+          "Mọi người dạo bước ngắm những ngôi nhà cổ."
+        ],
+        "G3": [
+          "Những bức tường vàng cổ kính rất ấn tượng.",
+          "Đèn lồng thắp sáng rực rỡ cả con phố nhỏ."
+        ]
+      },
+      "explanation": "Phân loại 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0019",
+      "question": "Hãy xếp các câu sau vào 3 nhóm kiểu câu:",
+      "words": [
+        "Sân trường lúc nào cũng sạch sẽ và rợp bóng cây.",
+        "Trường Tiểu học Kim Đồng là ngôi trường em đang theo học.",
+        "Chúng em tham gia trồng hoa trong khuôn viên trường.",
+        "Giọng nói của cô thật truyền cảm và ấm áp.",
+        "Cô Lan là giáo viên chủ nhiệm lớp 3A.",
+        "Cô Lan hướng dẫn cả lớp chuẩn bị báo tường."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Trường Tiểu học Kim Đồng là ngôi trường em đang theo học.",
+          "Cô Lan là giáo viên chủ nhiệm lớp 3A."
+        ],
+        "G2": [
+          "Chúng em tham gia trồng hoa trong khuôn viên trường.",
+          "Cô Lan hướng dẫn cả lớp chuẩn bị báo tường."
+        ],
+        "G3": [
+          "Sân trường lúc nào cũng sạch sẽ và rợp bóng cây.",
+          "Giọng nói của cô thật truyền cảm và ấm áp."
+        ]
+      },
+      "explanation": "Phân loại 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0020",
+      "question": "Hãy xếp các câu sau vào 3 nhóm kiểu câu:",
+      "words": [
+        "Những khối thạch nhũ lung linh và kỳ ảo.",
+        "Vườn quốc gia Phong Nha - Kẻ Bàng là kỳ quan thiên nhiên.",
+        "Khách tham quan đi thuyền vào khám phá lòng động.",
+        "Nước sông Son trong vắt, xanh biếc màu ngọc bích.",
+        "Động Phong Nha là hang động nổi tiếng ở Quảng Bình.",
+        "Hướng dẫn viên thuyết minh về sự hình thành hang động."
+      ],
+      "groups": {
+        "G1": "Câu giới thiệu",
+        "G2": "Câu nêu hoạt động",
+        "G3": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "Vườn quốc gia Phong Nha - Kẻ Bàng là kỳ quan thiên nhiên.",
+          "Động Phong Nha là hang động nổi tiếng ở Quảng Bình."
+        ],
+        "G2": [
+          "Khách tham quan đi thuyền vào khám phá lòng động.",
+          "Hướng dẫn viên thuyết minh về sự hình thành hang động."
+        ],
+        "G3": [
+          "Những khối thạch nhũ lung linh và kỳ ảo.",
+          "Nước sông Son trong vắt, xanh biếc màu ngọc bích."
+        ]
+      },
+      "explanation": "Phân loại 3 kiểu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0021",
+      "question": "Hãy xếp các câu sau vào 3 nhóm dấu câu kết thúc:",
+      "words": [
+        "Chao ôi, cánh đồng lúa chín đẹp làm sao",
+        "Mặt trời lặn dần sau dãy núi xa.",
+        "Ai là tác giả của bài thơ 'Hạt gạo làng ta'",
+        "Ôi, cơn gió mùa thu mát rượi quá",
+        "Đàn chim rủ nhau bay về tổ ấm.",
+        "Cuối tuần này bạn có về thăm quê không"
+      ],
+      "groups": {
+        "G1": "Kết thúc bằng dấu chấm (.)",
+        "G2": "Kết thúc bằng dấu chấm hỏi (?)",
+        "G3": "Kết thúc bằng dấu chấm than (!)"
+      },
+      "answer": {
+        "G1": [
+          "Mặt trời lặn dần sau dãy núi xa.",
+          "Đàn chim rủ nhau bay về tổ ấm."
+        ],
+        "G2": [
+          "Ai là tác giả của bài thơ 'Hạt gạo làng ta'",
+          "Cuối tuần này bạn có về thăm quê không"
+        ],
+        "G3": [
+          "Chao ôi, cánh đồng lúa chín đẹp làm sao",
+          "Ôi, cơn gió mùa thu mát rượi quá"
+        ]
+      },
+      "explanation": "Câu kể (.), câu hỏi (?), câu cảm (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0022",
+      "question": "Hãy xếp các câu sau vào 3 nhóm dấu câu kết thúc:",
+      "words": [
+        "Tuyệt vời, bức tranh của cậu đạt giải nhất rồi",
+        "Em luôn hoàn thành bài tập trước khi đi chơi.",
+        "Vì sao chúng ta phải trồng nhiều cây xanh",
+        "Ồ, thư viện mới có thật nhiều đầu sách hay",
+        "Cả lớp giữ im lặng khi bạn phát biểu.",
+        "Cậu thích nhân vật nào nhất trong câu chuyện"
+      ],
+      "groups": {
+        "G1": "Kết thúc bằng dấu chấm (.)",
+        "G2": "Kết thúc bằng dấu chấm hỏi (?)",
+        "G3": "Kết thúc bằng dấu chấm than (!)"
+      },
+      "answer": {
+        "G1": [
+          "Em luôn hoàn thành bài tập trước khi đi chơi.",
+          "Cả lớp giữ im lặng khi bạn phát biểu."
+        ],
+        "G2": [
+          "Vì sao chúng ta phải trồng nhiều cây xanh",
+          "Cậu thích nhân vật nào nhất trong câu chuyện"
+        ],
+        "G3": [
+          "Tuyệt vời, bức tranh của cậu đạt giải nhất rồi",
+          "Ồ, thư viện mới có thật nhiều đầu sách hay"
+        ]
+      },
+      "explanation": "Câu kể (.), câu hỏi (?), câu cảm (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0023",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm chủ điểm gia đình:",
+      "words": [
+        "ấm áp",
+        "ông ngoại",
+        "nấu bữa cơm",
+        "gắn bó",
+        "bà nội",
+        "kể chuyện",
+        "yêu thương",
+        "cô chú",
+        "chăm vườn"
+      ],
+      "groups": {
+        "G1": "Người thân",
+        "G2": "Hoạt động sum họp",
+        "G3": "Tình cảm gia đình"
+      },
+      "answer": {
+        "G1": [
+          "ông ngoại",
+          "bà nội",
+          "cô chú"
+        ],
+        "G2": [
+          "nấu bữa cơm",
+          "kể chuyện",
+          "chăm vườn"
+        ],
+        "G3": [
+          "ấm áp",
+          "gắn bó",
+          "yêu thương"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm gia đình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0024",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm chủ điểm ẩm thực vùng miền:",
+      "words": [
+        "nêm gia vị",
+        "phở bò",
+        "đậm đà",
+        "tráng bánh",
+        "bánh xèo",
+        "giòn tan",
+        "hầm xương",
+        "mì Quảng",
+        "thơm ngon"
+      ],
+      "groups": {
+        "G1": "Món ăn đặc sản",
+        "G2": "Hương vị món ăn",
+        "G3": "Hoạt động chế biến"
+      },
+      "answer": {
+        "G1": [
+          "phở bò",
+          "bánh xèo",
+          "mì Quảng"
+        ],
+        "G2": [
+          "đậm đà",
+          "giòn tan",
+          "thơm ngon"
+        ],
+        "G3": [
+          "nêm gia vị",
+          "tráng bánh",
+          "hầm xương"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm ẩm thực."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0025",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm chủ điểm bảo vệ thiên nhiên:",
+      "words": [
+        "chặt phá rừng",
+        "rừng nguyên sinh",
+        "trồng rừng",
+        "xả rác bừa bãi",
+        "nguồn nước ngọt",
+        "tiết kiệm nước",
+        "đốt nương rẫy",
+        "biển cả",
+        "thu gom rác"
+      ],
+      "groups": {
+        "G1": "Tài nguyên thiên nhiên",
+        "G2": "Hành động bảo vệ",
+        "G3": "Hành động gây hại"
+      },
+      "answer": {
+        "G1": [
+          "rừng nguyên sinh",
+          "nguồn nước ngọt",
+          "biển cả"
+        ],
+        "G2": [
+          "trồng rừng",
+          "tiết kiệm nước",
+          "thu gom rác"
+        ],
+        "G3": [
+          "chặt phá rừng",
+          "xả rác bừa bãi",
+          "đốt nương rẫy"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm bảo vệ thiên nhiên."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0026",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm giác quan cảm nhận:",
+      "words": [
+        "nồng nàn",
+        "ầm ầm",
+        "tím biếc",
+        "dịu nhẹ",
+        "du dương",
+        "vàng ươm",
+        "thơm ngát",
+        "râm ran",
+        "xanh thẫm"
+      ],
+      "groups": {
+        "G1": "Âm thanh",
+        "G2": "Màu sắc",
+        "G3": "Mùi hương"
+      },
+      "answer": {
+        "G1": [
+          "ầm ầm",
+          "du dương",
+          "râm ran"
+        ],
+        "G2": [
+          "tím biếc",
+          "vàng ươm",
+          "xanh thẫm"
+        ],
+        "G3": [
+          "nồng nàn",
+          "dịu nhẹ",
+          "thơm ngát"
+        ]
+      },
+      "explanation": "Phân loại âm thanh, màu sắc, mùi hương."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0027",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm chủ điểm giao thông:",
+      "words": [
+        "đội mũ bảo hiểm",
+        "xe khách",
+        "hành khách",
+        "thắt dây an toàn",
+        "tàu điện",
+        "tài xế",
+        "đi đúng phần đường",
+        "thuyền máy",
+        "cảnh sát giao thông"
+      ],
+      "groups": {
+        "G1": "Phương tiện",
+        "G2": "Người tham gia",
+        "G3": "Quy tắc an toàn"
+      },
+      "answer": {
+        "G1": [
+          "xe khách",
+          "tàu điện",
+          "thuyền máy"
+        ],
+        "G2": [
+          "hành khách",
+          "tài xế",
+          "cảnh sát giao thông"
+        ],
+        "G3": [
+          "đội mũ bảo hiểm",
+          "thắt dây an toàn",
+          "đi đúng phần đường"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm giao thông."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0028",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm theo âm đầu:",
+      "words": [
+        "sáng tạo",
+        "chăm sóc",
+        "trân quý",
+        "siêng năng",
+        "chân thành",
+        "trưởng thành",
+        "chia sẻ",
+        "che chở",
+        "truyền thống"
+      ],
+      "groups": {
+        "G1": "Âm đầu 'ch'",
+        "G2": "Âm đầu 'tr'",
+        "G3": "Âm đầu 's'"
+      },
+      "answer": {
+        "G1": [
+          "chăm sóc",
+          "chân thành",
+          "che chở"
+        ],
+        "G2": [
+          "trân quý",
+          "trưởng thành",
+          "truyền thống"
+        ],
+        "G3": [
+          "sáng tạo",
+          "siêng năng",
+          "chia sẻ"
+        ]
+      },
+      "explanation": "Phân loại theo âm đầu ch, tr, s."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0029",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm theo âm đầu:",
+      "words": [
+        "rộn rã",
+        "dịu dàng",
+        "giản dị",
+        "rực rỡ",
+        "dũng cảm",
+        "giữ gìn",
+        "rèn luyện",
+        "dẫn đường",
+        "giúp đỡ"
+      ],
+      "groups": {
+        "G1": "Âm đầu 'd'",
+        "G2": "Âm đầu 'gi'",
+        "G3": "Âm đầu 'r'"
+      },
+      "answer": {
+        "G1": [
+          "dịu dàng",
+          "dũng cảm",
+          "dẫn đường"
+        ],
+        "G2": [
+          "giản dị",
+          "giữ gìn",
+          "giúp đỡ"
+        ],
+        "G3": [
+          "rộn rã",
+          "rực rỡ",
+          "rèn luyện"
+        ]
+      },
+      "explanation": "Phân loại theo âm đầu d, gi, r."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0030",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm:",
+      "words": [
+        "thực hành",
+        "compa",
+        "Tin học",
+        "thảo luận",
+        "bút dạ",
+        "Khoa học",
+        "ghi chép",
+        "giấy kiểm tra",
+        "Lịch sử"
+      ],
+      "groups": {
+        "G1": "Từ chỉ đồ dùng học tập",
+        "G2": "Từ chỉ môn học",
+        "G3": "Từ chỉ hoạt động học tập"
+      },
+      "answer": {
+        "G1": [
+          "compa",
+          "bút dạ",
+          "giấy kiểm tra"
+        ],
+        "G2": [
+          "Tin học",
+          "Khoa học",
+          "Lịch sử"
+        ],
+        "G3": [
+          "thực hành",
+          "thảo luận",
+          "ghi chép"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm học tập."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0031",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm:",
+      "words": [
+        "chồi non",
+        "mùa xuân",
+        "mưa rào",
+        "phượng vĩ",
+        "mùa hạ",
+        "nắng gắt",
+        "cành khẳng khiu",
+        "mùa đông",
+        "gió mùa"
+      ],
+      "groups": {
+        "G1": "Tên các mùa",
+        "G2": "Hiện tượng thời tiết",
+        "G3": "Cảnh vật theo mùa"
+      },
+      "answer": {
+        "G1": [
+          "mùa xuân",
+          "mùa hạ",
+          "mùa đông"
+        ],
+        "G2": [
+          "mưa rào",
+          "nắng gắt",
+          "gió mùa"
+        ],
+        "G3": [
+          "chồi non",
+          "phượng vĩ",
+          "cành khẳng khiu"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm các mùa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_3",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k3_c3_chon_0032",
+      "question": "Hãy xếp các từ ngữ sau vào 3 nhóm:",
+      "words": [
+        "giấy khen",
+        "lễ phép",
+        "đọc diễn cảm",
+        "huy chương",
+        "khiêm tốn",
+        "tính nhẩm",
+        "phần quà",
+        "chân thật",
+        "viết chữ đẹp"
+      ],
+      "groups": {
+        "G1": "Từ chỉ tính nết tốt",
+        "G2": "Từ chỉ kỹ năng học tập",
+        "G3": "Từ chỉ phần thưởng"
+      },
+      "answer": {
+        "G1": [
+          "lễ phép",
+          "khiêm tốn",
+          "chân thật"
+        ],
+        "G2": [
+          "đọc diễn cảm",
+          "tính nhẩm",
+          "viết chữ đẹp"
+        ],
+        "G3": [
+          "giấy khen",
+          "huy chương",
+          "phần quà"
+        ]
+      },
+      "explanation": "Phân loại chủ điểm rèn luyện."
     }
   ],
   "reviewReport": {
