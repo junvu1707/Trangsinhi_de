@@ -1,0 +1,4644 @@
+{
+  "contest": "Trạng Nguyên Tiếng Việt",
+  "topic": "Ca dao - Tục ngữ - Thành ngữ Việt Nam",
+  "totalQuestions": 250,
+  "typeDistribution": {
+    "TN": 100,
+    "DT": 60,
+    "SX": 40,
+    "NOI": 30,
+    "CHON": 20
+  },
+  "questions": [
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0001",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'An cư (...) nghiệp.'",
+      "options": {
+        "A": "lạc",
+        "B": "thành",
+        "C": "lập",
+        "D": "bền"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ: 'An cư lạc nghiệp' (có chỗ ở ổn định thì mới yên tâm làm ăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0002",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Áo gấm (...) làng.'",
+      "options": {
+        "A": "qua",
+        "B": "về",
+        "C": "ra",
+        "D": "sang"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ: 'Áo gấm về làng' (vinh quy, thành đạt trở về quê hương)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0003",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Anh em như thể (...) chân.'",
+      "options": {
+        "A": "đôi",
+        "B": "bàn",
+        "C": "tay",
+        "D": "cánh"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Anh em như thể tay chân' (gắn bó mật thiết như bộ phận trên một cơ thể)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0004",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ăn cây nào, (...) cây nấy.'",
+      "options": {
+        "A": "trồng",
+        "B": "tưới",
+        "C": "chăm",
+        "D": "rào"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Ăn cây nào, rào cây nấy' (nhớ ơn và bảo vệ nơi nuôi dưỡng, giúp đỡ mình)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0005",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ăn trông nồi, ngồi trông (...).'",
+      "options": {
+        "A": "hướng",
+        "B": "nhà",
+        "C": "cửa",
+        "D": "bạn"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Ăn trông nồi, ngồi trông hướng' (khuyên ăn uống, đi đứng phải ý tứ, lịch sự)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0006",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ăn quả nhớ kẻ (...) cây.'",
+      "options": {
+        "A": "tưới",
+        "B": "trồng",
+        "C": "chăm",
+        "D": "hái"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Ăn quả nhớ kẻ trồng cây' (biết ơn người đã tạo dựng thành quả)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0007",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ăn kĩ no lâu, cày sâu (...) lúa.'",
+      "options": {
+        "A": "tươi",
+        "B": "xanh",
+        "C": "tốt",
+        "D": "chín"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Ăn kĩ no lâu, cày sâu tốt lúa' (kinh nghiệm ăn uống và làm ruộng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0008",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ăn (...) mặc bền.'",
+      "options": {
+        "A": "ngon",
+        "B": "no",
+        "C": "đủ",
+        "D": "chắc"
+      },
+      "answer": "D",
+      "explanation": "Thành ngữ: 'Ăn chắc mặc bền' (lối sống thiết thực, tiết kiệm, lâu dài)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0009",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Bán anh em xa, (...) láng giềng gần.'",
+      "options": {
+        "A": "mua",
+        "B": "chọn",
+        "C": "tìm",
+        "D": "nhờ"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Bán anh em xa, mua láng giềng gần' (coi trọng tình làng nghĩa xóm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0010",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ba chìm bảy (...).'",
+      "options": {
+        "A": "dạt",
+        "B": "nổi",
+        "C": "lênh",
+        "D": "trôi"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ: 'Ba chìm bảy nổi' (cuộc đời long đong, nhiều thăng trầm vất vả)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0011",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Bốn biển (...) nhà.'",
+      "options": {
+        "A": "quanh",
+        "B": "cùng",
+        "C": "là",
+        "D": "chung"
+      },
+      "answer": "C",
+      "explanation": "Thành ngữ: 'Bốn biển là nhà' (chí hướng rộng mở, đi đâu cũng coi như quê hương)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0012",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cá không ăn muối cá (...).'",
+      "options": {
+        "A": "khô",
+        "B": "nhạt",
+        "C": "hỏng",
+        "D": "ươn"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Cá không ăn muối cá ươn' (nhắc nhở con cái phải biết nghe lời dạy bảo đúng đắn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0013",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cái răng cái tóc là (...) con người.'",
+      "options": {
+        "A": "góc",
+        "B": "gốc",
+        "C": "nét",
+        "D": "vẻ"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Cái răng cái tóc là góc con người' (chăm chút diện mạo gọn gàng, sạch đẹp)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0014",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cái nết đánh chết cái (...).'",
+      "options": {
+        "A": "xấu",
+        "B": "đẹp",
+        "C": "giàu",
+        "D": "sang"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Cái nết đánh chết cái đẹp' (đức hạnh, tính nết quan trọng hơn vẻ ngoài)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0015",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cây ngay không sợ (...) đứng.'",
+      "options": {
+        "A": "gió",
+        "B": "bão",
+        "C": "chết",
+        "D": "ngã"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Cây ngay không sợ chết đứng' (người ngay thẳng không sợ điều tiếng, vu khống)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0016",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cây có cội, nước có (...).'",
+      "options": {
+        "A": "bờ",
+        "B": "sông",
+        "C": "suối",
+        "D": "nguồn"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Cây có cội, nước có nguồn' (mọi người đều có gốc gác, tổ tiên)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0017",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cần kiệm (...) chính.'",
+      "options": {
+        "A": "liêm",
+        "B": "trung",
+        "C": "hiếu",
+        "D": "nhân"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ: 'Cần kiệm liêm chính' (bốn đức tính quý báu của con người)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0018",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cày sâu (...) bẫm.'",
+      "options": {
+        "A": "cấy",
+        "B": "cuốc",
+        "C": "bừa",
+        "D": "gieo"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ: 'Cày sâu cuốc bẫm' (lao động nông nghiệp cần cù, chịu khó)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0019",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cây cao (...) cả.'",
+      "options": {
+        "A": "cành",
+        "B": "lá",
+        "C": "bóng",
+        "D": "tán"
+      },
+      "answer": "C",
+      "explanation": "Thành ngữ: 'Cây cao bóng cả' (ví người lớn tuổi, có uy tín làm chỗ dựa cho con cháu)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0020",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Chết vinh còn hơn sống (...).'",
+      "options": {
+        "A": "khổ",
+        "B": "hèn",
+        "C": "buồn",
+        "D": "nhục"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Chết vinh còn hơn sống nhục' (đề cao danh dự và khí tiết)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0021",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Chim có tổ, người có (...).'",
+      "options": {
+        "A": "tông",
+        "B": "nhà",
+        "C": "làng",
+        "D": "quê"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Chim có tổ, người có tông' (con người ai cũng có tổ tiên, dòng họ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0022",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Chớ thấy sóng cả mà (...) tay chèo.'",
+      "options": {
+        "A": "buông",
+        "B": "ngã",
+        "C": "bỏ",
+        "D": "dừng"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Chớ thấy sóng cả mà ngã tay chèo' (gặp khó khăn không được nản chí)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0023",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Con có cha như nhà có (...).'",
+      "options": {
+        "A": "cửa",
+        "B": "cột",
+        "C": "nóc",
+        "D": "mái"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Con có cha như nhà có nóc' (vai trò che chở, trụ cột của người cha)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0024",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Con sâu bỏ (...) nồi canh.'",
+      "options": {
+        "A": "hỏng",
+        "B": "vào",
+        "C": "lẫn",
+        "D": "rầu"
+      },
+      "answer": "D",
+      "explanation": "Thành ngữ: 'Con sâu bỏ rầu nồi canh' (một cá nhân làm xấu ảnh hưởng cả tập thể)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0025",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Cọp chết để da, người ta chết để (...).'",
+      "options": {
+        "A": "tiếng",
+        "B": "tên",
+        "C": "danh",
+        "D": "công"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Cọp chết để da, người ta chết để tiếng' (sống sao cho để lại tiếng thơm cho đời)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0026",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Chung lưng (...) cật.'",
+      "options": {
+        "A": "góp",
+        "B": "đấu",
+        "C": "chung",
+        "D": "hợp"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ: 'Chung lưng đấu cật' (cùng nhau góp sức, đoàn kết vượt khó)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0027",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Của bền tại (...).'",
+      "options": {
+        "A": "tay",
+        "B": "nhà",
+        "C": "người",
+        "D": "công"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Của bền tại người' (đồ vật dùng lâu hay mau hỏng là do người giữ gìn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0028",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Đất lành (...) đậu.'",
+      "options": {
+        "A": "cây",
+        "B": "hoa",
+        "C": "quả",
+        "D": "chim"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Đất lành chim đậu' (nơi yên ổn, tốt đẹp sẽ thu hút nhiều người tìm đến)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0029",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Đi một ngày đàng, học một (...) khôn.'",
+      "options": {
+        "A": "sàng",
+        "B": "rổ",
+        "C": "lời",
+        "D": "điều"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Đi một ngày đàng, học một sàng khôn' (đi nhiều, trải nghiệm nhiều sẽ mở mang hiểu biết)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0030",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Đói cho sạch, rách cho (...).'",
+      "options": {
+        "A": "đẹp",
+        "B": "thơm",
+        "C": "lành",
+        "D": "ngay"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Đói cho sạch, rách cho thơm' (dù nghèo khó vẫn giữ gìn phẩm giá trong sạch)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0031",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Đoàn kết là sống, (...) là chết.'",
+      "options": {
+        "A": "lẻ loi",
+        "B": "cô đơn",
+        "C": "chia rẽ",
+        "D": "xa cách"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Đoàn kết là sống, chia rẽ là chết' (sức mạnh quyết định của tinh thần đoàn kết)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0032",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Đứng núi này (...) núi nọ.'",
+      "options": {
+        "A": "ngắm",
+        "B": "nhìn",
+        "C": "xem",
+        "D": "trông"
+      },
+      "answer": "D",
+      "explanation": "Thành ngữ: 'Đứng núi này trông núi nọ' (không hài lòng với hiện tại, hay so bì)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0033",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Gần mực thì đen, gần đèn thì (...).'",
+      "options": {
+        "A": "rạng",
+        "B": "chói",
+        "C": "chiếu",
+        "D": "tỏa"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Gần mực thì đen, gần đèn thì rạng' (môi trường sống ảnh hưởng tới tính cách con người)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0034",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Giấy rách phải giữ lấy (...).'",
+      "options": {
+        "A": "trang",
+        "B": "lề",
+        "C": "mép",
+        "D": "bìa"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Giấy rách phải giữ lấy lề' (dù hoàn cảnh nào cũng giữ nề nếp, đạo đức)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0035",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Góp gió thành (...).'",
+      "options": {
+        "A": "mây",
+        "B": "mưa",
+        "C": "bão",
+        "D": "cơn"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Góp gió thành bão' (tích tiểu thành đại, nhiều cái nhỏ gộp lại thành sức mạnh lớn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0036",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Học thầy không tày học (...).'",
+      "options": {
+        "A": "sách",
+        "B": "trường",
+        "C": "anh",
+        "D": "bạn"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Học thầy không tày học bạn' (đề cao việc học hỏi lẫn nhau giữa bạn bè)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0037",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Kiến tha lâu cũng (...) tổ.'",
+      "options": {
+        "A": "đầy",
+        "B": "xong",
+        "C": "nên",
+        "D": "to"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Kiến tha lâu cũng đầy tổ' (kiên trì tích lũy từng chút một ắt thành công)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0038",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Lá lành đùm lá (...).'",
+      "options": {
+        "A": "khô",
+        "B": "rách",
+        "C": "vàng",
+        "D": "héo"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Lá lành đùm lá rách' (người may mắn giúp đỡ người gặp khó khăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0039",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Lửa thử vàng, gian nan thử (...).'",
+      "options": {
+        "A": "lòng",
+        "B": "chí",
+        "C": "sức",
+        "D": "người"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Lửa thử vàng, gian nan thử sức' (khó khăn là phép thử bản lĩnh con người)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0040",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Một con ngựa đau, cả (...) bỏ cỏ.'",
+      "options": {
+        "A": "đàn",
+        "B": "bầy",
+        "C": "chuồng",
+        "D": "tàu"
+      },
+      "answer": "D",
+      "explanation": "Thành ngữ: 'Một con ngựa đau, cả tàu bỏ cỏ' (tình cảm thương yêu, chia sẻ trong cộng đồng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0041",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Năng nhặt (...) bị.'",
+      "options": {
+        "A": "chặt",
+        "B": "đầy",
+        "C": "nặng",
+        "D": "to"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Năng nhặt chặt bị' (chăm chỉ tích góp từng chút nhỏ sẽ có nhiều)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0042",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Nước chảy (...) mòn.'",
+      "options": {
+        "A": "cát",
+        "B": "đá",
+        "C": "bờ",
+        "D": "sông"
+      },
+      "answer": "B",
+      "explanation": "Thành ngữ: 'Nước chảy đá mòn' (kiên trì bền bỉ sẽ làm nên việc khó)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0043",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Nhất tự vi sư, (...) tự vi sư.'",
+      "options": {
+        "A": "nhị",
+        "B": "tam",
+        "C": "bán",
+        "D": "tứ"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Nhất tự vi sư, bán tự vi sư' (một chữ cũng là thầy, nửa chữ cũng là thầy — tôn sư trọng đạo)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0044",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Ở hiền (...) lành.'",
+      "options": {
+        "A": "thấy",
+        "B": "có",
+        "C": "được",
+        "D": "gặp"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Ở hiền gặp lành' (sống hiền hậu, lương thiện sẽ gặp điều tốt đẹp)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0045",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Thắng không kiêu, (...) không nản.'",
+      "options": {
+        "A": "bại",
+        "B": "thua",
+        "C": "kém",
+        "D": "ngã"
+      },
+      "answer": "A",
+      "explanation": "Tục ngữ: 'Thắng không kiêu, bại không nản' (giữ thái độ khiêm tốn khi thắng và kiên trì khi thất bại)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0046",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Thuận vợ thuận chồng, tát bể Đông cũng (...).'",
+      "options": {
+        "A": "vơi",
+        "B": "cạn",
+        "C": "hết",
+        "D": "khô"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Thuận vợ thuận chồng tát bể Đông cũng cạn' (vợ chồng hòa thuận thì việc khó mấy cũng làm được)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0047",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Tốt gỗ hơn tốt (...) sơn.'",
+      "options": {
+        "A": "lớp",
+        "B": "màu",
+        "C": "nước",
+        "D": "vẻ"
+      },
+      "answer": "C",
+      "explanation": "Tục ngữ: 'Tốt gỗ hơn tốt nước sơn' (phẩm chất bên trong quý hơn hình thức bên ngoài)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0048",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Trăm hay không bằng (...) quen.'",
+      "options": {
+        "A": "mắt",
+        "B": "chân",
+        "C": "làm",
+        "D": "tay"
+      },
+      "answer": "D",
+      "explanation": "Tục ngữ: 'Trăm hay không bằng tay quen' (thực hành thường xuyên tạo nên sự thành thạo)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0049",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Uống nước nhớ (...).'",
+      "options": {
+        "A": "nguồn",
+        "B": "suối",
+        "C": "sông",
+        "D": "giếng"
+      },
+      "answer": "A",
+      "explanation": "Thành ngữ: 'Uống nước nhớ nguồn' (lòng biết ơn đối với thế hệ đi trước)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0050",
+      "question": "Chọn từ thích hợp điền vào chỗ trống: 'Vàng thật không sợ (...).'",
+      "options": {
+        "A": "nóng",
+        "B": "lửa",
+        "C": "nước",
+        "D": "thử"
+      },
+      "answer": "B",
+      "explanation": "Tục ngữ: 'Vàng thật không sợ lửa' (người chân chính không ngại thử thách, kiểm chứng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0051",
+      "question": "Câu tục ngữ 'Có công mài sắt, có ngày nên kim' khuyên chúng ta điều gì?",
+      "options": {
+        "A": "Phải biết tiết kiệm tiền bạc",
+        "B": "Giúp đỡ bạn bè khi gặp nạn",
+        "C": "Kiên trì, nhẫn nại rèn luyện thì việc khó mấy cũng thành công",
+        "D": "Thích học nghề thợ rèn"
+      },
+      "answer": "C",
+      "explanation": "Câu tục ngữ mượn việc mài thỏi sắt thành cây kim để khuyên lòng kiên trì, bền bỉ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0052",
+      "question": "Thành ngữ 'Môi hở răng lạnh' nói lên điều gì?",
+      "options": {
+        "A": "Cần giữ ấm cơ thể vào mùa đông",
+        "B": "Khuyên mọi người chăm sóc răng miệng",
+        "C": "Khen ngợi người có hàm răng đẹp",
+        "D": "Sự gắn bó mật thiết; người này gặp khó khăn thì người kia cũng bị ảnh hưởng"
+      },
+      "answer": "D",
+      "explanation": "Môi và răng nương tựa vào nhau; thành ngữ khuyên anh em, cộng đồng phải đoàn kết đùm bọc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0053",
+      "question": "Câu tục ngữ 'Một cây làm chẳng nên non / Ba cây chụm lại nên hòn núi cao' đề cao phẩm chất nào?",
+      "options": {
+        "A": "Tinh thần đoàn kết",
+        "B": "Lòng dũng cảm",
+        "C": "Tính thật thà",
+        "D": "Sự tiết kiệm"
+      },
+      "answer": "A",
+      "explanation": "Một cây đơn lẻ yếu ớt nhưng nhiều cây hợp lại sẽ tạo nên sức mạnh lớn lao."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0054",
+      "question": "Câu tục ngữ 'Học ăn, học nói, học gói, học mở' nhắc nhở điều gì?",
+      "options": {
+        "A": "Chỉ cần học nấu ăn thật ngon",
+        "B": "Rèn luyện từ những việc nhỏ nhất trong giao tiếp và ứng xử hằng ngày",
+        "C": "Học cách gói quà thật đẹp",
+        "D": "Chỉ cần học nói trước đám đông"
+      },
+      "answer": "B",
+      "explanation": "Khuyên con người học hỏi lễ nghi, phép tắc và sự khéo léo trong sinh hoạt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0055",
+      "question": "Thành ngữ 'Đầu xuôi đuôi lọt' có nghĩa là gì?",
+      "options": {
+        "A": "Con cá bơi rất nhanh dưới nước",
+        "B": "Cái đầu phải to hơn cái đuôi",
+        "C": "Việc khởi đầu thuận lợi thì các bước tiếp theo cũng dễ suôn sẻ",
+        "D": "Làm việc gì cũng phải làm từ cuối lên"
+      },
+      "answer": "C",
+      "explanation": "Khi bước mở đầu diễn ra suôn sẻ thì toàn bộ công việc sau đó dễ thành công."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0056",
+      "question": "Câu tục ngữ 'Vạn sự khởi đầu nan' nhắc nhở chúng ta điều gì khi bắt đầu một việc mới?",
+      "options": {
+        "A": "Việc gì cũng dễ dàng ngay từ đầu",
+        "B": "Gặp khó khăn ban đầu thì nên bỏ cuộc",
+        "C": "Không nên bắt đầu việc gì mới",
+        "D": "Mọi việc lúc mới bắt đầu đều có khó khăn, cần kiên trì vượt qua"
+      },
+      "answer": "D",
+      "explanation": "'Vạn sự khởi đầu nan' (mọi việc lúc khởi đầu đều khó) nhắc ta không nản lòng trước trở ngại ban đầu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0057",
+      "question": "Câu tục ngữ 'Mất bò mới lo làm chuồng' phê phán thói quen nào?",
+      "options": {
+        "A": "Chủ quan, không phòng ngừa trước, để xảy ra mất mát rồi mới khắc phục",
+        "B": "Không biết cách chăn nuôi trâu bò",
+        "C": "Làm chuồng bò quá nhỏ",
+        "D": "Hay quên đường về nhà"
+      },
+      "answer": "A",
+      "explanation": "Phê phán thái độ thiếu phòng bị, đợi hậu quả xảy ra mới lo sửa chữa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0058",
+      "question": "Thành ngữ 'Ếch ngồi đáy giếng' dùng để nói về ai?",
+      "options": {
+        "A": "Người thích bơi lội dưới nước",
+        "B": "Người có hiểu biết hạn hẹp nhưng lại chủ quan, tự phụ",
+        "C": "Người sống ở vùng nông thôn",
+        "D": "Người rất thông minh, nhanh nhẹn"
+      },
+      "answer": "B",
+      "explanation": "Con ếch ở dưới giếng chỉ thấy bầu trời bé bằng chiếc vung -> ví người tầm nhìn hạn hẹp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0059",
+      "question": "Câu tục ngữ 'Thuốc đắng dã tật, sự thật mất lòng' có ý nghĩa gì?",
+      "options": {
+        "A": "Thuốc nào đắng cũng chữa được bách bệnh",
+        "B": "Không nên nói thật với bạn bè",
+        "C": "Những lời góp ý thẳng thắn tuy khó nghe nhưng lại giúp ta sửa sai và tiến bộ",
+        "D": "Chỉ nên nói những lời ngọt ngào"
+      },
+      "answer": "C",
+      "explanation": "Lời khuyên chân thành thường khó nghe lúc đầu nhưng rất có ích cho bản thân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0060",
+      "question": "Câu tục ngữ 'Ở chọn nơi, chơi chọn bạn' khuyên ta điều gì?",
+      "options": {
+        "A": "Phải chuyển nhà thật nhiều lần",
+        "B": "Không nên kết bạn với ai cả",
+        "C": "Chỉ chơi với những bạn giàu có",
+        "D": "Biết lựa chọn môi trường sống lành mạnh và kết giao với bạn tốt"
+      },
+      "answer": "D",
+      "explanation": "Môi trường và bạn bè ảnh hưởng lớn đến việc hình thành nhân cách."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0061",
+      "question": "Thành ngữ 'Nước đến chân mới nhảy' phê phán thái độ nào?",
+      "options": {
+        "A": "Tính chần chừ, nước tới sát hạn mới vội vàng làm",
+        "B": "Khả năng nhảy xa rất giỏi",
+        "C": "Thích tắm biển vào mùa hè",
+        "D": "Làm việc rất cẩn thận, chu đáo"
+      },
+      "answer": "A",
+      "explanation": "Phê phán sự lười biếng, đợi đến phút cuối mới cuống cuồng xử lí."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0062",
+      "question": "Câu tục ngữ 'Chuồn chuồn bay thấp thì mưa / Bay cao thì nắng, bay vừa thì râm' thuộc chủ đề nào?",
+      "options": {
+        "A": "Đạo lí làm người",
+        "B": "Kinh nghiệm quan sát thiên nhiên, dự báo thời tiết",
+        "C": "Tình cảm gia đình",
+        "D": "Lao động sản xuất"
+      },
+      "answer": "B",
+      "explanation": "Ông cha ta quan sát độ cao bay của chuồn chuồn để đoán thời tiết nắng mưa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0063",
+      "question": "Câu tục ngữ 'Đêm tháng năm chưa nằm đã sáng / Ngày tháng mười chưa cười đã tối' nói về điều gì?",
+      "options": {
+        "A": "Cảnh đẹp mùa hè và mùa thu",
+        "B": "Cách thức ngủ nghỉ hằng ngày",
+        "C": "Quy luật đêm ngắn vào tháng năm và ngày ngắn vào tháng mười âm lịch",
+        "D": "Lễ hội truyền thống"
+      },
+      "answer": "C",
+      "explanation": "Kinh nghiệm về độ dài ngày và đêm theo hai mùa trong năm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0064",
+      "question": "Thành ngữ 'Tay làm hàm nhai, tay quai miệng trễ' khuyên con người điều gì?",
+      "options": {
+        "A": "Phải ăn thật nhanh mới kịp giờ",
+        "B": "Không nên vừa ăn vừa nói",
+        "C": "Chỉ cần nghỉ ngơi cũng có cái ăn",
+        "D": "Chăm chỉ lao động thì mới có cơm ăn áo mặc, lười biếng sẽ thiếu thốn"
+      },
+      "answer": "D",
+      "explanation": "Đề cao giá trị của lao động tự lập."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0065",
+      "question": "Câu tục ngữ 'Lời chào cao hơn mâm cỗ' nhấn mạnh điều gì?",
+      "options": {
+        "A": "Thái độ lễ phép, niềm nở, kính trọng quý hơn cả vật chất, mâm cao cỗ đầy",
+        "B": "Mâm cỗ ngày Tết rất đắt tiền",
+        "C": "Chỉ cần chào hỏi mà không cần làm việc",
+        "D": "Nên chào thật to khi bước vào nhà"
+      },
+      "answer": "A",
+      "explanation": "Tình cảm chân thành và phép lịch sự trong giao tiếp đáng quý hơn vật chất."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0066",
+      "question": "Câu tục ngữ 'Trẻ cậy cha, già cậy con' nói về điều gì?",
+      "options": {
+        "A": "Trẻ em không cần tự lập",
+        "B": "Sự gắn bó, nương tựa và trách nhiệm yêu thương giữa cha mẹ và con cái",
+        "C": "Người già rất thích đi chơi",
+        "D": "Cha mẹ không cần dạy dỗ con"
+      },
+      "answer": "B",
+      "explanation": "Lúc nhỏ con cái nhờ cha mẹ nuôi dưỡng, khi cha mẹ già yếu con cái phụng dưỡng lại."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0067",
+      "question": "Thành ngữ 'Lá rụng về cội' thường nói về tình cảm nào?",
+      "options": {
+        "A": "Nỗi buồn khi mùa thu đến",
+        "B": "Sự chăm chỉ quét lá sân vườn",
+        "C": "Lòng thủy chung luôn hướng về quê hương, nguồn cội",
+        "D": "Niềm vui khi cây ra hoa"
+      },
+      "answer": "C",
+      "explanation": "Dù đi xa đến đâu, con người vẫn luôn nhớ về quê hương, tổ tiên."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0068",
+      "question": "Câu tục ngữ 'Nhà sạch thì mát, bát sạch thì ngon cơm' khuyên ta điều gì?",
+      "options": {
+        "A": "Nên mua nhiều bát đĩa mới",
+        "B": "Chỉ ăn cơm khi trời mát",
+        "C": "Không cần dọn dẹp sân vườn",
+        "D": "Giữ gìn nhà cửa, đồ dùng ăn uống sạch sẽ để bảo vệ sức khỏe và tinh thần thoải mái"
+      },
+      "answer": "D",
+      "explanation": "Đề cao thói quen giữ gìn vệ sinh ngăn nắp trong gia đình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0069",
+      "question": "Thành ngữ 'Chân cứng đá mềm' dùng để chúc hoặc khen ngợi điều gì?",
+      "options": {
+        "A": "Sức khỏe dẻo dai, ý chí vững vàng vượt qua mọi trở ngại",
+        "B": "Đôi giày rất bền chắc",
+        "C": "Viên đá rất mềm dễ vỡ",
+        "D": "Khả năng đá bóng giỏi"
+      },
+      "answer": "A",
+      "explanation": "Chúc người đi xa mạnh khỏe, bền bỉ trước mọi khó khăn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0070",
+      "question": "Câu tục ngữ 'Không thầy đố mày làm nên' đề cao vai trò của ai?",
+      "options": {
+        "A": "Bạn bè cùng lớp",
+        "B": "Người thầy trong việc truyền dạy tri thức và đạo đức",
+        "C": "Người hàng xóm",
+        "D": "Người thợ xây dựng"
+      },
+      "answer": "B",
+      "explanation": "Nhấn mạnh công lao dạy dỗ của thầy cô đối với sự trưởng thành của mỗi người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0071",
+      "question": "Câu tục ngữ 'Thất bại là mẹ thành công' khuyên ta thái độ nào?",
+      "options": {
+        "A": "Sợ thất bại nên không dám thử",
+        "B": "Gặp thất bại là dừng lại ngay",
+        "C": "Không nản lòng trước thất bại, biết rút kinh nghiệm để vươn tới thành công",
+        "D": "Thành công không cần cố gắng"
+      },
+      "answer": "C",
+      "explanation": "Mỗi lần vấp ngã là một bài học quý để đạt kết quả tốt hơn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0072",
+      "question": "Câu tục ngữ 'Đời cha ăn mặn, đời con khát nước' nhắc nhở điều gì?",
+      "options": {
+        "A": "Không nên ăn thức ăn quá mặn",
+        "B": "Phải uống nhiều nước mỗi ngày",
+        "C": "Cha và con thích ăn uống giống nhau",
+        "D": "Việc làm của thế hệ trước sẽ ảnh hưởng trực tiếp đến thế hệ sau"
+      },
+      "answer": "D",
+      "explanation": "Khuyên người đời sống có đức, làm điều thiện để tích phúc cho con cháu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0073",
+      "question": "Thành ngữ 'Gậy ông đập lưng ông' có nghĩa là gì?",
+      "options": {
+        "A": "Bày mưu hại người khác nhưng cuối cùng chính mình lại gánh hậu quả",
+        "B": "Ông dùng gậy chống khi đi bộ",
+        "C": "Hai người đánh nhau bằng gậy",
+        "D": "Làm việc rất chăm chỉ"
+      },
+      "answer": "A",
+      "explanation": "Kẻ gian mưu mô hại người lại tự chuốc họa vào thân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0074",
+      "question": "Câu tục ngữ 'Trâu buộc ghét trâu ăn' phê phán thói xấu nào?",
+      "options": {
+        "A": "Lười biếng lao động",
+        "B": "Ghen ăn tức ở, đố kị khi thấy người khác hơn mình",
+        "C": "Nóng nảy, mất bình tĩnh",
+        "D": "Nói dối thầy cô"
+      },
+      "answer": "B",
+      "explanation": "Con trâu bị buộc ghen tức với con trâu được thả ăn tự do -> ví lòng đố kị."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0075",
+      "question": "Câu tục ngữ 'Học một biết mười' khen ngợi điều gì?",
+      "options": {
+        "A": "Người đọc sách rất nhanh",
+        "B": "Người thuộc nhiều bảng cửu chương",
+        "C": "Người thông minh, biết suy luận mở rộng từ điều đã học",
+        "D": "Người học thuộc lòng giỏi"
+      },
+      "answer": "C",
+      "explanation": "Từ một kiến thức cơ bản có thể hiểu và vận dụng sang nhiều điều khác."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0076",
+      "question": "Câu tục ngữ 'Tấc đất tấc vàng' khẳng định giá trị của điều gì?",
+      "options": {
+        "A": "Vàng bạc châu báu",
+        "B": "Nghề khai thác mỏ",
+        "C": "Đồ trang sức quý hiếm",
+        "D": "Đất đai vô cùng quý giá đối với đời sống và sản xuất"
+      },
+      "answer": "D",
+      "explanation": "Mỗi tấc đất đều quý như vàng vì mang lại lương thực, nơi ở và sự sống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0077",
+      "question": "Thành ngữ 'Ngồi mát ăn bát vàng' chỉ cảnh sống như thế nào?",
+      "options": {
+        "A": "Không phải làm việc vất vả mà vẫn được hưởng cuộc sống sung sướng, đầy đủ",
+        "B": "Ngồi dưới bóng cây ăn cơm",
+        "C": "Bát cơm làm bằng vàng thật",
+        "D": "Trời mát mẻ dễ chịu"
+      },
+      "answer": "A",
+      "explanation": "Chỉ sự hưởng thụ nhàn nhã, sung túc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0078",
+      "question": "Câu tục ngữ 'Của một đồng, công một nén' nhấn mạnh điều gì?",
+      "options": {
+        "A": "Tiền bạc rất khó kiếm",
+        "B": "Công sức bỏ ra để làm nên hoặc giữ gìn đồ vật còn quý hơn giá trị vật chất của nó",
+        "C": "Một nén vàng bằng một đồng tiền",
+        "D": "Không nên mua đồ đắt tiền"
+      },
+      "answer": "B",
+      "explanation": "Đề cao giá trị công lao, tâm huyết hơn giá tiền món đồ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0079",
+      "question": "Thành ngữ 'Mất cả chì lẫn chài' có nghĩa là gì?",
+      "options": {
+        "A": "Đi câu cá bị đứt dây",
+        "B": "Quên mang đồ nghề khi ra sông",
+        "C": "Tham lam hoặc tính toán sai nên mất trắng toàn bộ cả vốn lẫn lời",
+        "D": "Bắt được rất nhiều cá lớn"
+      },
+      "answer": "C",
+      "explanation": "Ví tình cảnh thua thiệt hoàn toàn, chẳng giữ lại được thứ gì."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0080",
+      "question": "Câu tục ngữ 'Tre già măng mọc' mang ý nghĩa gì?",
+      "options": {
+        "A": "Cây tre rất dễ trồng ở làng quê",
+        "B": "Măng non ăn rất ngon vào mùa xuân",
+        "C": "Cây tre già sẽ tự đổ xuống",
+        "D": "Thế hệ trẻ tiếp nối, kế thừa xứng đáng thế hệ đi trước"
+      },
+      "answer": "D",
+      "explanation": "Quy luật tiếp nối tự nhiên và tốt đẹp giữa các thế hệ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0081",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Bán anh em xa, mua láng giềng gần.'",
+      "options": {
+        "A": "bán – mua và xa – gần",
+        "B": "anh em – láng giềng",
+        "C": "bán – xa",
+        "D": "mua – gần"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ dùng hai cặp từ đối lập nhau là 'bán – mua' và 'xa – gần'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0082",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Kính trên nhường dưới.'",
+      "options": {
+        "A": "kính – nhường",
+        "B": "trên – dưới",
+        "C": "kính – trên",
+        "D": "nhường – dưới"
+      },
+      "answer": "B",
+      "explanation": "'trên' và 'dưới' là hai từ chỉ vị trí, vai vế trái nghĩa nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0083",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Xấu đều hơn tốt lỏi.'",
+      "options": {
+        "A": "xấu – đều",
+        "B": "đều – lỏi",
+        "C": "xấu – tốt",
+        "D": "hơn – lỏi"
+      },
+      "answer": "C",
+      "explanation": "'xấu' và 'tốt' là cặp từ trái nghĩa về chất lượng, tính chất."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0084",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Đất lành chim đậu, đất dữ chim bay.'",
+      "options": {
+        "A": "đất – chim",
+        "B": "lành – chim",
+        "C": "đậu – đất",
+        "D": "lành – dữ"
+      },
+      "answer": "D",
+      "explanation": "'lành' (tốt, yên ổn) trái nghĩa với 'dữ' (hung dữ, bất an)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0085",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Mất lòng trước, được lòng sau.'",
+      "options": {
+        "A": "mất – được và trước – sau",
+        "B": "lòng – trước",
+        "C": "mất – sau",
+        "D": "được – lòng"
+      },
+      "answer": "A",
+      "explanation": "Câu tục ngữ có hai cặp từ trái nghĩa: 'mất – được' và 'trước – sau'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0086",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Lên thác xuống ghềnh.'",
+      "options": {
+        "A": "thác – ghềnh",
+        "B": "lên – xuống",
+        "C": "lên – thác",
+        "D": "xuống – ghềnh"
+      },
+      "answer": "B",
+      "explanation": "'lên' và 'xuống' là cặp động từ chỉ hướng trái ngược nhau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0087",
+      "question": "Tìm cặp từ trái nghĩa trong câu tục ngữ: 'Kẻ ăn không hết, người lần chẳng ra.'",
+      "options": {
+        "A": "kẻ – người",
+        "B": "ăn – lần",
+        "C": "hết – chẳng ra (có – không)",
+        "D": "không – chẳng"
+      },
+      "answer": "C",
+      "explanation": "Đối lập giữa cảnh thừa mứa ('ăn không hết') và thiếu thốn ('lần chẳng ra')."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0088",
+      "question": "Câu tục ngữ nào dưới đây có sử dụng biện pháp so sánh?",
+      "options": {
+        "A": "Có chí thì nên.",
+        "B": "Nước chảy đá mòn.",
+        "C": "Đói cho sạch, rách cho thơm.",
+        "D": "Công cha như núi Thái Sơn."
+      },
+      "answer": "D",
+      "explanation": "'Công cha' được so sánh với 'núi Thái Sơn' qua từ 'như'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0089",
+      "question": "Thành ngữ nào dưới đây sử dụng biện pháp so sánh?",
+      "options": {
+        "A": "Vững như kiềng ba chân.",
+        "B": "Chung lưng đấu cật.",
+        "C": "Kiên trì bền bỉ.",
+        "D": "Lá lành đùm lá rách."
+      },
+      "answer": "A",
+      "explanation": "Từ 'như' so sánh độ vững chắc với 'kiềng ba chân'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0090",
+      "question": "Trong câu ca dao 'Bầu ơi thương lấy bí cùng / Tuy rằng khác giống nhưng chung một giàn', tác giả dùng biện pháp nghệ thuật nào?",
+      "options": {
+        "A": "Điệp ngữ",
+        "B": "Nhân hóa",
+        "C": "So sánh ngang bằng",
+        "D": "Chơi chữ"
+      },
+      "answer": "B",
+      "explanation": "Gọi 'Bầu ơi' và khuyên bầu biết 'thương lấy bí' như con người -> nhân hóa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0091",
+      "question": "Từ 'mặt' trong thành ngữ 'Bán mặt cho đất, bán lưng cho trời' thuộc từ loại nào?",
+      "options": {
+        "A": "Động từ",
+        "B": "Tính từ",
+        "C": "Danh từ",
+        "D": "Đại từ"
+      },
+      "answer": "C",
+      "explanation": "'mặt' chỉ bộ phận cơ thể (ở đây chỉ khuôn mặt cúi xuống ruộng) nên là danh từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0092",
+      "question": "Từ 'ngọt' trong câu tục ngữ 'Chia ngọt sẻ bùi' thuộc từ loại nào?",
+      "options": {
+        "A": "Danh từ",
+        "B": "Động từ",
+        "C": "Đại từ",
+        "D": "Tính từ"
+      },
+      "answer": "D",
+      "explanation": "'ngọt' (với nghĩa chuyển chỉ niềm vui, sướng) gốc là tính từ chỉ vị giác."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0093",
+      "question": "Từ 'trồng' trong câu tục ngữ 'Đời cha trồng cây, đời con ăn quả' thuộc từ loại nào?",
+      "options": {
+        "A": "Động từ",
+        "B": "Danh từ",
+        "C": "Tính từ",
+        "D": "Kết từ"
+      },
+      "answer": "A",
+      "explanation": "'trồng' chỉ hoạt động vun trồng nên là động từ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0094",
+      "question": "Trong câu tục ngữ 'Nước chảy đá mòn', có mấy cụm chủ - vị?",
+      "options": {
+        "A": "1 cụm",
+        "B": "2 cụm",
+        "C": "3 cụm",
+        "D": "4 cụm"
+      },
+      "answer": "B",
+      "explanation": "2 cụm chủ - vị tạo thành 2 vế câu ghép: (1) Nước / chảy; (2) đá / mòn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0095",
+      "question": "Câu tục ngữ nào dưới đây nói về kinh nghiệm trồng trọt?",
+      "options": {
+        "A": "Uống nước nhớ nguồn.",
+        "B": "Chớ thấy sóng cả mà ngã tay chèo.",
+        "C": "Nhất nước, nhì phân, tam cần, tứ giống.",
+        "D": "Đi hỏi già, về nhà hỏi trẻ."
+      },
+      "answer": "C",
+      "explanation": "Đúc kết 4 yếu tố quan trọng nhất trong nghề trồng lúa: nước, phân bón, sự cần cù và giống tốt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0096",
+      "question": "Câu tục ngữ nào nói về hiện tượng thời tiết mưa bão?",
+      "options": {
+        "A": "Ăn chắc mặc bền.",
+        "B": "Tốt danh hơn lành áo.",
+        "C": "Học thầy không tày học bạn.",
+        "D": "Tháng bảy heo may, chuồn chuồn bay thì bão."
+      },
+      "answer": "D",
+      "explanation": "Kinh nghiệm dự báo bão vào tháng bảy âm lịch."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0097",
+      "question": "Thành ngữ 'Mặt tươi như hoa' miêu tả điều gì?",
+      "options": {
+        "A": "Gương mặt vui vẻ, rạng rỡ, đầy sức sống",
+        "B": "Bông hoa nở rất to",
+        "C": "Mặt trời mọc buổi sáng",
+        "D": "Người thích trồng hoa"
+      },
+      "answer": "A",
+      "explanation": "So sánh nét mặt tươi tắn với bông hoa nở rộ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0098",
+      "question": "Câu tục ngữ 'Đánh rắn phải đánh dập đầu' khuyên ta điều gì trong giải quyết công việc?",
+      "options": {
+        "A": "Nên đi bắt rắn ngoài đồng",
+        "B": "Giải quyết vấn đề phải triệt để, nhắm đúng vào nguyên nhân gốc rễ",
+        "C": "Không nên đi rừng một mình",
+        "D": "Phải chạy thật nhanh khi gặp nguy hiểm"
+      },
+      "answer": "B",
+      "explanation": "Dùng hình ảnh ẩn dụ khuyên xử lí tận gốc rễ vấn đề."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0099",
+      "question": "Câu tục ngữ 'Rừng vàng, biển bạc' ca ngợi điều gì?",
+      "options": {
+        "A": "Giá vàng bạc rất cao",
+        "B": "Nghề thợ kim hoàn",
+        "C": "Sự giàu có, trù phú của tài nguyên thiên nhiên đất nước ta",
+        "D": "Cảnh đẹp vùng núi cao"
+      },
+      "answer": "C",
+      "explanation": "Khẳng định nguồn tài nguyên quý giá từ rừng và biển của Tổ quốc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "TN",
+      "questionId": "cdtn_tn_0100",
+      "question": "Câu tục ngữ 'Muốn biết phải hỏi, muốn giỏi phải học' khuyên học sinh điều gì?",
+      "options": {
+        "A": "Chỉ cần hỏi bạn khi làm bài",
+        "B": "Chỉ cần đọc sách một mình",
+        "C": "Không nên hỏi thầy cô",
+        "D": "Phải ham học hỏi, khiêm tốn lắng nghe và chăm chỉ rèn luyện"
+      },
+      "answer": "D",
+      "explanation": "Khuyên tinh thần cầu thị, chủ động hỏi han và chuyên cần học tập."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0001",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Áo rách khéo vá hơn lành vụng (...).'",
+      "blankAnswer": "may",
+      "answer": "may",
+      "explanation": "Tục ngữ: 'Áo rách khéo vá hơn lành vụng may.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0002",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Án binh bất (...).'",
+      "blankAnswer": "động",
+      "answer": "động",
+      "explanation": "Thành ngữ: 'Án binh bất động' (giữ nguyên quân không hành động để chờ thời cơ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0003",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Anh hùng xuất (...).'",
+      "blankAnswer": "thiếu niên",
+      "answer": "thiếu niên",
+      "explanation": "Câu thành ngữ: 'Anh hùng xuất thiếu niên' (tài năng lớn có thể bộc lộ từ tuổi trẻ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0004",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ăn ốc nói (...).'",
+      "blankAnswer": "mò",
+      "answer": "mò",
+      "explanation": "Thành ngữ: 'Ăn ốc nói mò' (nói đoán mò không có căn cứ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0005",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Ăn cơm mới, nói chuyện (...).'",
+      "blankAnswer": "cũ",
+      "answer": "cũ",
+      "explanation": "Tục ngữ: 'Ăn cơm mới, nói chuyện cũ' (ôn lại chuyện xưa trong niềm vui mùa mới)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0006",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ăn mặn (...) nước.'",
+      "blankAnswer": "khát",
+      "answer": "khát",
+      "explanation": "Thành ngữ: 'Ăn mặn khát nước' (làm điều xấu sẽ gặp quả báo tương ứng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0007",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ăn miếng, (...) miếng.'",
+      "blankAnswer": "trả",
+      "answer": "trả",
+      "explanation": "Thành ngữ: 'Ăn miếng, trả miếng' (đối đáp lại ngang ngửa)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0008",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Ăn mít bỏ (...).'",
+      "blankAnswer": "xơ",
+      "answer": "xơ",
+      "explanation": "Thành ngữ: 'Ăn mít bỏ xơ' (chọn lấy phần tốt, bỏ phần vô ích)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0009",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ăn ngay nói (...).'",
+      "blankAnswer": "thẳng",
+      "answer": "thẳng",
+      "explanation": "Thành ngữ: 'Ăn ngay nói thẳng' (sống trung thực, ngay thẳng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0010",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Ăn không rau như đau không (...).'",
+      "blankAnswer": "thuốc",
+      "answer": "thuốc",
+      "explanation": "Tục ngữ: 'Ăn không rau như đau không thuốc' (vai trò quan trọng của rau xanh trong bữa ăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0011",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Ăn cỗ đi trước, (...) nước theo sau.'",
+      "blankAnswer": "lội",
+      "answer": "lội",
+      "explanation": "Tục ngữ: 'Ăn cỗ đi trước, lội nước theo sau' (phê phán người chỉ ham hưởng lợi, né tránh vất vả)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0012",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ba đầu (...) tay.'",
+      "blankAnswer": "sáu",
+      "answer": "sáu",
+      "explanation": "Thành ngữ: 'Ba đầu sáu tay' (ví người có tài năng, sức lực phi thường)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0013",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Bán mặt cho đất, bán (...) cho trời.'",
+      "blankAnswer": "lưng",
+      "answer": "lưng",
+      "explanation": "Thành ngữ: 'Bán mặt cho đất, bán lưng cho trời' (nỗi vất vả của người nông dân)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0014",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Ba mặt (...) lời.'",
+      "blankAnswer": "một",
+      "answer": "một",
+      "explanation": "Thành ngữ: 'Ba mặt một lời' (gặp mặt trực tiếp các bên để làm rõ sự việc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0015",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Bách chiến bách (...).'",
+      "blankAnswer": "thắng",
+      "answer": "thắng",
+      "explanation": "Thành ngữ: 'Bách chiến bách thắng' (đánh trăm trận thắng cả trăm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0016",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Bán tín bán (...).'",
+      "blankAnswer": "nghi",
+      "answer": "nghi",
+      "explanation": "Thành ngữ: 'Bán tín bán nghi' (nửa tin nửa ngờ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0017",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Biển chê sông nhỏ, biển đâu nước (...).'",
+      "blankAnswer": "còn",
+      "answer": "còn",
+      "explanation": "Tục ngữ: 'Biển chê sông nhỏ, biển đâu nước còn' (phải biết trân trọng sự đóng góp từ những điều nhỏ bé)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0018",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Bĩ cực thái (...).'",
+      "blankAnswer": "lai",
+      "answer": "lai",
+      "explanation": "Thành ngữ: 'Bĩ cực thái lai' (hết cơn bĩ cực sẽ đến thời vận tốt đẹp)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0019",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Cánh hồng (...) bổng.'",
+      "blankAnswer": "bay",
+      "answer": "bay",
+      "explanation": "Thành ngữ: 'Cánh hồng bay bổng' (vươn cao, vươn xa)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0020",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Cành vàng lá (...).'",
+      "blankAnswer": "ngọc",
+      "answer": "ngọc",
+      "explanation": "Thành ngữ: 'Cành vàng lá ngọc' (chỉ người xuất thân cao sang, quyền quý)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0021",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Cầm kì (...) họa.'",
+      "blankAnswer": "thi",
+      "answer": "thi",
+      "explanation": "Thành ngữ: 'Cầm kì thi họa' (bốn môn nghệ thuật tao nhã: đàn, cờ, thơ, vẽ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0022",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Công thành (...) toại.'",
+      "blankAnswer": "danh",
+      "answer": "danh",
+      "explanation": "Thành ngữ: 'Công thành danh toại' (sự nghiệp thành công, tên tuổi rạng rỡ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0023",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Cha sinh (...) dưỡng.'",
+      "blankAnswer": "mẹ",
+      "answer": "mẹ",
+      "explanation": "Thành ngữ: 'Cha sinh mẹ dưỡng' (công lao sinh thành, nuôi nấng của cha mẹ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0024",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chân ướt chân (...).'",
+      "blankAnswer": "ráo",
+      "answer": "ráo",
+      "explanation": "Thành ngữ: 'Chân ướt chân ráo' (chỉ người vừa mới đến một nơi xa lạ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0025",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chọn mặt (...) vàng.'",
+      "blankAnswer": "gửi",
+      "answer": "gửi",
+      "explanation": "Thành ngữ: 'Chọn mặt gửi vàng' (chọn đúng người tin cậy để giao việc quan trọng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0026",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chia ngọt (...) bùi.'",
+      "blankAnswer": "sẻ",
+      "answer": "sẻ",
+      "explanation": "Thành ngữ: 'Chia ngọt sẻ bùi' (cùng nhau chia sẻ niềm vui và khó khăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0027",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chim sa cá (...).'",
+      "blankAnswer": "lặn",
+      "answer": "lặn",
+      "explanation": "Thành ngữ: 'Chim sa cá lặn' (ca ngợi vẻ đẹp tuyệt trần)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0028",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Coi trời bằng (...).'",
+      "blankAnswer": "vung",
+      "answer": "vung",
+      "explanation": "Thành ngữ: 'Coi trời bằng vung' (thái độ ngông cuồng, coi thường mọi thứ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0029",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Con rồng (...) tiên.'",
+      "blankAnswer": "cháu",
+      "answer": "cháu",
+      "explanation": "Thành ngữ: 'Con rồng cháu tiên' (nguồn gốc cao quý, tự hào của dân tộc Việt Nam)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0030",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chắc như (...) đóng cột.'",
+      "blankAnswer": "đinh",
+      "answer": "đinh",
+      "explanation": "Thành ngữ: 'Chắc như đinh đóng cột' (lời nói, cam kết vô cùng chắc chắn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0031",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chân cứng (...) mềm.'",
+      "blankAnswer": "đá",
+      "answer": "đá",
+      "explanation": "Thành ngữ: 'Chân cứng đá mềm' (vững bước vượt qua mọi gian khổ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0032",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Chí công (...) tư.'",
+      "blankAnswer": "vô",
+      "answer": "vô",
+      "explanation": "Thành ngữ: 'Chí công vô tư' (hết lòng vì việc chung, không mưu lợi riêng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0033",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Cười hở mười cái (...).'",
+      "blankAnswer": "răng",
+      "answer": "răng",
+      "explanation": "Thành ngữ: 'Cười hở mười cái răng' (cười tươi tắn, sảng khoái)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0034",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Cưỡi ngựa (...) hoa.'",
+      "blankAnswer": "xem",
+      "answer": "xem",
+      "explanation": "Thành ngữ: 'Cưỡi ngựa xem hoa' (làm việc hay tìm hiểu qua loa, hời hợt)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0035",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Dãi nắng dầm (...).'",
+      "blankAnswer": "sương",
+      "answer": "sương",
+      "explanation": "Thành ngữ: 'Dãi nắng dầm sương' (chịu đựng nhiều vất vả, mưa nắng ngoài trời)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0036",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Danh bất hư (...).'",
+      "blankAnswer": "truyền",
+      "answer": "truyền",
+      "explanation": "Thành ngữ: 'Danh bất hư truyền' (tiếng tăm hoàn toàn xứng đáng với thực tế)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0037",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Danh lam (...) cảnh.'",
+      "blankAnswer": "thắng",
+      "answer": "thắng",
+      "explanation": "Thành ngữ: 'Danh lam thắng cảnh' (cảnh đẹp nổi tiếng của đất nước)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0038",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Dục (...) bất đạt.'",
+      "blankAnswer": "tốc",
+      "answer": "tốc",
+      "explanation": "Thành ngữ: 'Dục tốc bất đạt' (nóng vội thì khó thành công)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0039",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Đá thúng (...) nia.'",
+      "blankAnswer": "đụng",
+      "answer": "đụng",
+      "explanation": "Thành ngữ: 'Đá thúng đụng nia' (tỏ thái độ bực bội, hậm hực)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0040",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Đàn gảy tai (...).'",
+      "blankAnswer": "trâu",
+      "answer": "trâu",
+      "explanation": "Thành ngữ: 'Đàn gảy tai trâu' (nói điều hay với người không hiểu hoặc không tiếp thu)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0041",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Đầu xuôi (...) lọt.'",
+      "blankAnswer": "đuôi",
+      "answer": "đuôi",
+      "explanation": "Tục ngữ: 'Đầu xuôi đuôi lọt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0042",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Đầu bạc (...) long.'",
+      "blankAnswer": "răng",
+      "answer": "răng",
+      "explanation": "Thành ngữ: 'Đầu bạc răng long' (sống đến tuổi già bên nhau)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0043",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Đêm tháng năm chưa nằm đã (...).'",
+      "blankAnswer": "sáng",
+      "answer": "sáng",
+      "explanation": "Tục ngữ: 'Đêm tháng năm chưa nằm đã sáng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0044",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Đồng cam (...) khổ.'",
+      "blankAnswer": "cộng",
+      "answer": "cộng",
+      "explanation": "Thành ngữ: 'Đồng cam cộng khổ' (cùng chia sẻ ngọt bùi và gian khổ)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0045",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Đồng tâm (...) lực.'",
+      "blankAnswer": "hiệp",
+      "answer": "hiệp",
+      "explanation": "Thành ngữ: 'Đồng tâm hiệp lực' (chung lòng chung sức làm việc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0046",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Được mùa chớ phụ ngô khoai / Đến khi thất bát lấy ai (...) cùng.'",
+      "blankAnswer": "bạn",
+      "answer": "bạn",
+      "explanation": "Ca dao: 'Đến khi thất bát lấy ai bạn cùng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0047",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Gà cùng một mẹ chớ hoài (...) nhau.'",
+      "blankAnswer": "đá",
+      "answer": "đá",
+      "explanation": "Tục ngữ: 'Gà cùng một mẹ chớ hoài đá nhau' (anh em một nhà phải yêu thương, không tranh giành)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0048",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Giặc đến nhà, (...) cũng đánh.'",
+      "blankAnswer": "đàn bà",
+      "answer": "đàn bà",
+      "explanation": "Tục ngữ: 'Giặc đến nhà, đàn bà cũng đánh' (tinh thần yêu nước quật cường của dân tộc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0049",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Gừng càng già càng (...).'",
+      "blankAnswer": "cay",
+      "answer": "cay",
+      "explanation": "Tục ngữ: 'Gừng càng già càng cay' (càng từng trải càng bản lĩnh, sâu sắc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0050",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Học phải đi đôi với (...).'",
+      "blankAnswer": "hành",
+      "answer": "hành",
+      "explanation": "Tục ngữ: 'Học phải đi đôi với hành' (kết hợp lí thuyết với thực hành)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0051",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Không có (...) làm sao có khói.'",
+      "blankAnswer": "lửa",
+      "answer": "lửa",
+      "explanation": "Tục ngữ: 'Không có lửa làm sao có khói' (mọi sự việc đều có nguyên nhân)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0052",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Không cánh mà (...).'",
+      "blankAnswer": "bay",
+      "answer": "bay",
+      "explanation": "Thành ngữ: 'Không cánh mà bay' (tin tức lan truyền rất nhanh hoặc đồ vật biến mất)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0053",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Lạt mềm (...) chặt.'",
+      "blankAnswer": "buộc",
+      "answer": "buộc",
+      "explanation": "Thành ngữ: 'Lạt mềm buộc chặt' (ứng xử khéo léo, mềm mỏng lại đạt hiệu quả cao)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0054",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Mau sao thì nắng, (...) sao thì mưa.'",
+      "blankAnswer": "vắng",
+      "answer": "vắng",
+      "explanation": "Tục ngữ: 'Mau sao thì nắng, vắng sao thì mưa.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0055",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Một điều nhịn, chín điều (...).'",
+      "blankAnswer": "lành",
+      "answer": "lành",
+      "explanation": "Tục ngữ: 'Một điều nhịn, chín điều lành' (biết nhẫn nhịn sẽ giữ được hòa khí)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0056",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Một miếng khi đói bằng một (...) khi no.'",
+      "blankAnswer": "gói",
+      "answer": "gói",
+      "explanation": "Tục ngữ: 'Một miếng khi đói bằng một gói khi no.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0057",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Mưa dầm (...) lâu.'",
+      "blankAnswer": "thấm",
+      "answer": "thấm",
+      "explanation": "Tục ngữ: 'Mưa dầm thấm lâu' (kiên trì từng chút một sẽ tạo kết quả sâu sắc)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0058",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Nhường cơm (...) áo.'",
+      "blankAnswer": "sẻ",
+      "answer": "sẻ",
+      "explanation": "Thành ngữ: 'Nhường cơm sẻ áo' (đùm bọc, san sẻ cho nhau lúc khó khăn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0059",
+      "question": "Điền từ còn thiếu hoàn chỉnh câu tục ngữ: 'Nói có sách, mách có (...).'",
+      "blankAnswer": "chứng",
+      "answer": "chứng",
+      "explanation": "Tục ngữ: 'Nói có sách, mách có chứng' (nói năng phải có căn cứ, bằng chứng rõ ràng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "DT",
+      "questionId": "cdtn_dt_0060",
+      "question": "Điền từ còn thiếu hoàn chỉnh thành ngữ: 'Sơn hào (...) vị.'",
+      "blankAnswer": "hải",
+      "answer": "hải",
+      "explanation": "Thành ngữ: 'Sơn hào hải vị' (những món ăn quý hiếm từ núi và biển)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0001",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "An",
+        "nghiệp.",
+        "lạc",
+        "cư"
+      ],
+      "answer": "An cư lạc nghiệp.",
+      "explanation": "Thành ngữ hoàn chỉnh: 'An cư lạc nghiệp.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0002",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "em",
+        "Anh",
+        "như",
+        "tay",
+        "thể",
+        "chân."
+      ],
+      "answer": "Anh em như thể tay chân.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Anh em như thể tay chân.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0003",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "quả",
+        "cây.",
+        "trồng",
+        "Ăn",
+        "nhớ",
+        "kẻ"
+      ],
+      "answer": "Ăn quả nhớ kẻ trồng cây.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Ăn quả nhớ kẻ trồng cây.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0004",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "ngồi",
+        "trông",
+        "trông",
+        "nồi,",
+        "Ăn",
+        "hướng."
+      ],
+      "answer": "Ăn trông nồi, ngồi trông hướng.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Ăn trông nồi, ngồi trông hướng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0005",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Bán",
+        "anh",
+        "gần.",
+        "láng",
+        "mua",
+        "xa,",
+        "em",
+        "giềng"
+      ],
+      "answer": "Bán anh em xa, mua láng giềng gần.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Bán anh em xa, mua láng giềng gần.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0006",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "thương",
+        "cùng.",
+        "lấy",
+        "Bầu",
+        "bí",
+        "ơi"
+      ],
+      "answer": "Bầu ơi thương lấy bí cùng.",
+      "explanation": "Ca dao hoàn chỉnh: 'Bầu ơi thương lấy bí cùng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0007",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "góc",
+        "người.",
+        "là",
+        "Cái",
+        "răng",
+        "con",
+        "cái",
+        "tóc"
+      ],
+      "answer": "Cái răng cái tóc là góc con người.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Cái răng cái tóc là góc con người.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0008",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "chết",
+        "Cái",
+        "cái",
+        "đánh",
+        "nết",
+        "đẹp."
+      ],
+      "answer": "Cái nết đánh chết cái đẹp.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Cái nết đánh chết cái đẹp.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0009",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "ngay",
+        "chết",
+        "không",
+        "sợ",
+        "đứng.",
+        "Cây"
+      ],
+      "answer": "Cây ngay không sợ chết đứng.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Cây ngay không sợ chết đứng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0010",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cội,",
+        "nước",
+        "có",
+        "nguồn.",
+        "có",
+        "Cây"
+      ],
+      "answer": "Cây có cội, nước có nguồn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Cây có cội, nước có nguồn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0011",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "người",
+        "có",
+        "Chim",
+        "tông.",
+        "tổ,",
+        "có"
+      ],
+      "answer": "Chim có tổ, người có tông.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Chim có tổ, người có tông.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0012",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "ngã",
+        "thấy",
+        "chèo.",
+        "Chớ",
+        "tay",
+        "sóng",
+        "cả",
+        "mà"
+      ],
+      "answer": "Chớ thấy sóng cả mà ngã tay chèo.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Chớ thấy sóng cả mà ngã tay chèo.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0013",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "ngày",
+        "có",
+        "kim.",
+        "công",
+        "mài",
+        "Có",
+        "sắt,",
+        "nên"
+      ],
+      "answer": "Có công mài sắt, có ngày nên kim.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Có công mài sắt, có ngày nên kim.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0014",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cha",
+        "như",
+        "Con",
+        "nóc.",
+        "có",
+        "có",
+        "nhà"
+      ],
+      "answer": "Con có cha như nhà có nóc.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Con có cha như nhà có nóc.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0015",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Của",
+        "bền",
+        "người.",
+        "tại"
+      ],
+      "answer": "Của bền tại người.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Của bền tại người.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0016",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "lành",
+        "đậu.",
+        "chim",
+        "Đất"
+      ],
+      "answer": "Đất lành chim đậu.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Đất lành chim đậu.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0017",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "học",
+        "sàng",
+        "một",
+        "khôn.",
+        "đàng,",
+        "ngày",
+        "một",
+        "Đi"
+      ],
+      "answer": "Đi một ngày đàng, học một sàng khôn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Đi một ngày đàng, học một sàng khôn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0018",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cho",
+        "thơm.",
+        "Đói",
+        "cho",
+        "sạch,",
+        "rách"
+      ],
+      "answer": "Đói cho sạch, rách cho thơm.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Đói cho sạch, rách cho thơm.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0019",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "gần",
+        "đèn",
+        "đen,",
+        "thì",
+        "thì",
+        "Gần",
+        "rạng.",
+        "mực"
+      ],
+      "answer": "Gần mực thì đen, gần đèn thì rạng.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Gần mực thì đen, gần đèn thì rạng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0020",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "rách",
+        "giữ",
+        "lề.",
+        "lấy",
+        "phải",
+        "Giấy"
+      ],
+      "answer": "Giấy rách phải giữ lấy lề.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Giấy rách phải giữ lấy lề.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0021",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Góp",
+        "gió",
+        "bão.",
+        "thành"
+      ],
+      "answer": "Góp gió thành bão.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Góp gió thành bão.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0022",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "gói,",
+        "ăn,",
+        "mở.",
+        "học",
+        "học",
+        "học",
+        "nói,",
+        "Học"
+      ],
+      "answer": "Học ăn, học nói, học gói, học mở.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Học ăn, học nói, học gói, học mở.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0023",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Học",
+        "không",
+        "học",
+        "tày",
+        "bạn.",
+        "thầy"
+      ],
+      "answer": "Học thầy không tày học bạn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Học thầy không tày học bạn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0024",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cũng",
+        "tha",
+        "tổ.",
+        "đầy",
+        "Kiến",
+        "lâu"
+      ],
+      "answer": "Kiến tha lâu cũng đầy tổ.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Kiến tha lâu cũng đầy tổ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0025",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "lành",
+        "Lá",
+        "đùm",
+        "lá",
+        "rách."
+      ],
+      "answer": "Lá lành đùm lá rách.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Lá lành đùm lá rách.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0026",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cao",
+        "Lời",
+        "hơn",
+        "cỗ.",
+        "mâm",
+        "chào"
+      ],
+      "answer": "Lời chào cao hơn mâm cỗ.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Lời chào cao hơn mâm cỗ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0027",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "vàng,",
+        "gian",
+        "nan",
+        "thử",
+        "sức.",
+        "thử",
+        "Lửa"
+      ],
+      "answer": "Lửa thử vàng, gian nan thử sức.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Lửa thử vàng, gian nan thử sức.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0028",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "mưa.",
+        "vắng",
+        "nắng,",
+        "sao",
+        "Mau",
+        "sao",
+        "thì",
+        "thì"
+      ],
+      "answer": "Mau sao thì nắng, vắng sao thì mưa.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Mau sao thì nắng, vắng sao thì mưa.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0029",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "cỏ.",
+        "đau,",
+        "bỏ",
+        "con",
+        "cả",
+        "ngựa",
+        "Một",
+        "tàu"
+      ],
+      "answer": "Một con ngựa đau, cả tàu bỏ cỏ.",
+      "explanation": "Thành ngữ hoàn chỉnh: 'Một con ngựa đau, cả tàu bỏ cỏ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0030",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "no.",
+        "khi",
+        "một",
+        "Một",
+        "miếng",
+        "gói",
+        "đói",
+        "bằng",
+        "khi"
+      ],
+      "answer": "Một miếng khi đói bằng một gói khi no.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Một miếng khi đói bằng một gói khi no.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0031",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "bị.",
+        "Năng",
+        "chặt",
+        "nhặt"
+      ],
+      "answer": "Năng nhặt chặt bị.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Năng nhặt chặt bị.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0032",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "ngon",
+        "Nhà",
+        "sạch",
+        "thì",
+        "cơm.",
+        "thì",
+        "sạch",
+        "mát,",
+        "bát"
+      ],
+      "answer": "Nhà sạch thì mát, bát sạch thì ngon cơm.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Nhà sạch thì mát, bát sạch thì ngon cơm.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0033",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "có",
+        "sách,",
+        "chứng.",
+        "mách",
+        "Nói",
+        "có"
+      ],
+      "answer": "Nói có sách, mách có chứng.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Nói có sách, mách có chứng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0034",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "đá",
+        "chảy",
+        "mòn.",
+        "Nước"
+      ],
+      "answer": "Nước chảy đá mòn.",
+      "explanation": "Thành ngữ hoàn chỉnh: 'Nước chảy đá mòn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0035",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "hiền",
+        "lành.",
+        "gặp",
+        "Ở"
+      ],
+      "answer": "Ở hiền gặp lành.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Ở hiền gặp lành.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0036",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "không",
+        "bại",
+        "nản.",
+        "kiêu,",
+        "không",
+        "Thắng"
+      ],
+      "answer": "Thắng không kiêu, bại không nản.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Thắng không kiêu, bại không nản.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0037",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "thuận",
+        "bể",
+        "cạn.",
+        "vợ",
+        "Đông",
+        "cũng",
+        "tát",
+        "chồng",
+        "Thuận"
+      ],
+      "answer": "Thuận vợ thuận chồng tát bể Đông cũng cạn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Thuận vợ thuận chồng tát bể Đông cũng cạn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0038",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "lễ,",
+        "Tiên",
+        "học",
+        "văn.",
+        "hậu",
+        "học"
+      ],
+      "answer": "Tiên học lễ, hậu học văn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Tiên học lễ, hậu học văn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0039",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "nước",
+        "hơn",
+        "gỗ",
+        "sơn.",
+        "Tốt",
+        "tốt"
+      ],
+      "answer": "Tốt gỗ hơn tốt nước sơn.",
+      "explanation": "Tục ngữ hoàn chỉnh: 'Tốt gỗ hơn tốt nước sơn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "SX",
+      "questionId": "cdtn_sx_0040",
+      "question": "Sắp xếp các tiếng sau thành câu thành ngữ, tục ngữ hoàn chỉnh:",
+      "elements": [
+        "Uống",
+        "nguồn.",
+        "nước",
+        "nhớ"
+      ],
+      "answer": "Uống nước nhớ nguồn.",
+      "explanation": "Thành ngữ hoàn chỉnh: 'Uống nước nhớ nguồn.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0001",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu hoàn chỉnh:",
+      "columnA": {
+        "1": "An cư",
+        "2": "Áo gấm",
+        "3": "Đất lành",
+        "4": "Của bền"
+      },
+      "columnB": {
+        "A": "về làng",
+        "B": "lạc nghiệp",
+        "C": "chim đậu",
+        "D": "tại người"
+      },
+      "answer": {
+        "1": "B",
+        "2": "A",
+        "3": "C",
+        "4": "D"
+      },
+      "explanation": "1-lạc nghiệp; 2-về làng; 3-chim đậu; 4-tại người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0002",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Ăn cây nào",
+        "2": "Ăn quả",
+        "3": "Uống nước",
+        "4": "Lá rụng"
+      },
+      "columnB": {
+        "A": "rào cây nấy",
+        "B": "về cội",
+        "C": "nhớ nguồn",
+        "D": "nhớ kẻ trồng cây"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về lòng biết ơn và hướng về cội nguồn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0003",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Ăn trông nồi",
+        "2": "Học ăn, học nói",
+        "3": "Tiên học lễ",
+        "4": "Lời chào"
+      },
+      "columnB": {
+        "A": "ngồi trông hướng",
+        "B": "cao hơn mâm cỗ",
+        "C": "hậu học văn",
+        "D": "học gói, học mở"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về lễ phép, giao tiếp và ứng xử."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0004",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Bán anh em xa",
+        "2": "Anh em",
+        "3": "Chị ngã",
+        "4": "Môi hở"
+      },
+      "columnB": {
+        "A": "mua láng giềng gần",
+        "B": "răng lạnh",
+        "C": "em nâng",
+        "D": "như thể tay chân"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về tình cảm anh em, hàng xóm gắn bó."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0005",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Có công mài sắt",
+        "2": "Kiến tha lâu",
+        "3": "Năng nhặt",
+        "4": "Nước chảy"
+      },
+      "columnB": {
+        "A": "có ngày nên kim",
+        "B": "đá mòn",
+        "C": "chặt bị",
+        "D": "cũng đầy tổ"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ khuyên lòng kiên trì, tích lũy."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0006",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Đói cho sạch",
+        "2": "Giấy rách",
+        "3": "Cái nết",
+        "4": "Tốt gỗ"
+      },
+      "columnB": {
+        "A": "rách cho thơm",
+        "B": "hơn tốt nước sơn",
+        "C": "đánh chết cái đẹp",
+        "D": "phải giữ lấy lề"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ đề cao phẩm chất, đạo đức con người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0007",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Gần mực thì đen",
+        "2": "Ở chọn nơi",
+        "3": "Ở hiền",
+        "4": "Vàng thật"
+      },
+      "columnB": {
+        "A": "gần đèn thì rạng",
+        "B": "không sợ lửa",
+        "C": "gặp lành",
+        "D": "chơi chọn bạn"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về rèn luyện nhân cách và lối sống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0008",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Lá lành",
+        "2": "Một con ngựa đau",
+        "3": "Một miếng khi đói",
+        "4": "Nhường cơm"
+      },
+      "columnB": {
+        "A": "đùm lá rách",
+        "B": "sẻ áo",
+        "C": "bằng một gói khi no",
+        "D": "cả tàu bỏ cỏ"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về lòng nhân ái, sẻ chia."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0009",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Đi một ngày đàng",
+        "2": "Học thầy",
+        "3": "Muốn biết phải hỏi",
+        "4": "Trăm hay"
+      },
+      "columnB": {
+        "A": "học một sàng khôn",
+        "B": "không bằng tay quen",
+        "C": "muốn giỏi phải học",
+        "D": "không tày học bạn"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về tinh thần học tập và rèn luyện."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0010",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Mau sao thì nắng",
+        "2": "Chuồn chuồn bay thấp thì mưa",
+        "3": "Nắng tốt dưa",
+        "4": "Nhất nước, nhì phân"
+      },
+      "columnB": {
+        "A": "vắng sao thì mưa",
+        "B": "tam cần, tứ giống",
+        "C": "mưa tốt lúa",
+        "D": "bay cao thì nắng, bay vừa thì râm"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ đúc kết kinh nghiệm thời tiết và nông nghiệp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0011",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Ba chìm",
+        "2": "Bách chiến",
+        "3": "Bán tín",
+        "4": "Bĩ cực"
+      },
+      "columnB": {
+        "A": "bách thắng",
+        "B": "bán nghi",
+        "C": "thái lai",
+        "D": "bảy nổi"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các thành ngữ 4 tiếng quen thuộc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0012",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Cành vàng",
+        "2": "Cầm kì",
+        "3": "Công thành",
+        "4": "Chí công"
+      },
+      "columnB": {
+        "A": "thi họa",
+        "B": "danh toại",
+        "C": "vô tư",
+        "D": "lá ngọc"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các thành ngữ Hán Việt 4 tiếng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0013",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Chọn mặt",
+        "2": "Chia ngọt",
+        "3": "Chim sa",
+        "4": "Chân cứng"
+      },
+      "columnB": {
+        "A": "sẻ bùi",
+        "B": "cá lặn",
+        "C": "đá mềm",
+        "D": "gửi vàng"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các thành ngữ thuần Việt giàu hình ảnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0014",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Dãi nắng",
+        "2": "Danh bất",
+        "3": "Danh lam",
+        "4": "Đồng cam"
+      },
+      "columnB": {
+        "A": "hư truyền",
+        "B": "thắng cảnh",
+        "C": "cộng khổ",
+        "D": "dầm sương"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các thành ngữ 4 tiếng bắt đầu bằng D/Đ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0015",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành thành ngữ hoàn chỉnh:",
+      "columnA": {
+        "1": "Đồng tâm",
+        "2": "Chung lưng",
+        "3": "Kề vai",
+        "4": "Trên dưới"
+      },
+      "columnB": {
+        "A": "đấu cật",
+        "B": "sát cánh",
+        "C": "một lòng",
+        "D": "hiệp lực"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các thành ngữ nói về tinh thần đoàn kết."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0016",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Chim có tổ",
+        "2": "Cây có cội",
+        "3": "Con có cha",
+        "4": "Tre già"
+      },
+      "columnB": {
+        "A": "người có tông",
+        "B": "măng mọc",
+        "C": "như nhà có nóc",
+        "D": "nước có nguồn"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về cội nguồn và gia đình."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0017",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Lửa thử vàng",
+        "2": "Thắng không kiêu",
+        "3": "Chớ thấy sóng cả",
+        "4": "Vạn sự"
+      },
+      "columnB": {
+        "A": "gian nan thử sức",
+        "B": "khởi đầu nan",
+        "C": "mà ngã tay chèo",
+        "D": "bại không nản"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ rèn luyện ý chí, bản lĩnh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0018",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Nói có sách",
+        "2": "Trăm nghe",
+        "3": "Thuốc đắng dã tật",
+        "4": "Cây ngay"
+      },
+      "columnB": {
+        "A": "mách có chứng",
+        "B": "không sợ chết đứng",
+        "C": "sự thật mất lòng",
+        "D": "không bằng một thấy"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ đề cao sự chân thực, khách quan."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0019",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Đầu xuôi",
+        "2": "Mất bò",
+        "3": "Nước đến chân",
+        "4": "Thất bại"
+      },
+      "columnB": {
+        "A": "đuôi lọt",
+        "B": "là mẹ thành công",
+        "C": "mới nhảy",
+        "D": "mới lo làm chuồng"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ đúc kết kinh nghiệm làm việc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0020",
+      "question": "Nối vế ở Cột A với vế tương ứng ở Cột B để thành câu tục ngữ đúng:",
+      "columnA": {
+        "1": "Nhà sạch thì mát",
+        "2": "Ăn kĩ no lâu",
+        "3": "Gừng càng già",
+        "4": "Mưa dầm"
+      },
+      "columnB": {
+        "A": "bát sạch thì ngon cơm",
+        "B": "thấm lâu",
+        "C": "càng cay",
+        "D": "cày sâu tốt lúa"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Các câu tục ngữ về kinh nghiệm đời sống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0021",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với ý nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Uống nước nhớ nguồn",
+        "2": "Lá lành đùm lá rách",
+        "3": "Có công mài sắt, có ngày nên kim",
+        "4": "Đi một ngày đàng, học một sàng khôn"
+      },
+      "columnB": {
+        "A": "Biết ơn thế hệ đi trước đã tạo dựng thành quả",
+        "B": "Kiên trì bền bỉ sẽ đạt được thành công",
+        "C": "Yêu thương, giúp đỡ người gặp khó khăn",
+        "D": "Đi nhiều, trải nghiệm nhiều để mở mang kiến thức"
+      },
+      "answer": {
+        "1": "A",
+        "2": "C",
+        "3": "B",
+        "4": "D"
+      },
+      "explanation": "Ghép đúng tục ngữ với bài học đạo lí tương ứng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0022",
+      "question": "Nối mỗi thành ngữ ở Cột A với ý nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Chắc như đinh đóng cột",
+        "2": "Ếch ngồi đáy giếng",
+        "3": "Cưỡi ngựa xem hoa",
+        "4": "Nước đến chân mới nhảy"
+      },
+      "columnB": {
+        "A": "Vô cùng chắc chắn, không thay đổi",
+        "B": "Hiểu biết hạn hẹp nhưng lại chủ quan",
+        "C": "Đợi đến sát lúc nguy cấp mới vội làm",
+        "D": "Làm việc qua loa, đại khái"
+      },
+      "answer": {
+        "1": "A",
+        "2": "B",
+        "3": "D",
+        "4": "C"
+      },
+      "explanation": "Ghép đúng thành ngữ với nghĩa bóng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0023",
+      "question": "Nối mỗi thành ngữ ở Cột A với ý nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Chung lưng đấu cật",
+        "2": "Chia ngọt sẻ bùi",
+        "3": "An cư lạc nghiệp",
+        "4": "Đầu bạc răng long"
+      },
+      "columnB": {
+        "A": "Cùng nhau góp sức vượt qua khó khăn",
+        "B": "Cùng chia sẻ niềm vui và nỗi buồn",
+        "C": "Sống gắn bó cùng nhau đến tuổi già",
+        "D": "Ổn định chỗ ở rồi mới yên tâm làm ăn"
+      },
+      "answer": {
+        "1": "A",
+        "2": "B",
+        "3": "D",
+        "4": "C"
+      },
+      "explanation": "Ghép đúng thành ngữ 4 tiếng với ý nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0024",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với ý nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Đói cho sạch, rách cho thơm",
+        "2": "Cây ngay không sợ chết đứng",
+        "3": "Tốt gỗ hơn tốt nước sơn",
+        "4": "Nói có sách, mách có chứng"
+      },
+      "columnB": {
+        "A": "Giữ gìn phẩm giá dù hoàn cảnh thiếu thốn",
+        "B": "Coi trọng phẩm chất bên trong hơn vẻ bề ngoài",
+        "C": "Người ngay thẳng không ngại bị vu oan",
+        "D": "Nói năng phải có căn cứ xác thực"
+      },
+      "answer": {
+        "1": "A",
+        "2": "C",
+        "3": "B",
+        "4": "D"
+      },
+      "explanation": "Ghép đúng tục ngữ về phẩm chất trung thực, trong sạch."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0025",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với bài học ứng xử ở Cột B:",
+      "columnA": {
+        "1": "Tiên học lễ, hậu học văn",
+        "2": "Lời chào cao hơn mâm cỗ",
+        "3": "Ăn trông nồi, ngồi trông hướng",
+        "4": "Nhất tự vi sư, bán tự vi sư"
+      },
+      "columnB": {
+        "A": "Kính trọng, biết ơn người dạy dỗ mình",
+        "B": "Học đạo đức, lễ phép trước rồi mới học kiến thức",
+        "C": "Ăn uống, đi đứng cần ý tứ, lịch sự",
+        "D": "Sự lễ phép, niềm nở quý hơn vật chất"
+      },
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A"
+      },
+      "explanation": "Các bài học về lễ nghĩa và ứng xử."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0026",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với nội dung phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Mau sao thì nắng, vắng sao thì mưa",
+        "2": "Đêm tháng năm chưa nằm đã sáng",
+        "3": "Nhất nước, nhì phân, tam cần, tứ giống",
+        "4": "Nắng tốt dưa, mưa tốt lúa"
+      },
+      "columnB": {
+        "A": "Quy luật ngày dài đêm ngắn mùa hè",
+        "B": "Ảnh hưởng của thời tiết tới cây trồng",
+        "C": "Kinh nghiệm trồng trọt nông nghiệp",
+        "D": "Dự báo thời tiết qua bầu trời đêm"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Kinh nghiệm thiên nhiên và sản xuất của ông cha ta."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0027",
+      "question": "Nối mỗi thành ngữ ở Cột A với ý nghĩa phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Gậy ông đập lưng ông",
+        "2": "Đứng núi này trông núi nọ",
+        "3": "Mất cả chì lẫn chài",
+        "4": "Đàn gảy tai trâu"
+      },
+      "columnB": {
+        "A": "Hại người khác cuối cùng tự hại mình",
+        "B": "Không hài lòng với hiện tại, hay so bì",
+        "C": "Nói với người không chịu hiểu, không tiếp thu",
+        "D": "Mất trắng toàn bộ cả vốn lẫn lời"
+      },
+      "answer": {
+        "1": "A",
+        "2": "B",
+        "3": "D",
+        "4": "C"
+      },
+      "explanation": "Ý nghĩa phê phán của các thành ngữ dân gian."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0028",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với bài học ý chí ở Cột B:",
+      "columnA": {
+        "1": "Thắng không kiêu, bại không nản",
+        "2": "Lửa thử vàng, gian nan thử sức",
+        "3": "Chớ thấy sóng cả mà ngã tay chèo",
+        "4": "Thất bại là mẹ thành công"
+      },
+      "columnB": {
+        "A": "Thử thách giúp bộc lộ và rèn luyện bản lĩnh",
+        "B": "Không nản lòng trước khó khăn lớn",
+        "C": "Biết rút kinh nghiệm từ vấp ngã để tiến bộ",
+        "D": "Khiêm tốn khi thắng, kiên cường khi thua"
+      },
+      "answer": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "C"
+      },
+      "explanation": "Các bài học về nghị lực sống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0029",
+      "question": "Nối mỗi câu tục ngữ ở Cột A với ý nghĩa gia đình – cộng đồng ở Cột B:",
+      "columnA": {
+        "1": "Bán anh em xa, mua láng giềng gần",
+        "2": "Con có cha như nhà có nóc",
+        "3": "Tre già măng mọc",
+        "4": "Thuận vợ thuận chồng tát bể Đông cũng cạn"
+      },
+      "columnB": {
+        "A": "Vai trò trụ cột, che chở của người cha",
+        "B": "Trọng tình nghĩa hàng xóm láng giềng",
+        "C": "Thế hệ trẻ tiếp nối thế hệ đi trước",
+        "D": "Gia đình hòa thuận sẽ vượt qua mọi việc khó"
+      },
+      "answer": {
+        "1": "B",
+        "2": "A",
+        "3": "C",
+        "4": "D"
+      },
+      "explanation": "Tình cảm gia đình và cộng đồng trong tục ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "NOI",
+      "questionId": "cdtn_noi_0030",
+      "question": "Nối mỗi thành ngữ so sánh ở Cột A với nghĩa tương ứng ở Cột B:",
+      "columnA": {
+        "1": "Vững như kiềng ba chân",
+        "2": "Thẳng như ruột ngựa",
+        "3": "Ngang như cua",
+        "4": "Mặt tươi như hoa"
+      },
+      "columnB": {
+        "A": "Rất chắc chắn, ổn định",
+        "B": "Vui vẻ, rạng rỡ",
+        "C": "Ngang bướng, bảo thủ",
+        "D": "Tính tình bộc trực, thẳng thắn"
+      },
+      "answer": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B"
+      },
+      "explanation": "Giải nghĩa các thành ngữ có phép so sánh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0001",
+      "question": "Phân loại các câu thành ngữ, tục ngữ sau vào 3 nhóm chủ đề:",
+      "words": [
+        "Chị ngã em nâng",
+        "Uống nước nhớ nguồn",
+        "Học thầy không tày học bạn",
+        "Ăn quả nhớ kẻ trồng cây",
+        "Tiên học lễ, hậu học văn",
+        "Lá lành đùm lá rách",
+        "Một con ngựa đau, cả tàu bỏ cỏ",
+        "Chim có tổ, người có tông",
+        "Đi một ngày đàng, học một sàng khôn"
+      ],
+      "groups": {
+        "G1": "Đoàn kết, yêu thương",
+        "G2": "Học tập, rèn luyện",
+        "G3": "Lòng biết ơn"
+      },
+      "answer": {
+        "G1": [
+          "Lá lành đùm lá rách",
+          "Một con ngựa đau, cả tàu bỏ cỏ",
+          "Chị ngã em nâng"
+        ],
+        "G2": [
+          "Học thầy không tày học bạn",
+          "Đi một ngày đàng, học một sàng khôn",
+          "Tiên học lễ, hậu học văn"
+        ],
+        "G3": [
+          "Uống nước nhớ nguồn",
+          "Ăn quả nhớ kẻ trồng cây",
+          "Chim có tổ, người có tông"
+        ]
+      },
+      "explanation": "Phân biệt 3 chủ đề đạo lí lớn trong tục ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0002",
+      "question": "Phân loại các câu thành ngữ, tục ngữ sau vào 3 nhóm chủ đề:",
+      "words": [
+        "Chớ thấy sóng cả mà ngã tay chèo",
+        "Cây ngay không sợ chết đứng",
+        "Chuồn chuồn bay thấp thì mưa",
+        "Đói cho sạch, rách cho thơm",
+        "Mau sao thì nắng, vắng sao thì mưa",
+        "Kiến tha lâu cũng đầy tổ",
+        "Có công mài sắt, có ngày nên kim",
+        "Vàng thật không sợ lửa",
+        "Đêm tháng năm chưa nằm đã sáng"
+      ],
+      "groups": {
+        "G1": "Ý chí, kiên trì",
+        "G2": "Phẩm chất trung thực, ngay thẳng",
+        "G3": "Kinh nghiệm thời tiết"
+      },
+      "answer": {
+        "G1": [
+          "Có công mài sắt, có ngày nên kim",
+          "Kiến tha lâu cũng đầy tổ",
+          "Chớ thấy sóng cả mà ngã tay chèo"
+        ],
+        "G2": [
+          "Cây ngay không sợ chết đứng",
+          "Đói cho sạch, rách cho thơm",
+          "Vàng thật không sợ lửa"
+        ],
+        "G3": [
+          "Mau sao thì nắng, vắng sao thì mưa",
+          "Chuồn chuồn bay thấp thì mưa",
+          "Đêm tháng năm chưa nằm đã sáng"
+        ]
+      },
+      "explanation": "Phân nhóm tục ngữ theo chủ đề ý chí, phẩm chất và thời tiết."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0003",
+      "question": "Phân loại các thành ngữ sau vào 3 nhóm ý nghĩa:",
+      "words": [
+        "Đứng núi này trông núi nọ",
+        "Dãi nắng dầm sương",
+        "Bán mặt cho đất, bán lưng cho trời",
+        "Kề vai sát cánh",
+        "Đồng tâm hiệp lực",
+        "Ba chìm bảy nổi",
+        "Chung lưng đấu cật",
+        "Cưỡi ngựa xem hoa",
+        "Nước đến chân mới nhảy"
+      ],
+      "groups": {
+        "G1": "Đề cao tinh thần đồng lòng",
+        "G2": "Phê phán thói hư tật xấu",
+        "G3": "Chỉ cảnh vất vả, gian truân"
+      },
+      "answer": {
+        "G1": [
+          "Chung lưng đấu cật",
+          "Đồng tâm hiệp lực",
+          "Kề vai sát cánh"
+        ],
+        "G2": [
+          "Đứng núi này trông núi nọ",
+          "Nước đến chân mới nhảy",
+          "Cưỡi ngựa xem hoa"
+        ],
+        "G3": [
+          "Bán mặt cho đất, bán lưng cho trời",
+          "Dãi nắng dầm sương",
+          "Ba chìm bảy nổi"
+        ]
+      },
+      "explanation": "Phân loại thành ngữ theo sắc thái biểu đạt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0004",
+      "question": "Phân loại các câu tục ngữ sau theo 3 chủ đề:",
+      "words": [
+        "Nói có sách, mách có chứng",
+        "Cày sâu cuốc bẫm",
+        "Lời chào cao hơn mâm cỗ",
+        "Tay làm hàm nhai",
+        "Trẻ cậy cha, già cậy con",
+        "Con có cha như nhà có nóc",
+        "Cây có cội, nước có nguồn",
+        "Ăn trông nồi, ngồi trông hướng",
+        "Nhất nước, nhì phân, tam cần, tứ giống"
+      ],
+      "groups": {
+        "G1": "Gia đình, cội nguồn",
+        "G2": "Lao động, sản xuất",
+        "G3": "Giao tiếp, ứng xử"
+      },
+      "answer": {
+        "G1": [
+          "Con có cha như nhà có nóc",
+          "Trẻ cậy cha, già cậy con",
+          "Cây có cội, nước có nguồn"
+        ],
+        "G2": [
+          "Tay làm hàm nhai",
+          "Cày sâu cuốc bẫm",
+          "Nhất nước, nhì phân, tam cần, tứ giống"
+        ],
+        "G3": [
+          "Lời chào cao hơn mâm cỗ",
+          "Ăn trông nồi, ngồi trông hướng",
+          "Nói có sách, mách có chứng"
+        ]
+      },
+      "explanation": "Phân nhóm tục ngữ theo 3 lĩnh vực đời sống."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0005",
+      "question": "Phân loại các câu tục ngữ sau theo biện pháp nghệ thuật hoặc cấu tạo:",
+      "words": [
+        "Ở hiền gặp lành",
+        "Có chí thì nên",
+        "Vững như kiềng ba chân",
+        "Thắng không kiêu, bại không nản",
+        "Uống nước nhớ nguồn",
+        "Công cha như núi Thái Sơn",
+        "Bán anh em xa, mua láng giềng gần",
+        "Anh em như thể tay chân",
+        "Gần mực thì đen, gần đèn thì rạng"
+      ],
+      "groups": {
+        "G1": "Có biện pháp so sánh",
+        "G2": "Có cặp từ trái nghĩa",
+        "G3": "Khuyên trực tiếp (không có so sánh/trái nghĩa)"
+      },
+      "answer": {
+        "G1": [
+          "Công cha như núi Thái Sơn",
+          "Vững như kiềng ba chân",
+          "Anh em như thể tay chân"
+        ],
+        "G2": [
+          "Gần mực thì đen, gần đèn thì rạng",
+          "Bán anh em xa, mua láng giềng gần",
+          "Thắng không kiêu, bại không nản"
+        ],
+        "G3": [
+          "Uống nước nhớ nguồn",
+          "Ở hiền gặp lành",
+          "Có chí thì nên"
+        ]
+      },
+      "explanation": "Nhận diện đặc điểm nghệ thuật của tục ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0006",
+      "question": "Phân loại các từ ngữ sau vào 3 nhóm câu tục ngữ tương ứng (tìm tiếng còn thiếu):",
+      "words": [
+        "kim",
+        "trồng",
+        "rạng"
+      ],
+      "groups": {
+        "G1": "Thuộc câu 'Ăn quả nhớ kẻ (...) cây'",
+        "G2": "Thuộc câu 'Có công mài sắt, có ngày nên (...)'",
+        "G3": "Thuộc câu 'Gần mực thì đen, gần đèn thì (...)'"
+      },
+      "answer": {
+        "G1": [
+          "trồng"
+        ],
+        "G2": [
+          "kim"
+        ],
+        "G3": [
+          "rạng"
+        ]
+      },
+      "explanation": "Mỗi tiếng điền đúng vào một câu tục ngữ quen thuộc."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0007",
+      "question": "Phân loại các câu thành ngữ 4 tiếng sau theo chữ cái bắt đầu:",
+      "words": [
+        "Đất lành chim đậu",
+        "Của bền tại người",
+        "Đồng tâm hiệp lực",
+        "Cành vàng lá ngọc",
+        "Áo gấm về làng",
+        "Chung lưng đấu cật",
+        "Ăn chắc mặc bền",
+        "Đồng cam cộng khổ",
+        "An cư lạc nghiệp"
+      ],
+      "groups": {
+        "G1": "Bắt đầu bằng chữ A / Â",
+        "G2": "Bắt đầu bằng chữ C",
+        "G3": "Bắt đầu bằng chữ Đ"
+      },
+      "answer": {
+        "G1": [
+          "An cư lạc nghiệp",
+          "Áo gấm về làng",
+          "Ăn chắc mặc bền"
+        ],
+        "G2": [
+          "Cành vàng lá ngọc",
+          "Chung lưng đấu cật",
+          "Của bền tại người"
+        ],
+        "G3": [
+          "Đất lành chim đậu",
+          "Đồng cam cộng khổ",
+          "Đồng tâm hiệp lực"
+        ]
+      },
+      "explanation": "Phân loại thành ngữ theo chữ cái đầu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0008",
+      "question": "Phân loại các câu tục ngữ sau theo chữ cái bắt đầu:",
+      "words": [
+        "Nói có sách, mách có chứng",
+        "Năng nhặt chặt bị",
+        "Học một biết mười",
+        "Nước chảy đá mòn",
+        "Tốt gỗ hơn tốt nước sơn",
+        "Tre già măng mọc",
+        "Tiên học lễ, hậu học văn",
+        "Học thầy không tày học bạn",
+        "Học ăn, học nói, học gói, học mở"
+      ],
+      "groups": {
+        "G1": "Bắt đầu bằng chữ H",
+        "G2": "Bắt đầu bằng chữ N",
+        "G3": "Bắt đầu bằng chữ T"
+      },
+      "answer": {
+        "G1": [
+          "Học thầy không tày học bạn",
+          "Học ăn, học nói, học gói, học mở",
+          "Học một biết mười"
+        ],
+        "G2": [
+          "Năng nhặt chặt bị",
+          "Nước chảy đá mòn",
+          "Nói có sách, mách có chứng"
+        ],
+        "G3": [
+          "Tốt gỗ hơn tốt nước sơn",
+          "Tre già măng mọc",
+          "Tiên học lễ, hậu học văn"
+        ]
+      },
+      "explanation": "Phân loại tục ngữ theo bảng chữ cái H, N, T."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0009",
+      "question": "Phân loại các câu tục ngữ sau theo chữ cái bắt đầu:",
+      "words": [
+        "Giấy rách phải giữ lấy lề",
+        "Một con ngựa đau, cả tàu bỏ cỏ",
+        "Gần mực thì đen, gần đèn thì rạng",
+        "Góp gió thành bão",
+        "Lá lành đùm lá rách",
+        "Lửa thử vàng, gian nan thử sức",
+        "Mau sao thì nắng, vắng sao thì mưa",
+        "Mất bò mới lo làm chuồng",
+        "Lời chào cao hơn mâm cỗ"
+      ],
+      "groups": {
+        "G1": "Bắt đầu bằng chữ G",
+        "G2": "Bắt đầu bằng chữ L",
+        "G3": "Bắt đầu bằng chữ M"
+      },
+      "answer": {
+        "G1": [
+          "Gần mực thì đen, gần đèn thì rạng",
+          "Giấy rách phải giữ lấy lề",
+          "Góp gió thành bão"
+        ],
+        "G2": [
+          "Lá lành đùm lá rách",
+          "Lời chào cao hơn mâm cỗ",
+          "Lửa thử vàng, gian nan thử sức"
+        ],
+        "G3": [
+          "Mau sao thì nắng, vắng sao thì mưa",
+          "Mất bò mới lo làm chuồng",
+          "Một con ngựa đau, cả tàu bỏ cỏ"
+        ]
+      },
+      "explanation": "Phân loại tục ngữ theo bảng chữ cái G, L, M."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0010",
+      "question": "Phân loại các câu thành ngữ, tục ngữ sau theo số lượng tiếng:",
+      "words": [
+        "Có công mài sắt, có ngày nên kim",
+        "Một miếng khi đói bằng một gói khi no",
+        "Uống nước nhớ nguồn",
+        "Lá lành đùm lá rách",
+        "Đi một ngày đàng, học một sàng khôn",
+        "Nước chảy đá mòn",
+        "Ăn quả nhớ kẻ trồng cây",
+        "Học thầy không tày học bạn",
+        "An cư lạc nghiệp"
+      ],
+      "groups": {
+        "G1": "Gồm 4 tiếng",
+        "G2": "Gồm 6 tiếng",
+        "G3": "Gồm 8 tiếng"
+      },
+      "answer": {
+        "G1": [
+          "An cư lạc nghiệp",
+          "Uống nước nhớ nguồn",
+          "Nước chảy đá mòn"
+        ],
+        "G2": [
+          "Ăn quả nhớ kẻ trồng cây",
+          "Lá lành đùm lá rách",
+          "Học thầy không tày học bạn"
+        ],
+        "G3": [
+          "Đi một ngày đàng, học một sàng khôn",
+          "Một miếng khi đói bằng một gói khi no",
+          "Có công mài sắt, có ngày nên kim"
+        ]
+      },
+      "explanation": "Đếm chính xác số tiếng trong mỗi câu: 4 tiếng, 6 tiếng, 8 tiếng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0011",
+      "question": "Phân loại các câu tục ngữ sau vào 3 nhóm ý nghĩa:",
+      "words": [
+        "Giấy rách phải giữ lấy lề",
+        "Mất bò mới lo làm chuồng",
+        "Việc nhà thì nhác, việc chú bác thì siêng",
+        "Thắng không kiêu, bại không nản",
+        "Lửa thử vàng, gian nan thử sức",
+        "Cái răng cái tóc là góc con người",
+        "Nhà sạch thì mát, bát sạch thì ngon cơm",
+        "Vàng thật không sợ lửa",
+        "Nước đến chân mới nhảy"
+      ],
+      "groups": {
+        "G1": "Phê phán thói chủ quan, lười biếng",
+        "G2": "Khuyên giữ gìn vệ sinh, nề nếp",
+        "G3": "Đề cao bản lĩnh trước thử thách"
+      },
+      "answer": {
+        "G1": [
+          "Mất bò mới lo làm chuồng",
+          "Nước đến chân mới nhảy",
+          "Việc nhà thì nhác, việc chú bác thì siêng"
+        ],
+        "G2": [
+          "Nhà sạch thì mát, bát sạch thì ngon cơm",
+          "Cái răng cái tóc là góc con người",
+          "Giấy rách phải giữ lấy lề"
+        ],
+        "G3": [
+          "Lửa thử vàng, gian nan thử sức",
+          "Vàng thật không sợ lửa",
+          "Thắng không kiêu, bại không nản"
+        ]
+      },
+      "explanation": "Phân nhóm tục ngữ theo thông điệp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0012",
+      "question": "Phân loại các thành ngữ so sánh sau theo đối tượng được ví:",
+      "words": [
+        "Chậm như rùa",
+        "Thẳng như ruột ngựa",
+        "Mặt tươi như hoa",
+        "Đẹp như tranh",
+        "Trắng như tuyết",
+        "Vững như kiềng ba chân",
+        "Chắc như đinh đóng cột",
+        "Coi trời bằng vung",
+        "Ngang như cua"
+      ],
+      "groups": {
+        "G1": "So sánh với con vật",
+        "G2": "So sánh với thiên nhiên/cây cỏ",
+        "G3": "So sánh với đồ vật"
+      },
+      "answer": {
+        "G1": [
+          "Ngang như cua",
+          "Thẳng như ruột ngựa",
+          "Chậm như rùa"
+        ],
+        "G2": [
+          "Mặt tươi như hoa",
+          "Trắng như tuyết",
+          "Đẹp như tranh"
+        ],
+        "G3": [
+          "Vững như kiềng ba chân",
+          "Chắc như đinh đóng cột",
+          "Coi trời bằng vung"
+        ]
+      },
+      "explanation": "Phân loại thành ngữ so sánh theo hình ảnh ví von."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0013",
+      "question": "Phân loại các câu tục ngữ sau theo mùa hoặc thời gian được nhắc đến:",
+      "words": [
+        "Có chí thì nên",
+        "Ngày tháng mười chưa cười đã tối",
+        "Mùa xuân là Tết trồng cây",
+        "Đêm tháng năm chưa nằm đã sáng",
+        "Của bền tại người",
+        "Đầu năm sương muối, cuối năm gió nồm",
+        "Tháng bảy heo may, chuồn chuồn bay thì bão",
+        "Đi một ngày đàng, học một sàng khôn",
+        "Ở hiền gặp lành"
+      ],
+      "groups": {
+        "G1": "Nhắc đến tháng trong năm",
+        "G2": "Nhắc đến ngày / đêm / năm",
+        "G3": "Không nhắc đến đơn vị thời gian cụ thể"
+      },
+      "answer": {
+        "G1": [
+          "Đêm tháng năm chưa nằm đã sáng",
+          "Ngày tháng mười chưa cười đã tối",
+          "Tháng bảy heo may, chuồn chuồn bay thì bão"
+        ],
+        "G2": [
+          "Đi một ngày đàng, học một sàng khôn",
+          "Đầu năm sương muối, cuối năm gió nồm",
+          "Mùa xuân là Tết trồng cây"
+        ],
+        "G3": [
+          "Ở hiền gặp lành",
+          "Của bền tại người",
+          "Có chí thì nên"
+        ]
+      },
+      "explanation": "Phân loại theo yếu tố thời gian trong câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0014",
+      "question": "Phân loại các câu tục ngữ sau theo sự vật tự nhiên được nhắc đến:",
+      "words": [
+        "Đất lành chim đậu",
+        "Lá lành đùm lá rách",
+        "Kiến tha lâu cũng đầy tổ",
+        "Con trâu là đầu cơ nghiệp",
+        "Cây có cội, nước có nguồn",
+        "Lá rụng về cội",
+        "Tre già măng mọc",
+        "Nước chảy đá mòn",
+        "Sông có khúc, người có lúc"
+      ],
+      "groups": {
+        "G1": "Có hình ảnh nước / sông",
+        "G2": "Có hình ảnh lá / tre / hoa",
+        "G3": "Có hình ảnh chim / trâu / kiến"
+      },
+      "answer": {
+        "G1": [
+          "Cây có cội, nước có nguồn",
+          "Nước chảy đá mòn",
+          "Sông có khúc, người có lúc"
+        ],
+        "G2": [
+          "Lá lành đùm lá rách",
+          "Tre già măng mọc",
+          "Lá rụng về cội"
+        ],
+        "G3": [
+          "Đất lành chim đậu",
+          "Con trâu là đầu cơ nghiệp",
+          "Kiến tha lâu cũng đầy tổ"
+        ]
+      },
+      "explanation": "Phân loại theo hình ảnh thiên nhiên trong tục ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0015",
+      "question": "Phân loại các cặp từ sau vào 3 nhóm: Có trong tục ngữ về học tập, gia đình hay thời tiết:",
+      "words": [
+        "cha – mẹ",
+        "sương muối – gió nồm",
+        "chị – em",
+        "thầy – bạn",
+        "hỏi – học",
+        "mau sao – vắng sao",
+        "anh – em",
+        "lễ – văn",
+        "nắng – mưa"
+      ],
+      "groups": {
+        "G1": "Về học tập",
+        "G2": "Về gia đình",
+        "G3": "Về thời tiết"
+      },
+      "answer": {
+        "G1": [
+          "thầy – bạn",
+          "lễ – văn",
+          "hỏi – học"
+        ],
+        "G2": [
+          "cha – mẹ",
+          "anh – em",
+          "chị – em"
+        ],
+        "G3": [
+          "nắng – mưa",
+          "mau sao – vắng sao",
+          "sương muối – gió nồm"
+        ]
+      },
+      "explanation": "Phân nhóm từ khóa theo chủ đề tục ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0016",
+      "question": "Phân loại các câu tục ngữ sau theo cách khuyên răn:",
+      "words": [
+        "Sông có khúc, người có lúc",
+        "Chớ thấy sóng cả mà ngã tay chèo",
+        "Học phải đi đôi với hành",
+        "Thắng không kiêu, bại không nản",
+        "Ở hiền gặp lành",
+        "Gà cùng một mẹ chớ hoài đá nhau",
+        "Không có lửa làm sao có khói",
+        "Tre già măng mọc",
+        "Kính trên nhường dưới"
+      ],
+      "groups": {
+        "G1": "Khuyên làm điều tốt (nên làm)",
+        "G2": "Khuyên tránh điều xấu (chớ/không nên)",
+        "G3": "Nêu quy luật tự nhiên / xã hội"
+      },
+      "answer": {
+        "G1": [
+          "Ở hiền gặp lành",
+          "Học phải đi đôi với hành",
+          "Kính trên nhường dưới"
+        ],
+        "G2": [
+          "Chớ thấy sóng cả mà ngã tay chèo",
+          "Gà cùng một mẹ chớ hoài đá nhau",
+          "Thắng không kiêu, bại không nản"
+        ],
+        "G3": [
+          "Tre già măng mọc",
+          "Sông có khúc, người có lúc",
+          "Không có lửa làm sao có khói"
+        ]
+      },
+      "explanation": "Phân biệt lời khuyên tích cực, lời răn tránh và nhận định quy luật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0017",
+      "question": "Phân loại các thành ngữ 4 tiếng sau theo nguồn gốc từ vựng:",
+      "words": [
+        "Chọn mặt gửi vàng",
+        "An cư lạc nghiệp",
+        "Con rồng cháu tiên",
+        "Nhường cơm sẻ áo",
+        "Ăn chắc mặc bền",
+        "Công thành danh toại",
+        "Bách chiến bách thắng",
+        "Đầu bạc răng long",
+        "Cành vàng lá ngọc"
+      ],
+      "groups": {
+        "G1": "Thành ngữ Hán Việt",
+        "G2": "Thành ngữ thuần Việt",
+        "G3": "Thành ngữ vừa thuần Việt vừa có từ Hán Việt"
+      },
+      "answer": {
+        "G1": [
+          "An cư lạc nghiệp",
+          "Bách chiến bách thắng",
+          "Công thành danh toại"
+        ],
+        "G2": [
+          "Ăn chắc mặc bền",
+          "Chọn mặt gửi vàng",
+          "Nhường cơm sẻ áo"
+        ],
+        "G3": [
+          "Cành vàng lá ngọc",
+          "Con rồng cháu tiên",
+          "Đầu bạc răng long"
+        ]
+      },
+      "explanation": "Phân biệt sắc thái từ Hán Việt và thuần Việt trong thành ngữ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0018",
+      "question": "Phân loại các câu tục ngữ sau theo lĩnh vực:",
+      "words": [
+        "Hàng xóm láng giềng",
+        "Có công mài sắt, có ngày nên kim",
+        "Trồng khoai đất lạ, gieo mạ đất quen",
+        "Nắng tốt dưa, mưa tốt lúa",
+        "Một nghề cho chín còn hơn chín nghề",
+        "Cày sâu cuốc bẫm",
+        "Tối lửa tắt đèn có nhau",
+        "Bán anh em xa, mua láng giềng gần",
+        "Trăm hay không bằng tay quen"
+      ],
+      "groups": {
+        "G1": "Nông nghiệp, trồng trọt",
+        "G2": "Nghề nghiệp, rèn luyện kĩ năng",
+        "G3": "Tình làng nghĩa xóm"
+      },
+      "answer": {
+        "G1": [
+          "Cày sâu cuốc bẫm",
+          "Trồng khoai đất lạ, gieo mạ đất quen",
+          "Nắng tốt dưa, mưa tốt lúa"
+        ],
+        "G2": [
+          "Trăm hay không bằng tay quen",
+          "Có công mài sắt, có ngày nên kim",
+          "Một nghề cho chín còn hơn chín nghề"
+        ],
+        "G3": [
+          "Bán anh em xa, mua láng giềng gần",
+          "Tối lửa tắt đèn có nhau",
+          "Hàng xóm láng giềng"
+        ]
+      },
+      "explanation": "Phân loại tục ngữ theo lĩnh vực nghề nghiệp và cộng đồng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0019",
+      "question": "Phân loại các câu tục ngữ sau vào 3 nhóm:",
+      "words": [
+        "Nói thì dễ, làm thì khó",
+        "Ăn ngay nói thẳng",
+        "Hứa hươu hứa vượn",
+        "Thuốc đắng dã tật, sự thật mất lòng",
+        "Mật ngọt chết ruồi",
+        "Nói có sách, mách có chứng",
+        "Khua môi múa mép",
+        "Chắc như đinh đóng cột",
+        "Ăn ốc nói mò"
+      ],
+      "groups": {
+        "G1": "Đề cao lời nói chân thật",
+        "G2": "Phê phán lời nói thiếu căn cứ / hoa mĩ",
+        "G3": "Khuyên giữ lời hứa, nói ít làm nhiều"
+      },
+      "answer": {
+        "G1": [
+          "Ăn ngay nói thẳng",
+          "Nói có sách, mách có chứng",
+          "Thuốc đắng dã tật, sự thật mất lòng"
+        ],
+        "G2": [
+          "Ăn ốc nói mò",
+          "Khua môi múa mép",
+          "Mật ngọt chết ruồi"
+        ],
+        "G3": [
+          "Nói thì dễ, làm thì khó",
+          "Chắc như đinh đóng cột",
+          "Hứa hươu hứa vượn"
+        ]
+      },
+      "explanation": "Phân loại thành ngữ, tục ngữ về lời ăn tiếng nói."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "TONG_HOP",
+      "level": "CA_DAO_TUC_NGU",
+      "type": "CHON",
+      "questionId": "cdtn_chon_0020",
+      "question": "Phân loại các câu tục ngữ sau vào 3 nhóm:",
+      "words": [
+        "Cẩn tắc vô áy náy",
+        "Chơi dao có ngày đứt tay",
+        "Tấc đất tấc vàng",
+        "Một giọt máu đào hơn ao nước lã",
+        "Lời chào cao hơn mâm cỗ",
+        "Mất bò mới lo làm chuồng",
+        "Cái nết đánh chết cái đẹp",
+        "Làm khi lành để dành khi đau",
+        "Của một đồng, công một nén"
+      ],
+      "groups": {
+        "G1": "Nêu giá trị vật chất và lao động",
+        "G2": "Nêu giá trị tinh thần và đạo đức",
+        "G3": "Nêu bài học phòng ngừa, cẩn trọng"
+      },
+      "answer": {
+        "G1": [
+          "Tấc đất tấc vàng",
+          "Của một đồng, công một nén",
+          "Làm khi lành để dành khi đau"
+        ],
+        "G2": [
+          "Cái nết đánh chết cái đẹp",
+          "Lời chào cao hơn mâm cỗ",
+          "Một giọt máu đào hơn ao nước lã"
+        ],
+        "G3": [
+          "Chơi dao có ngày đứt tay",
+          "Mất bò mới lo làm chuồng",
+          "Cẩn tắc vô áy náy"
+        ]
+      },
+      "explanation": "Phân loại tục ngữ theo giá trị vật chất, tinh thần và bài học cẩn trọng."
+    }
+  ]
+}
