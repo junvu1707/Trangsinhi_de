@@ -23752,15 +23752,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_696",
-      "question": "Giải câu đố logic sau:\n\"Có 3 quả cam ngọt chia đều cho hai người cha và hai người con, mỗi người đều được ăn trọn vẹn đúng một quả cam mà không cần phải cắt gọt chia nhỏ. Vì sao lại như vậy?\"",
+      "question": "Đọc đoạn văn sau và cho biết có bao nhiêu từ viết SAI chính tả?\n\"Mùa nước nổi ở miền Tây mang lại nhiều sản vật phong phú. Người dân chèo xuồng ba lá đi hái bông điên điển vàng rực bên bờ kênh. Những buổi chiều lộng gió, trẻ em nô đùa rộn rã trên triền đê. Cuộc sống nơi đây tuy vất vả nhưng luôn tràn ngập tiếng cười rạng dỡ.\"",
       "options": {
-        "A": "Vì một người nhường không ăn",
-        "B": "Vì có một quả cam thần kỳ",
-        "C": "Vì trong nhóm chỉ có đúng 3 người: Ông nội, người cha và người con trai",
-        "D": "Vì người con ăn hai quả"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "Ba người gồm: Ông nội (cha của bố), bố (vừa là con của ông, vừa là cha của con trai), và người con trai. Như vậy có 2 người cha và 2 người con, tổng số người chỉ là 3."
+      "answer": "A",
+      "explanation": "Đoạn văn có 1 từ viết sai chính tả là “rạng dỡ” (viết đúng phải là “rạng rỡ”)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25316,15 +25316,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_725",
-      "question": "Tiếng Việt có tất cả mấy thanh điệu?",
+      "question": "Đọc đoạn văn sau và đếm xem trong đoạn có bao nhiêu từ láy?\n\"Cơn mưa rào mùa hạ kéo đến thật bất ngờ. Gió thổi xào xạc qua tán lá bàng. Những hạt mưa rơi lộp độp trên mái tôn rồi ào ạt trút xuống mặt sân. Chỉ một lát sau, bầu trời lại quang đãng, trong trẻo đến lạ thường.\"",
       "options": {
-        "A": "4 thanh",
-        "B": "5 thanh",
-        "C": "6 thanh",
-        "D": "7 thanh"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
       "answer": "C",
-      "explanation": "Tiếng Việt có 6 thanh điệu: thanh ngang, huyền, sắc, hỏi, ngã, nặng."
+      "explanation": "Đoạn văn có 4 từ láy là: “xào xạc”, “lộp độp”, “ào ạt”, “quang đãng”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25332,15 +25332,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_726",
-      "question": "Trong tiếng 'hoảng', bộ phận nào đóng vai trò là âm đệm?",
+      "question": "Đọc đoạn văn sau và cho biết nhận định nào ĐÚNG về từ loại của các từ in đậm?\n\"Đỉnh núi Phan-xi-păng **sừng sững** giữa biển mây **bồng bềnh**. Du khách **leo** từng bậc đá, **ngắm nhìn** khung cảnh núi rừng **hùng vĩ** bên dưới.\"\n(Từ in đậm: sừng sững, bồng bềnh, leo, ngắm nhìn, hùng vĩ)",
       "options": {
-        "A": "h",
-        "B": "o",
-        "C": "a",
-        "D": "ng"
+        "A": "Có 3 động từ và 2 tính từ.",
+        "B": "Có 2 động từ và 3 tính từ.",
+        "C": "Cả 5 từ in đậm đều là tính từ.",
+        "D": "Có 1 danh từ, 2 động từ và 2 tính từ."
       },
       "answer": "B",
-      "explanation": "Tiếng 'hoảng' có âm đầu 'h', âm đệm 'o', âm chính 'a', âm cuối 'ng' và thanh hỏi."
+      "explanation": "2 động từ: “leo”, “ngắm nhìn”; 3 tính từ: “sừng sững”, “bồng bềnh”, “hùng vĩ”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26165,15 +26165,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_753",
-      "question": "Từ 'máy vi tính' gồm mấy tiếng ghép lại?",
+      "question": "Đọc đoạn văn sau và xác định những từ nào viết SAI chính tả?\n\"Thư viện trường em được trang trí rất bắt mắt. Trên các giá gỗ cao, hàng nghìn cuốn sách được sắp xếp ngăn nắp theo từng chủ đề. Giờ ra chơi, học sinh thường rủ nhau vào đây đọc truyện cổ tích và tìm hiểu khoa học. Ai cũng giữ gìn trật tự, đi nhẹ nói khẽ để không làm phiền mọi người xung quanh.\"\nCó mấy từ viết sai chính tả trong đoạn văn trên?",
       "options": {
-        "A": "2 tiếng",
-        "B": "3 tiếng",
-        "C": "4 tiếng",
-        "D": "1 tiếng"
+        "A": "0 từ (viết đúng hoàn toàn)",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "B",
-      "explanation": "Từ 'máy vi tính' có 3 tiếng: máy, vi, tính."
+      "answer": "A",
+      "explanation": "Tất cả các từ trong đoạn văn (“trang trí”, “sắp xếp”, “ngăn nắp”, “giữ gìn”, “trật tự”) đều viết đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26181,15 +26181,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_754",
-      "question": "Trong tiếng 'tâm', âm cuối là chữ cái nào?",
+      "question": "Đọc đoạn văn sau và cho biết có bao nhiêu tính từ miêu tả đặc điểm của dòng sông và cảnh vật?\n\"Dòng sông quê em hiền hòa, uốn lượn quanh những bãi bồi xanh ngắt. Buổi trưa, mặt nước phẳng lặng như một tấm gương lớn. Chiều về, những tia nắng vàng dịu trải dài trên mặt sông lấp lánh.\"\n(Xét các từ: hiền hòa, xanh ngắt, phẳng lặng, lớn, vàng dịu, lấp lánh)",
       "options": {
-        "A": "t",
-        "B": "â",
-        "C": "m",
-        "D": "âm"
+        "A": "4 từ",
+        "B": "5 từ",
+        "C": "6 từ",
+        "D": "3 từ"
       },
       "answer": "C",
-      "explanation": "Tiếng 'tâm' gồm âm đầu 't', âm chính 'â' và âm cuối 'm'."
+      "explanation": "Cả 6 từ “hiền hòa”, “xanh ngắt”, “phẳng lặng”, “lớn”, “vàng dịu”, “lấp lánh” đều là tính từ miêu tả đặc điểm cảnh vật."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26261,15 +26261,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_759",
-      "question": "Tiếng 'hiền' mang thanh điệu nào?",
+      "question": "Đọc đoạn văn sau và cho biết cặp từ nào là TỪ GHÉP TỔNG HỢP có trong đoạn?\n\"Mỗi dịp Tết đến, nhà cửa đều được quét dọn sạch sẽ. Ông bà, cha mẹ cùng con cháu quây quần bên nồi bánh chưng nghi ngút khói. Quần áo mới được chuẩn bị tươm tất để đón năm mới an khang.\"",
       "options": {
-        "A": "Thanh ngang",
-        "B": "Thanh huyền",
-        "C": "Thanh hỏi",
-        "D": "Thanh nặng"
+        "A": "nhà cửa, quần áo",
+        "B": "bánh chưng, sạch sẽ",
+        "C": "nghi ngút, tươm tất",
+        "D": "quét dọn, chuẩn bị"
       },
-      "answer": "B",
-      "explanation": "Tiếng 'hiền' có dấu huyền (thanh huyền)."
+      "answer": "A",
+      "explanation": "“nhà cửa” và “quần áo” là hai từ ghép tổng hợp chỉ chung loại sự vật trong đoạn văn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26277,15 +26277,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k4_c2_tn_760",
-      "question": "Từ 'nhà chung cư' có mấy tiếng?",
+      "question": "Đọc đoạn văn sau và cho biết có bao nhiêu từ viết SAI chính tả?\n\"Phố cổ Hội An về đêm mang vẻ đẹp trầm mặc và cổ kính. Hàng trăm chiếc đèn lồng đủ màu sắc tỏa ánh sáng lung linh dọc các con phố nhỏ. Du khách thong thả dạo bước bên bờ sông Hoài thơ mộng, lắng nghe tiếng nước vỗ nhẹ vào mạn thuyền gỗ mộc mạc.\"",
       "options": {
-        "A": "2 tiếng",
-        "B": "3 tiếng",
-        "C": "4 tiếng",
-        "D": "5 tiếng"
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "B",
-      "explanation": "Từ 'nhà chung cư' gồm 3 tiếng: nhà, chung, cư."
+      "answer": "A",
+      "explanation": "Đoạn văn không có từ nào viết sai chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26461,10 +26461,10 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "DT",
       "questionId": "k4_c2_dt_196",
-      "question": "Điền phần vần còn thiếu của tiếng 'lành': Vần của tiếng 'lành' là (...)",
-      "blankAnswer": "anh",
-      "answer": "anh",
-      "explanation": "Tiếng 'lành' gồm âm đầu 'l', vần 'anh' và thanh huyền."
+      "question": "Đọc đoạn văn sau và điền số thích hợp vào chỗ trống:\n\"Chiều thu trên triền đê thật yên bình. Đàn trâu thung thăng gặm cỏ non. Trên bầu trời cao rộng, những cánh diều chao liệng trong làn gió mát rượi. Xa xa, khói bếp lam chiều bay lên bảng lảng từ những mái nhà tranh.\"\nĐoạn văn trên có (...) từ láy.",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Đoạn văn có 2 từ láy là “thung thăng” và “bảng lảng”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

@@ -21149,15 +21149,15 @@
     },
     {
       "type": "TN",
-      "question": "Giải câu đố tư duy logic sau:\n\"Trong rổ có 5 quả táo. Làm sao chia đều cho 5 bạn, mỗi bạn được đúng 1 quả mà trong rổ vẫn còn lại 1 quả?\"",
+      "question": "Đọc đoạn văn sau và xác định câu nào có sử dụng biện pháp SO SÁNH?\n(1) Chiều thu trên triền đê quê em thật yên ả. (2) Gió thổi nhè nhẹ làm mặt sông gợn lên những con sóng lăn tăn. (3) Dòng sông uốn lượn mềm mại như một dải lụa đào vắt ngang cánh đồng. (4) Xa xa, đàn trâu đang thung thăng gặm cỏ non.",
       "options": {
-        "A": "Cắt quả táo cuối cùng làm đôi",
-        "B": "Giấu bớt một quả táo đi",
-        "C": "Ăn ngay một quả táo",
-        "D": "Đưa cho bạn thứ năm quả táo cùng cả chiếc rổ"
+        "A": "Câu (1)",
+        "B": "Câu (2)",
+        "C": "Câu (3)",
+        "D": "Câu (4)"
       },
-      "answer": "D",
-      "explanation": "Chia 4 quả cho 4 bạn đầu tiên, bạn thứ 5 nhận quả táo nằm nguyên bên trong chiếc rổ.",
+      "answer": "C",
+      "explanation": "Câu (3) sử dụng biện pháp so sánh: “Dòng sông uốn lượn mềm mại như một dải lụa đào”.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_4_VONG_TINH",

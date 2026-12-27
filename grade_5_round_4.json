@@ -19359,15 +19359,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k5_c4_tn_1616",
-      "question": "Giải câu đố mẹo sau:\n\"Một con cua đỏ dài 10 xăng-ti-mét chạy đua với một con cua xanh dài 15 xăng-ti-mét, hỏi con cua nào sẽ về đích trước?\"",
+      "question": "Đọc đoạn văn sau và chọn nhận định ĐÚNG nhất:\n(1) Rừng ngập mặn Cần Giờ được ví như “lá phổi xanh” của Thành phố Hồ Chí Minh. (2) Nhờ có hệ thống rễ cây đước, cây mắm chằng chịt, vùng đất ven biển này luôn được bảo vệ vững chắc trước sóng gió. (3) Tuy nằm cách trung tâm thành phố không quá xa nhưng nơi đây vẫn giữ được vẻ hoang sơ, bình yên hiếm có. (4) Vì vậy, cuối tuần nào du khách cũng tìm về Cần Giờ để hít thở bầu không khí trong lành.\nNhận định nào sau đây đúng về đoạn văn trên?",
       "options": {
-        "A": "Không con nào về đích",
-        "B": "Hai con về cùng lúc",
-        "C": "Con cua xanh (vì con cua đỏ đã bị nấu chín rồi)",
-        "D": "Con cua đỏ (vì nhanh nhẹn hơn)"
+        "A": "Đoạn văn có 1 câu ghép và không có phép nối liên kết câu.",
+        "B": "Câu (3) là câu ghép tương phản nối bằng cặp kết từ “Tuy ... nhưng ...”; câu (4) liên kết với câu (3) bằng từ ngữ nối “Vì vậy”.",
+        "C": "Cụm từ “lá phổi xanh” ở câu (1) mang nghĩa gốc.",
+        "D": "Đoạn văn trên không sử dụng trạng ngữ nào."
       },
-      "answer": "C",
-      "explanation": "Con cua bình thường có màu xanh/nâu; cua có màu đỏ là con cua đã bị luộc chín thì không thể chạy đua được nữa.",
+      "answer": "B",
+      "explanation": "Câu (3) là câu ghép có cặp kết từ tương phản “Tuy ... nhưng ...”; câu (4) dùng “Vì vậy” để liên kết với câu trước; “lá phổi xanh” ở câu (1) mang nghĩa chuyển (ẩn dụ).",
       "id": "k5_c4_tn_1616"
     },
     {

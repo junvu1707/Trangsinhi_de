@@ -25803,15 +25803,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_0999",
-      "question": "Tiếng Việt có tất cả mấy thanh điệu?",
+      "question": "Đọc đoạn văn sau và cho biết có bao nhiêu từ viết SAI chính tả?\n\"Buổi sáng mùa thu, sương mù còn giăng nhẹ trên những cánh đồng lúa chín vàng. Từng đàn chim sâu ríu dít chuyền cành, tìm bắt sâu bọ giúp bác nông dân. Ngoài ngõ, lũ trẻ xúm xít rủ nhau đi học dưới ánh nắng dịu dàng. Không khí làng quê thật thanh bình và tràn đầy sức sống.\"",
       "options": {
-        "A": "4 thanh",
-        "B": "5 thanh",
-        "C": "6 thanh",
-        "D": "7 thanh"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "4 từ"
       },
-      "answer": "C",
-      "explanation": "Tiếng Việt có 6 thanh điệu: thanh ngang, huyền, sắc, hỏi, ngã, nặng."
+      "answer": "A",
+      "explanation": "Đoạn văn có 1 từ viết sai chính tả là “ríu dít” (viết đúng phải là “ríu rít”). Các từ “giăng”, “xúm xít”, “dịu dàng” đều viết đúng."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25819,15 +25819,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_1000",
-      "question": "Trong tiếng 'hoảng', bộ phận nào đóng vai trò là âm đệm?",
+      "question": "Đọc đoạn văn sau và cho biết các từ in đậm lần lượt thuộc những từ loại nào?\n\"Chiều thu, gió **heo may** thổi **nhè nhẹ** làm mặt hồ **gợn** sóng lăn tăn. Hàng liễu ven bờ **rủ** bóng xuống làn nước **trong veo**.\"\n(Từ in đậm: nhè nhẹ, gợn, rủ, trong veo)",
       "options": {
-        "A": "h",
-        "B": "o",
-        "C": "a",
-        "D": "ng"
+        "A": "1 động từ và 3 tính từ",
+        "B": "2 tính từ và 2 động từ",
+        "C": "3 động từ và 1 tính từ",
+        "D": "2 danh từ và 2 tính từ"
       },
       "answer": "B",
-      "explanation": "Tiếng 'hoảng' có âm đầu 'h', âm đệm 'o', âm chính 'a', âm cuối 'ng' và thanh hỏi."
+      "explanation": "“nhè nhẹ” và “trong veo” là tính từ; “gợn” và “rủ” là động từ -> có 2 tính từ và 2 động từ."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26652,15 +26652,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_1027",
-      "question": "Từ 'máy vi tính' gồm mấy tiếng ghép lại?",
+      "question": "Đọc đoạn văn sau và đếm xem có tất cả bao nhiêu từ láy?\n\"Đêm Trung thu, ánh trăng tròn vành vạnh tỏa sáng khắp sân. Lũ trẻ hớn hở rước những chiếc đèn ông sao lung linh sắc màu. Tiếng trống múa lân rộn ràng vang vọng cả một góc phố. Niềm vui hiện rõ trên từng gương mặt ngây thơ.\"",
       "options": {
-        "A": "2 tiếng",
-        "B": "3 tiếng",
-        "C": "4 tiếng",
-        "D": "1 tiếng"
+        "A": "2 từ",
+        "B": "3 từ",
+        "C": "4 từ",
+        "D": "5 từ"
       },
-      "answer": "B",
-      "explanation": "Từ 'máy vi tính' có 3 tiếng: máy, vi, tính."
+      "answer": "C",
+      "explanation": "Đoạn văn có 4 từ láy là: “vành vạnh”, “hớn hở”, “lung linh”, “rộn ràng”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26668,15 +26668,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_1028",
-      "question": "Trong tiếng 'tâm', âm cuối là chữ cái nào?",
+      "question": "Đọc đoạn văn sau và cho biết trong đoạn có mấy từ viết SAI chính tả?\n\"Bình minh trên biển thật huy hoàng. Mặt trời đỏ rực từ từ nhô lên sau đường chân trời, nhuộm hồng cả mặt nước bao la. Những con sóng bạc đầu xô vào bờ cát trắng xóa, tung bọt trắng phau. Xa xa, đoàn thuyền đánh cá đang rẽ xóng trở về bến với khoang đầy ắp cá tươi.\"",
       "options": {
-        "A": "t",
-        "B": "â",
-        "C": "m",
-        "D": "âm"
+        "A": "1 từ",
+        "B": "2 từ",
+        "C": "3 từ",
+        "D": "Không có từ nào"
       },
-      "answer": "C",
-      "explanation": "Tiếng 'tâm' gồm âm đầu 't', âm chính 'â' và âm cuối 'm'."
+      "answer": "A",
+      "explanation": "Đoạn văn có 1 từ viết sai chính tả là “rẽ xóng” (viết đúng phải là “rẽ sóng”)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26748,15 +26748,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_1033",
-      "question": "Tiếng 'hiền' mang thanh điệu nào?",
+      "question": "Đọc đoạn văn sau và cho biết câu nào chứa nhiều động từ nhất?\n(1) Sân trường giờ ra chơi thật náo nhiệt. (2) Các bạn nam hào hứng đá cầu, nhảy dây và đuổi bắt nhau dưới tán bàng. (3) Nhóm bạn nữ ngồi đọc truyện tranh trên ghế đá. (4) Tiếng cười nói vang vọng khắp hành lang.",
       "options": {
-        "A": "Thanh ngang",
-        "B": "Thanh huyền",
-        "C": "Thanh hỏi",
-        "D": "Thanh nặng"
+        "A": "Câu (1)",
+        "B": "Câu (2)",
+        "C": "Câu (3)",
+        "D": "Câu (4)"
       },
       "answer": "B",
-      "explanation": "Tiếng 'hiền' có dấu huyền (thanh huyền)."
+      "explanation": "Câu (2) có tới 3 động từ chỉ hoạt động liên tiếp: “đá cầu”, “nhảy dây”, “đuổi bắt”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26764,15 +26764,15 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_1034",
-      "question": "Từ 'nhà chung cư' có mấy tiếng?",
+      "question": "Đọc đoạn văn sau và tìm dòng chỉ gồm các từ ghép có trong đoạn:\n\"Ngôi nhà của bà ngoại nằm nép mình dưới rặng tre xanh mát. Trước sân, bà trồng một giàn hoa thiên lý tỏa hương thơm ngát. Buổi chiều, hai bà cháu thường ngồi uống trà và ngắm nhìn cánh đồng lúa bát ngát phía xa.\"",
       "options": {
-        "A": "2 tiếng",
-        "B": "3 tiếng",
-        "C": "4 tiếng",
-        "D": "5 tiếng"
+        "A": "nằm, ngồi, ngắm, nhìn",
+        "B": "ngôi nhà, rặng tre, cánh đồng, buổi chiều",
+        "C": "xanh mát, thơm ngát, bát ngát, nép mình",
+        "D": "bà ngoại, rặng tre, nép mình, bát ngát"
       },
       "answer": "B",
-      "explanation": "Từ 'nhà chung cư' gồm 3 tiếng: nhà, chung, cư."
+      "explanation": "“ngôi nhà”, “rặng tre”, “cánh đồng”, “buổi chiều” đều là các từ ghép danh từ chỉ sự vật, thời gian trong đoạn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26948,10 +26948,10 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "DT",
       "questionId": "k4_c1_dt_0228",
-      "question": "Điền phần vần còn thiếu của tiếng 'lành': Vần của tiếng 'lành' là (...)",
-      "blankAnswer": "anh",
-      "answer": "anh",
-      "explanation": "Tiếng 'lành' gồm âm đầu 'l', vần 'anh' và thanh huyền."
+      "question": "Đọc đoạn văn sau và điền số thích hợp vào chỗ trống:\n\"Mùa xuân đến, khu vườn nhà em như khoác lên mình tấm áo mới. Hoa đào nở rộ khoe sắc hồng thắm. Đàn bướm vàng rập rờn bay lượn quanh những khóm hoa cúc. Dưới gốc cây, chú mèo mướp đang nằm lim dim sưởi nắng.\"\nĐoạn văn trên có (...) từ láy.",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Đoạn văn có 2 từ láy là “rập rờn” và “lim dim”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

@@ -32643,15 +32643,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k2_c4_tn_1130",
-      "question": "Trong câu nào dưới đây, từ “mắt” được dùng với nghĩa gốc (chỉ bộ phận cơ thể)?",
+      "question": "Đọc đoạn văn sau và chọn nhận định ĐÚNG:\n(1) Sáng sớm, đàn chim sẻ ríu rít gọi nhau trên vòm cây khế. (2) Những chùm hoa khế tim tím rung rinh trong làn gió nhẹ. (3) Ngoài sân, bà ngoại đang quét những chiếc lá vàng rụng. (4) Khu vườn nhỏ của bà thật yên bình và tràn ngập tiếng chim.",
       "options": {
-        "A": "Trên thân tre có nhiều mắt tre nổi rõ.",
-        "B": "Mắt lưới đánh cá được đan rất đều và chắc.",
-        "C": "Quả na đã mở mắt báo hiệu sắp chín.",
-        "D": "Đôi mắt chú mèo sáng long lanh trong đêm."
+        "A": "Câu (1) và câu (3) là câu nêu hoạt động; câu (4) là câu nêu đặc điểm.",
+        "B": "Cả bốn câu đều là câu giới thiệu.",
+        "C": "Câu (2) và câu (4) đều là câu nêu hoạt động.",
+        "D": "Đoạn văn không có từ ngữ nào chỉ màu sắc."
       },
-      "answer": "D",
-      "explanation": "'Đôi mắt chú mèo' dùng nghĩa gốc chỉ cơ quan thị giác; các câu còn lại dùng nghĩa chuyển."
+      "answer": "A",
+      "explanation": "Câu (1) nêu hoạt động “gọi nhau” của đàn chim, câu (3) nêu hoạt động “quét” của bà; câu (4) miêu tả đặc điểm “yên bình, tràn ngập tiếng chim” của khu vườn."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32659,15 +32659,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k2_c4_tn_1131",
-      "question": "Trong câu nào dưới đây, từ “mũi” được dùng với nghĩa chuyển?",
+      "question": "Đọc đoạn văn sau và cho biết có bao nhiêu từ viết SAI chính tả?\n\"Mùa thu đến, bầu trời trong xanh và cao vút. Những tia nắng vàng dịu nhẹ trải đều khắp sân trường. Giờ ra chơi, các bạn nhỏ ùa ra sân như đàn chim non xổ lồng. Tiếng cười nói rộn rã làm bừng tỉnh cả góc sân quen thuộc.\"",
       "options": {
-        "A": "Em ngửi thấy mùi hoa bưởi thơm ngát qua mũi.",
-        "B": "Bé dùng khăn sạch lau mũi khi bị cảm.",
-        "C": "Mũi thuyền rẽ sóng lướt nhanh trên mặt sông.",
-        "D": "Chú chó có chiếc mũi rất thính."
+        "A": "0 từ",
+        "B": "1 từ",
+        "C": "2 từ",
+        "D": "3 từ"
       },
-      "answer": "C",
-      "explanation": "'Mũi thuyền' là phần nhọn phía trước con thuyền (nghĩa chuyển của từ 'mũi')."
+      "answer": "B",
+      "explanation": "Có 1 từ viết sai chính tả là “xổ lồng” (viết đúng phải là “sổ lồng” — âm đầu s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32675,15 +32675,15 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k2_c4_tn_1132",
-      "question": "Trong câu nào dưới đây, từ “cổ” được dùng với nghĩa chuyển?",
+      "question": "Đọc đoạn văn sau và trả lời câu hỏi:\n“Đêm rằm Trung thu, vầng trăng tròn vành vạnh như chiếc đĩa bạc khổng lồ lơ lửng trên nền trời. Ánh trăng dịu dàng soi sáng khắp con đường làng quanh co. Dưới ánh trăng, chúng em rước đèn ông sao và phá cỗ thật vui.”\nTrong đoạn văn trên, vầng trăng được so sánh với sự vật nào?",
       "options": {
-        "A": "Bé quay cổ nhìn theo đàn chim bay ngang.",
-        "B": "Chiếc cổ chai thủy tinh rất thon và dài.",
-        "C": "Mùa đông, em quàng khăn ấm quanh cổ.",
-        "D": "Con hươu cao cổ vươn cổ lên ăn lá non."
+        "A": "Con đường làng quanh co",
+        "B": "Chiếc đèn ông sao",
+        "C": "Chiếc đĩa bạc khổng lồ",
+        "D": "Nền trời đêm"
       },
-      "answer": "B",
-      "explanation": "'Cổ chai' là phần thắt nhỏ gần miệng chai (nghĩa chuyển); ba câu còn lại chỉ bộ phận cơ thể."
+      "answer": "C",
+      "explanation": "Câu đầu tiên so sánh trực tiếp “vầng trăng tròn vành vạnh” với “chiếc đĩa bạc khổng lồ” qua từ so sánh “như”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34034,26 +34034,26 @@
       "level": "CAP_4_VONG_TINH",
       "type": "NOI",
       "questionId": "k2_c4_noi_0172",
-      "question": "Nối cụm từ chứa từ đa nghĩa ở cột A với nghĩa tương ứng ở cột B:",
+      "question": "Nối mỗi từ ở Cột A với từ CÓ NGHĨA TRÁI NGƯỢC ở Cột B:",
       "columnA": {
-        "1": "Đôi mắt chú mèo",
-        "2": "Mắt quả na",
-        "3": "Mũi thuyền nan",
-        "4": "Cổ chai thủy tinh"
+        "1": "siêng năng",
+        "2": "nhộn nhịp",
+        "3": "rộng rãi",
+        "4": "thật thà"
       },
       "columnB": {
-        "A": "Nghĩa chuyển (phần thắt nhỏ gần miệng)",
-        "B": "Nghĩa chuyển (vết lõm trên vỏ quả)",
-        "C": "Nghĩa chuyển (phần nhọn phía trước)",
-        "D": "Nghĩa gốc (bộ phận cơ thể)"
+        "A": "chật hẹp",
+        "B": "gian dối",
+        "C": "lười biếng",
+        "D": "vắng vẻ"
       },
       "answer": {
-        "1": "D",
-        "2": "B",
-        "3": "C",
-        "4": "A"
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
       },
-      "explanation": "Nối đúng: 1-D: Đôi mắt chú mèo ~ Nghĩa gốc (bộ phận cơ thể); 2-B: Mắt quả na ~ Nghĩa chuyển (vết lõm trên vỏ quả); 3-C: Mũi thuyền nan ~ Nghĩa chuyển (phần nhọn phía trước); 4-A: Cổ chai thủy tinh ~ Nghĩa chuyển (phần thắt nhỏ gần miệng)."
+      "explanation": "Các cặp từ trái nghĩa: 1-C (siêng năng >< lười biếng); 2-D (nhộn nhịp >< vắng vẻ); 3-A (rộng rãi >< chật hẹp); 4-B (thật thà >< gian dối)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
