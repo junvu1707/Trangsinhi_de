@@ -34807,7 +34807,7 @@
         "A": "sao xuyến",
         "B": "sáng sủa",
         "C": "sâu sắc",
-        "D": "xum xuê"
+        "D": "sạch sẽ"
       },
       "answer": "A",
       "explanation": "'sao xuyến' viết sai, từ đúng phải là 'xao xuyến'."
@@ -35455,10 +35455,10 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "DT",
       "questionId": "k2_c1_dt_0375",
-      "question": "Điền 's' hoặc 'x' thích hợp vào chỗ trống:\nCây bàng góc sân tỏa tán lá (...)um xuê.",
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: '(...)um họp'.",
       "blankAnswer": "x",
-      "answer": "x",
-      "explanation": "Từ đúng chính tả là 'xum xuê'."
+      "answer": "s",
+      "explanation": "Viết đúng là 'sum họp' (âm đầu s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -35875,7 +35875,7 @@
         "sáng sủa",
         "róc rách",
         "xao xuyến",
-        "xum xuê",
+        "xinh xắn",
         "râm ran"
       ],
       "groups": {
@@ -35890,14 +35890,14 @@
         ],
         "G2": [
           "xao xuyến",
-          "xum xuê"
+          "xinh xắn"
         ],
         "G3": [
           "róc rách",
           "râm ran"
         ]
       },
-      "explanation": "G1 (Từ viết đúng 's'): sâu sắc, sáng sủa; G2 (Từ viết đúng 'x'): xao xuyến, xum xuê; G3 (Từ viết đúng 'r'): róc rách, râm ran."
+      "explanation": "G1 (Từ viết đúng 's'): sâu sắc, sáng sủa; G2 (Từ viết đúng 'x'): xao xuyến, xinh xắn; G3 (Từ viết đúng 'r'): róc rách, râm ran."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

@@ -4,13 +4,13 @@
   "level": "CAP_3_VONG_PHUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1095,
+  "totalQuestions": 1106,
   "typeDistribution": {
-    "TN": 702,
-    "NOI": 108,
-    "DT": 172,
+    "TN": 709,
+    "DT": 175,
     "SX": 68,
-    "CHON": 45
+    "NOI": 108,
+    "CHON": 46
   },
   "typeDistributionPercent": {
     "NOI": "9.86%",
@@ -3008,7 +3008,7 @@
       "level": "CAP_3_VONG_PHUONG",
       "type": "TN",
       "questionId": "k5_c3_tn_0022",
-      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Dù tuổi đã cao nhưng ông nội vẫn rất minh mẫn và yêu thích việc trồng cây. Mảnh vườn nhỏ sau nhà lúc nào cũng xanh tốt, hoa trái xum xuê bốn mùa.\"",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Dù tuổi đã cao nhưng ông nội vẫn rất minh mẫn và yêu thích việc trồng cây. Mảnh vườn nhỏ sau nhà lúc nào cũng xanh tốt, hoa trái khuất tật bốn mùa.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -3016,7 +3016,7 @@
         "D": "4 từ"
       },
       "answer": "A",
-      "explanation": "Có 1 từ viết sai chính tả: 'xum xuê' (đúng: sum suê)."
+      "explanation": "Có 1 từ viết sai chính tả: 'khuất tật' (đúng: khuất tất)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -12677,13 +12677,13 @@
       "questionId": "k5_c3_tn_0523",
       "question": "Dòng nào dưới đây không có từ viết sai chính tả?",
       "options": {
-        "A": "Sơ xuất – suất sắc – xum xuê",
-        "B": "Sơ suất – xuất sắc – sum suê",
-        "C": "Sơ suất – suất sắc – xum xuê",
-        "D": "Sơ xuất – xuất sắc – sum suê"
+        "A": "Sơ xuất – suất sắc – dư giả",
+        "B": "Sơ suất – xuất sắc – dư dả",
+        "C": "Sơ suất – suất sắc – dư giả",
+        "D": "Sơ xuất – xuất sắc – dư dả"
       },
       "answer": "B",
-      "explanation": "Cả ba từ “sơ suất”, “xuất sắc”, “sum suê” đều đúng chính tả."
+      "explanation": "Cả ba từ “sơ suất”, “xuất sắc”, “dư dả” đều đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -16356,7 +16356,7 @@
       "question": "Câu văn nào dưới đây mắc lỗi chính tả về phụ âm đầu “s/x”?",
       "options": {
         "A": "Sự sơ xuất nhỏ trong khâu kiểm tra đã khiến bản in bị thiếu một trang.",
-        "B": "Mảnh vườn nhỏ sau nhà lúc nào cũng sum suê hoa trái.",
+        "B": "Mảnh vườn nhỏ sau nhà lúc nào cũng tựu trung hoa trái.",
         "C": "Đứng trước biển khơi bao la, lòng em bỗng thấy xao xuyến lạ thường.",
         "D": "Các vận động viên thi đấu hết mình với phong độ xuất sắc."
       },
@@ -18962,6 +18962,181 @@
         ]
       },
       "explanation": "G1 ngăn cách 2 vế câu ghép phức tạp bằng dấu chấm phẩy; G2 đánh dấu phần chú thích bằng cặp dấu gạch ngang; G3 dùng dấu ngoặc kép cho nghĩa đặc biệt/lời dẫn trực tiếp."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0703",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
+      "options": {
+        "A": "vô hình chung",
+        "B": "vô hình trung",
+        "C": "vô hình chưng",
+        "D": "vô hình trưng"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'vô hình trung' (tuy không cố ý nhưng tự nhiên lại thành ra như vậy)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0704",
+      "question": "Chọn từ viết SAI chính tả trong các từ sau:",
+      "options": {
+        "A": "sáp nhập",
+        "B": "cọ xát",
+        "C": "giành giật",
+        "D": "dư giả"
+      },
+      "answer": "D",
+      "explanation": "Từ viết đúng là 'dư dả' (âm đầu d ở cả hai tiếng), không phải 'dư giả'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0705",
+      "question": "Câu văn nào dưới đây viết ĐÚNG chính tả hoàn toàn?",
+      "options": {
+        "A": "Những việc làm khuất tật của hắn sớm muộn cũng bị phát hiện.",
+        "B": "Các em học sinh đi thăm quan khu di tích lịch sử.",
+        "C": "Chú ấy tỏ thái độ bàng quan trước nỗi khó khăn của người khác.",
+        "D": "Không nên áp dụng máy móc, dập khuôn kinh nghiệm của người khác."
+      },
+      "answer": "C",
+      "explanation": "Câu C viết đúng ('bàng quan'). Các câu khác sai ở: 'khuất tật' (khuất tất), 'thăm quan' (tham quan), 'dập khuôn' (rập khuôn)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0706",
+      "question": "Chọn cặp từ viết ĐÚNG chính tả để điền vào chỗ trống: 'Người làm báo cần (...) nghiệp vụ để mang đến cho (...) những bài viết chất lượng.'",
+      "options": {
+        "A": "trau dồi – độc giả",
+        "B": "trau giồi – đọc giả",
+        "C": "trao dồi – độc giả",
+        "D": "trau dồi – đọc giả"
+      },
+      "answer": "A",
+      "explanation": "Cách viết đúng là 'trau dồi' và 'độc giả'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0707",
+      "question": "Trong các từ sau, từ nào viết SAI chính tả do nhầm lẫn âm đầu s/x?",
+      "options": {
+        "A": "xuất sắc",
+        "B": "sản xuất",
+        "C": "sơ xuất",
+        "D": "sáng sủa"
+      },
+      "answer": "C",
+      "explanation": "Từ đúng phải là 'sơ suất' (âm đầu s), không phải 'sơ xuất'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0708",
+      "question": "Dòng nào dưới đây chỉ gồm các từ viết ĐÚNG chính tả?",
+      "options": {
+        "A": "trân trọng, truyền thống, trung thành, dũng cảm",
+        "B": "chân trọng, chuyền thống, chung thành, giũng cảm",
+        "C": "trân trọng, chuyền thống, trung thành, dũng cảm",
+        "D": "chân trọng, truyền thống, chung thành, giũng cảm"
+      },
+      "answer": "A",
+      "explanation": "Các từ 'trân trọng', 'truyền thống', 'trung thành', 'dũng cảm' đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k5_c3_tn_0709",
+      "question": "Chọn từ viết ĐÚNG chính tả điền vào chỗ trống: 'Sau khi (...), hai trường tiểu học sẽ có quy mô khang trang hơn.'",
+      "options": {
+        "A": "sát nhập",
+        "B": "sáp nhập",
+        "C": "xáp nhập",
+        "D": "xát nhập"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'sáp nhập' (gộp lại thành một đơn vị), không phải 'sát nhập'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0173",
+      "question": "Điền 'd' hoặc 'gi' vào chỗ trống: 'Không ai được (...)ấu giếm khuyết điểm của mình.'",
+      "answer": "gi",
+      "explanation": "Viết đúng là 'giấu giếm' (cả hai tiếng đều viết âm đầu gi)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0174",
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: 'Tác phẩm của em học sinh lớp 5 đạt điểm (...)uất sắc trong cuộc thi.'",
+      "answer": "x",
+      "explanation": "Viết đúng là 'xuất sắc' (tiếng 'xuất' viết x, tiếng 'sắc' viết s)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k5_c3_dt_0175",
+      "question": "Điền 'n' hoặc 'ng' vào chỗ trống: 'Khi phát biểu, em cần nói đúng trọng tâm, tránh nói la(...) man.'",
+      "answer": "n",
+      "explanation": "Viết đúng là 'lan man' (vần an), không phải 'lang man'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k5_c3_chon_0046",
+      "question": "Phân loại các từ ngữ sau vào hai nhóm Viết đúng chính tả và Viết sai chính tả:",
+      "explanation": "Các từ viết đúng là 'chẩn đoán', 'sum họp', 'bắt chước', 'tựu trung'. Sai: 'chấp bút' (chắp bút), 'khúc khủy' (khúc khuỷu).",
+      "words": [
+        "chẩn đoán",
+        "chấp bút",
+        "khúc khủy",
+        "sum họp",
+        "bắt chước",
+        "tựu trung"
+      ],
+      "groups": {
+        "G1": "Từ viết ĐÚNG chính tả",
+        "G2": "Từ viết SAI chính tả"
+      },
+      "answer": {
+        "G1": [
+          "chẩn đoán",
+          "sum họp",
+          "bắt chước",
+          "tựu trung"
+        ],
+        "G2": [
+          "chấp bút",
+          "khúc khủy"
+        ]
+      }
     }
   ]
 }

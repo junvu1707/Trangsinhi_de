@@ -4,13 +4,13 @@
   "level": "CAP_4_VONG_TINH",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1361,
+  "totalQuestions": 1373,
   "typeDistribution": {
-    "TN": 832,
+    "TN": 840,
+    "DT": 225,
     "SX": 66,
     "NOI": 94,
-    "DT": 222,
-    "CHON": 147
+    "CHON": 148
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
   "knowledgeReport": {
@@ -8054,7 +8054,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k5_c4_tn_0267",
-      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trong buổi tổng kết năm học, cô giáo đã biểu dương những học sinh đạt thành tích suất sắc. Dưới sân trường, tán phượng vĩ xum xuê tỏa bóng mát cho cả buổi lễ.\"",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Trong buổi tổng kết năm học, cô giáo đã biểu dương những học sinh đạt thành tích suất sắc. Dưới sân trường, tán phượng vĩ dập khuôn tỏa bóng mát cho cả buổi lễ.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -8062,7 +8062,7 @@
         "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Có 2 từ viết sai chính tả: 'suất sắc' (đúng: xuất sắc), 'xum xuê' (đúng: sum suê).",
+      "explanation": "Có 2 từ viết sai chính tả: 'suất sắc' (đúng: xuất sắc), 'dập khuôn' (đúng: rập khuôn).",
       "id": "k5_c4_tn_0267"
     },
     {
@@ -16146,7 +16146,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k5_c4_tn_1378",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên cùng mẹ nấu ăn\nThêm huyền che nắng trên cành sum suê\nThêm sắc bay lượn đồng quê\nThêm hỏi ngắm cảnh say mê đất trời.\"\nĐó là những từ nào?",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên cùng mẹ nấu ăn\nThêm huyền che nắng trên cành um tùm\nThêm sắc bay lượn đồng quê\nThêm hỏi ngắm cảnh say mê đất trời.\"\nĐó là những từ nào?",
       "options": {
         "A": "Bếp - bềp - bếp - bệp",
         "B": "Canh - cành - cánh - cảnh",
@@ -23193,13 +23193,13 @@
       "questionId": "k5_c4_tn_1845",
       "question": "Trong các nhóm từ sau, nhóm nào viết đúng chính tả toàn bộ?",
       "options": {
-        "A": "Sơ xuất – xuất sắc – xum xuê",
-        "B": "Sơ suất – suất sắc – sum suê",
-        "C": "Sơ xuất – suất sắc – xum xuê",
-        "D": "Sơ suất – xuất sắc – sum suê"
+        "A": "Sơ xuất – xuất sắc – bắt trước",
+        "B": "Sơ suất – suất sắc – bắt chước",
+        "C": "Sơ xuất – suất sắc – bắt trước",
+        "D": "Sơ suất – xuất sắc – bắt chước"
       },
       "answer": "D",
-      "explanation": "Cách viết chuẩn là: “sơ suất – xuất sắc – sum suê”."
+      "explanation": "Cách viết chuẩn là: “sơ suất – xuất sắc – bắt chước”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25953,6 +25953,197 @@
         ]
       },
       "explanation": "Phân nhóm thành ngữ theo chủ đề ý nghĩa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1929",
+      "question": "Cặp từ nào dưới đây gồm cả hai từ đều viết ĐÚNG chính tả?",
+      "options": {
+        "A": "rành mạch – khúc khuỷu",
+        "B": "dành mạch – khúc khủy",
+        "C": "rành mạch – khúc khủy",
+        "D": "dành mạch – khúc khuỷu"
+      },
+      "answer": "A",
+      "explanation": "Cách viết đúng là 'rành mạch' và 'khúc khuỷu'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1930",
+      "question": "Từ nào dưới đây viết SAI chính tả?",
+      "options": {
+        "A": "tựu trung",
+        "B": "vô hình trung",
+        "C": "khuất tất",
+        "D": "trau giồi"
+      },
+      "answer": "D",
+      "explanation": "Từ viết đúng là 'trau dồi' (âm đầu d), không phải 'trau giồi' hay 'trao dồi'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1931",
+      "question": "Trong các câu sau, câu nào sử dụng từ ĐÚNG chính tả?",
+      "options": {
+        "A": "Mọi người đều chưng hững trước tin tức bất ngờ ấy.",
+        "B": "Gia đình bác Ba sống rất dư giả nhờ chăm chỉ làm ăn.",
+        "C": "Đừng bắt chước những thói quen xấu một cách rập khuôn.",
+        "D": "Công việc bị nhỡ nhàn vì cơn mưa lớn kéo dài."
+      },
+      "answer": "C",
+      "explanation": "Câu C viết đúng cả 'bắt chước' và 'rập khuôn'. Các câu khác sai ở: 'chưng hững' (chưng hửng), 'dư giả' (dư dả), 'nhỡ nhàn' (nhỡ nhàng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1932",
+      "question": "Chọn từ viết ĐÚNG chính tả điền vào chỗ trống: 'Phóng viên đang (...) cho bài phóng sự về ngôi trường vùng cao.'",
+      "options": {
+        "A": "chấp bút",
+        "B": "chắp bút",
+        "C": "chắp bức",
+        "D": "chấp bức"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'chắp bút' (viết văn, soạn thảo), không phải 'chấp bút'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1933",
+      "question": "Từ nào dưới đây viết SAI chính tả do nhầm lẫn giữa 'd' và 'gi'?",
+      "options": {
+        "A": "dành dụm",
+        "B": "dũng cảm",
+        "C": "giành giật",
+        "D": "dấu diếm"
+      },
+      "answer": "D",
+      "explanation": "Từ viết đúng phải là 'giấu giếm' (âm đầu gi), không phải 'dấu diếm'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1934",
+      "question": "Nhóm từ nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
+      "options": {
+        "A": "tham quan, cọ xát, chẩn đoán, độc giả",
+        "B": "thăm quan, cọ xát, chẩn đoán, độc giả",
+        "C": "tham quan, cọ sát, chuẩn đoán, đọc giả",
+        "D": "tham quan, cọ xát, chuẩn đoán, độc giả"
+      },
+      "answer": "A",
+      "explanation": "Cả bốn từ 'tham quan', 'cọ xát', 'chẩn đoán', 'độc giả' đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1935",
+      "question": "Từ 'bàng quang' khác với 'bàng quan' ở điểm nào?",
+      "options": {
+        "A": "'Bàng quang' là thái độ thờ ơ; 'bàng quan' là tên một cơ quan cơ thể.",
+        "B": "'Bàng quan' là thái độ đứng ngoài thờ ơ; 'bàng quang' là bộ phận trong cơ thể (bọng đái).",
+        "C": "Hai từ hoàn toàn đồng nghĩa và có thể thay thế cho nhau.",
+        "D": "'Bàng quang' là từ viết đúng khi nói về thái độ vô tâm."
+      },
+      "answer": "B",
+      "explanation": "'Bàng quan' nghĩa là đứng ngoài nhìn, không tham gia hay quan tâm; 'bàng quang' là cơ quan chứa nước tiểu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k5_c4_tn_1936",
+      "question": "Tìm từ viết SAI chính tả trong câu: 'Dù đường sá xa xôi, bà con vẫn sum vầy đông đủ bên bàn tiệc giao thừa.'",
+      "options": {
+        "A": "đường sá",
+        "B": "sum vầy",
+        "C": "đông đủ",
+        "D": "Không có từ nào sai chính tả"
+      },
+      "answer": "D",
+      "explanation": "Cả 'đường sá' và 'sum vầy' đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k5_c4_dt_1973",
+      "question": "Điền 'n' hoặc 'ng' vào chỗ trống: 'Bài viết lan ma(...), thiếu trọng tâm.'",
+      "answer": "n",
+      "explanation": "Viết đúng là 'lan man' (vần an)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k5_c4_dt_1974",
+      "question": "Điền 'r' hoặc 'd' vào chỗ trống: 'Không nên làm việc (...)ập khuôn, thiếu sáng tạo.'",
+      "answer": "r",
+      "explanation": "Viết đúng là 'rập khuôn' (âm đầu r), không phải 'dập khuôn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k5_c4_dt_1975",
+      "question": "Điền 'x' hoặc 's' vào chỗ trống: 'Nhờ công tác (...)áp nhập hợp lí, bộ máy hoạt động hiệu quả hơn.'",
+      "answer": "s",
+      "explanation": "Viết đúng là 'sáp nhập' (âm đầu s), không phải 'sát nhập'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_5",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "questionId": "k5_c4_chon_0228",
+      "question": "Phân loại các từ ngữ sau vào hai nhóm Viết đúng chính tả và Viết sai chính tả:",
+      "explanation": "Các từ viết đúng là 'chia sẻ', 'nhỡ nhàng', 'bàng quan', 'giành giật'. Sai: 'sơ xuất' (sơ suất), 'đường xá' (đường sá).",
+      "words": [
+        "chia sẻ",
+        "sơ xuất",
+        "đường xá",
+        "nhỡ nhàng",
+        "bàng quan",
+        "giành giật"
+      ],
+      "groups": {
+        "G1": "Từ viết ĐÚNG chính tả",
+        "G2": "Từ viết SAI chính tả"
+      },
+      "answer": {
+        "G1": [
+          "chia sẻ",
+          "nhỡ nhàng",
+          "bàng quan",
+          "giành giật"
+        ],
+        "G2": [
+          "sơ xuất",
+          "đường xá"
+        ]
+      }
     }
   ],
   "typeDistributionPercent": {

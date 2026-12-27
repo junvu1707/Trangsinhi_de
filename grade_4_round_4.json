@@ -375,7 +375,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_025",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Con đường lên đỉnh núi uốn lượn ngoằn nghèo giữa những tán cây cổ thụ sum suê. Đoàn khách thăm quan bước đi chậm dãi để tận hưởng bầu không khí trong lành nơi đây.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Con đường lên đỉnh núi uốn lượn ngoằn nghèo giữa những tán cây cổ thụ sát nhập. Đoàn khách thăm quan bước đi chậm dãi để tận hưởng bầu không khí trong lành nơi đây.\"",
       "options": {
         "A": "2 từ",
         "B": "3 từ",
@@ -383,7 +383,7 @@
         "D": "5 từ"
       },
       "answer": "C",
-      "explanation": "Có 4 từ viết sai chính tả: \"ngoằn nghèo\" (đúng: ngoằn ngoèo), \"sum suê\" (đúng: xum xuê), \"thăm quan\" (đúng: tham quan), \"chậm dãi\" (đúng: chậm rãi)."
+      "explanation": "Có 4 từ viết sai chính tả: \"ngoằn nghèo\" (đúng: ngoằn ngoèo), \"sát nhập\" (đúng: sáp nhập), \"thăm quan\" (đúng: tham quan), \"chậm dãi\" (đúng: chậm rãi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -11047,7 +11047,7 @@
       "level": "CAP_4_VONG_TINH",
       "type": "TN",
       "questionId": "k4_c4_tn_312",
-      "question": "Giải câu đố chữ sau:\n\"Để nguyên cùng mẹ nấu ăn\nThêm huyền che nắng trên cành sum suê\nThêm sắc bay lượn đồng quê\nThêm hỏi ngắm cảnh say mê đất trời.\"\nĐó là những từ nào?",
+      "question": "Giải câu đố chữ sau:\n\"Để nguyên cùng mẹ nấu ăn\nThêm huyền che nắng trên cành um tùm\nThêm sắc bay lượn đồng quê\nThêm hỏi ngắm cảnh say mê đất trời.\"\nĐó là những từ nào?",
       "options": {
         "A": "Canh - cành - cánh - cảnh",
         "B": "Chảo - chào - cháo - chạo",
@@ -24331,16 +24331,207 @@
         ]
       },
       "explanation": "Phân loại câu theo thì thời gian."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_948",
+      "question": "Trong các từ sau, từ nào viết ĐÚNG chính tả?",
+      "options": {
+        "A": "khuất tật",
+        "B": "khuất tất",
+        "C": "khuất tắc",
+        "D": "khuất tấc"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'khuất tất' (có điều mờ ám, giấu giếm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_949",
+      "question": "Chọn từ viết ĐÚNG chính tả điền vào chỗ trống: '(...) những việc bạn vừa làm đều xuất phát từ lòng tốt.'",
+      "options": {
+        "A": "Tựu chung",
+        "B": "Tựu trung",
+        "C": "Tụ trung",
+        "D": "Tụ chung"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'tựu trung' (tóm lại, xét về mặt chung nhất), không phải 'tựu chung'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_950",
+      "question": "Từ nào dưới đây viết SAI chính tả?",
+      "options": {
+        "A": "vô hình trung",
+        "B": "chưng hửng",
+        "C": "nhỡ nhàn",
+        "D": "sáp nhập"
+      },
+      "answer": "C",
+      "explanation": "Từ viết đúng là 'nhỡ nhàng' (vần ang), không phải 'nhỡ nhàn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_951",
+      "question": "Chọn cặp từ viết ĐÚNG chính tả:",
+      "options": {
+        "A": "bắt trước – dư giả",
+        "B": "bắt chước – dư dả",
+        "C": "bắt chước – dư giả",
+        "D": "bắt trước – dư dả"
+      },
+      "answer": "B",
+      "explanation": "Cách viết đúng là 'bắt chước' và 'dư dả'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_952",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
+      "options": {
+        "A": "sản xuất, sáng sủa, sâu sắc, chia sẻ",
+        "B": "xản xuất, xáng sủa, sâu sắc, chia xẻ",
+        "C": "sản xuất, sáng sủa, xâu sắc, chia sẻ",
+        "D": "sản suất, sáng sủa, sâu sắc, chia xẻ"
+      },
+      "answer": "A",
+      "explanation": "Các từ 'sản xuất', 'sáng sủa', 'sâu sắc', 'chia sẻ' đều viết đúng chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_953",
+      "question": "Trong câu: 'Thính giả ngồi kín hội trường để lắng nghe nghệ sĩ biểu diễn.', từ 'thính giả' chỉ ai?",
+      "options": {
+        "A": "Người đọc sách báo",
+        "B": "Người viết bài báo",
+        "C": "Người nghe (chương trình phát thanh, hòa nhạc...)",
+        "D": "Người xem tranh ảnh"
+      },
+      "answer": "C",
+      "explanation": "'Thính giả' là người nghe (khác với 'độc giả' là người đọc, 'khán giả' là người xem)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_954",
+      "question": "Từ nào viết SAI chính tả trong câu: 'Dù gặp khó khăn, người chiến sĩ vẫn chung thành với lí tưởng và giấu giếm không để lộ bí mật.'?",
+      "options": {
+        "A": "khó khăn",
+        "B": "chung thành",
+        "C": "giấu giếm",
+        "D": "bí mật"
+      },
+      "answer": "B",
+      "explanation": "Từ viết đúng là 'trung thành' (âm đầu tr), không phải 'chung thành'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "TN",
+      "questionId": "k4_c4_tn_955",
+      "question": "Chọn câu văn KHÔNG mắc lỗi chính tả:",
+      "options": {
+        "A": "Con đường vào làng quanh co, khúc khuỷu.",
+        "B": "Anh ấy nói chuyện rất lang man, khó hiểu.",
+        "C": "Chúng ta không nên làm việc một cách dập khuôn.",
+        "D": "Cậu ấy tỏ ra chưng hững khi nghe tin đó."
+      },
+      "answer": "A",
+      "explanation": "Câu A viết đúng hoàn toàn. Các câu khác sai ở: 'lang man' (lan man), 'dập khuôn' (rập khuôn), 'chưng hững' (chưng hửng)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_346",
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: 'Một phút sơ (...)uất nhỏ có thể gây ra hậu quả lớn.'",
+      "answer": "s",
+      "explanation": "Viết đúng là 'sơ suất' (cả hai tiếng đều dùng s)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_347",
+      "question": "Điền 'ch' hoặc 'tr' vào chỗ trống: 'Nhà thơ (...)ắp bút sáng tác bài thơ ca ngợi quê hương.'",
+      "answer": "ch",
+      "explanation": "Viết đúng là 'chắp bút' (âm đầu ch), không phải 'chấp bút'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "DT",
+      "questionId": "k4_c4_dt_348",
+      "question": "Điền 'r' hoặc 'd' vào chỗ trống: 'Cần trình bày vấn đề một cách (...)ành mạch, rõ ràng.'",
+      "answer": "r",
+      "explanation": "Viết đúng là 'rành mạch' (âm đầu r)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_4_VONG_TINH",
+      "type": "CHON",
+      "questionId": "k4_c4_chon_107",
+      "question": "Phân loại các từ ngữ sau vào hai nhóm Viết đúng chính tả và Viết sai chính tả:",
+      "explanation": "Các từ viết đúng là 'khúc khuỷu', 'bàng quan', 'rập khuôn', 'dành dụm'. Sai: 'chuẩn đoán' (chẩn đoán), 'đọc giả' (độc giả).",
+      "words": [
+        "khúc khuỷu",
+        "chuẩn đoán",
+        "bàng quan",
+        "đọc giả",
+        "rập khuôn",
+        "dành dụm"
+      ],
+      "groups": {
+        "G1": "Từ viết ĐÚNG chính tả",
+        "G2": "Từ viết SAI chính tả"
+      },
+      "answer": {
+        "G1": [
+          "khúc khuỷu",
+          "bàng quan",
+          "rập khuôn",
+          "dành dụm"
+        ],
+        "G2": [
+          "chuẩn đoán",
+          "đọc giả"
+        ]
+      }
     }
   ],
   "grade": "KHOI_4",
   "level": "CAP_4_VONG_TINH",
-  "totalQuestions": 1365,
+  "totalQuestions": 1377,
   "typeDistribution": {
-    "TN": 896,
-    "DT": 207,
+    "TN": 904,
+    "DT": 210,
     "SX": 61,
     "NOI": 95,
-    "CHON": 106
+    "CHON": 107
   }
 }

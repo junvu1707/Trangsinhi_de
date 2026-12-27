@@ -4103,7 +4103,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c2_tn_301",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Vườn cây nhà ngoại rất rộng rãi với nhiều loài hoa đua nhau khoe sắc. Những cành bưởi sum suê quả chín vàng, tỏa hương thơm ngát làm lòng em thêm sao xuyến.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Vườn cây nhà ngoại rất rộng rãi với nhiều loài hoa đua nhau khoe sắc. Những cành bưởi chia xẻ quả chín vàng, tỏa hương thơm ngát làm lòng em thêm sao xuyến.\"",
       "options": {
         "A": "2 từ",
         "B": "3 từ",
@@ -4111,7 +4111,7 @@
         "D": "5 từ"
       },
       "answer": "A",
-      "explanation": "Có 2 từ viết sai chính tả: \"sum suê\" (đúng: xum xuê), \"sao xuyến\" (đúng: xao xuyến)."
+      "explanation": "Có 2 từ viết sai chính tả: \"chia xẻ\" (đúng: chia sẻ), \"sao xuyến\" (đúng: xao xuyến)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -4884,7 +4884,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c2_tn_351",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong công viên rộng rải, các em nhỏ đang tung tăng chạy nhảy dưới ánh nắng ấm áp. Những hàng cây cổ thụ tỏa bóng mát, cành lá sum suê đung đưa trong gió dịu dàng.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong công viên rộng rải, các em nhỏ đang tung tăng chạy nhảy dưới ánh nắng ấm áp. Những hàng cây cổ thụ tỏa bóng mát, cành lá phố sá đung đưa trong gió dịu dàng.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -4892,7 +4892,7 @@
         "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Có 2 từ viết sai chính tả: \"rộng rải\" (đúng: rộng rãi), \"sum suê\" (đúng: xum xuê)."
+      "explanation": "Có 2 từ viết sai chính tả: \"rộng rải\" (đúng: rộng rãi), \"phố sá\" (đúng: phố xá)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -4948,10 +4948,10 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "DT",
       "questionId": "k3_c2_tn_355",
-      "question": "Điền từ viết đúng chính tả (xum xuê / sum suê) vào chỗ trống trong câu sau: \"Vườn cây nhà ngoại quanh năm xanh tốt, cành lá (...).\"",
-      "blankAnswer": "xum xuê",
-      "answer": "xum xuê",
-      "explanation": "Viết đúng là 'xum xuê' (âm đầu x)."
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: 'Bài học (...)âu sắc'.",
+      "blankAnswer": "s",
+      "answer": "s",
+      "explanation": "Viết đúng là 'sâu sắc' (âm đầu s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5143,7 +5143,7 @@
       "questionId": "k3_c2_tn_368",
       "question": "Dòng nào dưới đây có chứa từ viết sai chính tả?",
       "options": {
-        "A": "xao xuyến, xinh xắn, xum xuê",
+        "A": "xao xuyến, xinh xắn, sáng sủa",
         "B": "lặng lẽ, lễ phép, lo lắng",
         "C": "nghĩ ngợi, nghỉ ngơi, chậm dãi",
         "D": "trung thực, trân trọng, chăm chỉ"
@@ -5221,7 +5221,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c2_tn_373",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong khu vườn nhỏ, tiếng chim hót xôn xao suốt cả buổi sáng. Ông em trăm chỉ tỉa từng cành cây sum suê để vườn thêm thoáng đãng.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong khu vườn nhỏ, tiếng chim hót xôn xao suốt cả buổi sáng. Ông em trăm chỉ tỉa từng cành cây xum họp để vườn thêm thoáng đãng.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -5229,7 +5229,7 @@
         "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Có 2 từ viết sai chính tả: \"trăm chỉ\" (đúng: chăm chỉ), \"sum suê\" (đúng: xum xuê)."
+      "explanation": "Có 2 từ viết sai chính tả: \"trăm chỉ\" (đúng: chăm chỉ), \"xum họp\" (đúng: sum họp)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5746,7 +5746,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c2_tn_409",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Vườn cây nhà ngoại rất rộng rải với nhiều loài hoa đua nhau khoe sắc. Những cành bưởi sum suê quả chín vàng, tỏa hương thơm ngát làm lòng em thêm sao xuyến.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Vườn cây nhà ngoại rất rộng rải với nhiều loài hoa đua nhau khoe sắc. Những cành bưởi đường xá quả chín vàng, tỏa hương thơm ngát làm lòng em thêm sao xuyến.\"",
       "options": {
         "A": "2 từ",
         "B": "3 từ",
@@ -5754,7 +5754,7 @@
         "D": "5 từ"
       },
       "answer": "B",
-      "explanation": "Có 3 từ viết sai chính tả: \"rộng rải\" (đúng: rộng rãi), \"sum suê\" (đúng: xum xuê), \"sao xuyến\" (đúng: xao xuyến)."
+      "explanation": "Có 3 từ viết sai chính tả: \"rộng rải\" (đúng: rộng rãi), \"đường xá\" (đúng: đường sá), \"sao xuyến\" (đúng: xao xuyến)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5794,7 +5794,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k3_c2_tn_412",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong công viên rộng rãi, các em nhỏ đang tung tăng chạy nhảy dưới ánh nắng ấm áp. Những hàng cây cổ thụ tỏa bóng mát, cành lá sum suê đung đưa trong gió rịu dàng.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Trong công viên rộng rãi, các em nhỏ đang tung tăng chạy nhảy dưới ánh nắng ấm áp. Những hàng cây cổ thụ tỏa bóng mát, cành lá bác sỹ đung đưa trong gió rịu dàng.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -5802,7 +5802,7 @@
         "D": "4 từ"
       },
       "answer": "B",
-      "explanation": "Có 2 từ viết sai chính tả: \"sum suê\" (đúng: xum xuê), \"rịu dàng\" (đúng: dịu dàng)."
+      "explanation": "Có 2 từ viết sai chính tả: \"bác sỹ\" (đúng: bác sĩ), \"rịu dàng\" (đúng: dịu dàng)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5860,13 +5860,13 @@
       "questionId": "k3_c2_tn_416",
       "question": "Chọn cặp từ viết đúng chính tả để điền vào hai chỗ trống: \"Khu vườn nhà bà rất (...) với nhiều cây ăn quả (...).\"",
       "options": {
-        "A": "rộng rải / xum xuê",
-        "B": "rộng rãi / xum xuê",
-        "C": "rộng rãi / sum suê",
-        "D": "rộng rải / sum suê"
+        "A": "rộng rải / sum vầy",
+        "B": "rộng rãi / sum vầy",
+        "C": "rộng rãi / xum vầy",
+        "D": "rộng rải / xum vầy"
       },
       "answer": "B",
-      "explanation": "Cặp từ viết đúng là 'rộng rãi' và 'xum xuê'."
+      "explanation": "Cặp từ viết đúng là 'rộng rãi' và 'sum vầy'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6521,7 +6521,7 @@
       "options": {
         "A": "chăm sóc",
         "B": "khu vườn",
-        "C": "xum xuê",
+        "C": "xanh tươi",
         "D": "tươi tốt"
       },
       "answer": "B",

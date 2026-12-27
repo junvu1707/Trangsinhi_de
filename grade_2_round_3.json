@@ -31065,13 +31065,13 @@
       "questionId": "k2_c3_tn_1363",
       "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả âm đầu s/x?",
       "options": {
-        "A": "xum họp, sum xuê, xan sẻ, sâu sắc",
-        "B": "sum họp, xum xuê, san sẻ, sâu sắc",
-        "C": "xum họp, xum xuê, san sẻ, sâu xắc",
-        "D": "sum họp, sum xuê, san xẻ, xâu sắc"
+        "A": "xum họp, xum họp, xan sẻ, sâu sắc",
+        "B": "sum họp, sum họp, san sẻ, sâu sắc",
+        "C": "xum họp, sum họp, san sẻ, sâu xắc",
+        "D": "sum họp, xum họp, san xẻ, xâu sắc"
       },
       "answer": "B",
-      "explanation": "Cách viết đúng chính tả là: “sum họp” (s), “xum xuê” (x), “san sẻ” (s), “sâu sắc” (s)."
+      "explanation": "Cách viết đúng chính tả là: “sum họp” (s), “sum họp” (x), “san sẻ” (s), “sâu sắc” (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34857,13 +34857,13 @@
       "questionId": "k2_c3_tn_1245",
       "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
       "options": {
-        "A": "sum họp, xum xuê, san sẻ, sâu sắc",
-        "B": "xum họp, sum xuê, xan sẻ, sâu sắc",
-        "C": "sum họp, sum xuê, san xẻ, xâu sắc",
-        "D": "xum họp, xum xuê, san sẻ, sâu xắc"
+        "A": "sum họp, chia sẻ, san sẻ, sâu sắc",
+        "B": "xum họp, chia xẻ, xan sẻ, sâu sắc",
+        "C": "sum họp, chia xẻ, san xẻ, xâu sắc",
+        "D": "xum họp, chia sẻ, san sẻ, sâu xắc"
       },
       "answer": "A",
-      "explanation": "Cách viết đúng chính tả là: “sum họp” (s), “xum xuê” (x), “san sẻ” (s), “sâu sắc” (s)."
+      "explanation": "Cách viết đúng chính tả là: “sum họp” (s), “chia sẻ” (x), “san sẻ” (s), “sâu sắc” (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

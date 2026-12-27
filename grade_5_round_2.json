@@ -6852,7 +6852,7 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k5_c2_tn_0372",
-      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Sau cơn mưa rào, khu vườn bỗng trở nên tươi mát lạ thường. Những chùm nhãn xum xuê trĩu quả đung đưa nhẹ nhàng trong làn gió sớm.\"",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Sau cơn mưa rào, khu vườn bỗng trở nên tươi mát lạ thường. Những chùm nhãn thăm quan trĩu quả đung đưa nhẹ nhàng trong làn gió sớm.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -6860,7 +6860,7 @@
         "D": "4 từ"
       },
       "answer": "A",
-      "explanation": "Có 1 từ viết sai chính tả: 'xum xuê' (đúng: sum suê)."
+      "explanation": "Có 1 từ viết sai chính tả: 'thăm quan' (đúng: tham quan)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -13244,13 +13244,13 @@
       "questionId": "k5_c2_tn_0704",
       "question": "Chọn dòng viết đúng chính tả cả ba từ.",
       "options": {
-        "A": "Sơ suất – xuất sắc – sum suê",
-        "B": "Sơ xuất – xuất sắc – sum suê",
-        "C": "Sơ suất – suất sắc – sum suê",
-        "D": "Sơ suất – xuất sắc – xum xuê"
+        "A": "Sơ suất – xuất sắc – vô hình trung",
+        "B": "Sơ xuất – xuất sắc – vô hình trung",
+        "C": "Sơ suất – suất sắc – vô hình trung",
+        "D": "Sơ suất – xuất sắc – vô hình chung"
       },
       "answer": "A",
-      "explanation": "“Sơ suất”, “xuất sắc”, “sum suê” đều viết đúng chính tả."
+      "explanation": "“Sơ suất”, “xuất sắc”, “vô hình trung” đều viết đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

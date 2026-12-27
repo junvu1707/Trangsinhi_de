@@ -4,13 +4,13 @@
   "level": "CAP_3_VONG_HUONG",
   "startSeq": 1,
   "seqMode": "CONTINUOUS",
-  "totalQuestions": 1970,
+  "totalQuestions": 1981,
   "typeDistribution": {
-    "TN": 657,
+    "TN": 664,
+    "DT": 661,
     "SX": 192,
     "NOI": 260,
-    "DT": 658,
-    "CHON": 203
+    "CHON": 204
   },
   "knowledgeSource": "kien thuc gioi han.md + Nội dung nhập trực tiếp",
   "knowledgeReport": {
@@ -35030,6 +35030,181 @@
         ]
       },
       "explanation": "G1 dùng dấu ngoặc đơn giải thích tên gọi; G2 dùng dấu ngoặc kép đánh dấu hình ảnh ví von đặc biệt; G3 dùng dấu hai chấm liệt kê sự vật."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0659",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
+      "options": {
+        "A": "đọc giả",
+        "B": "độc giả",
+        "C": "đọc giã",
+        "D": "độc giã"
+      },
+      "answer": "B",
+      "explanation": "Từ đúng là 'độc giả' (người đọc sách, báo); 'đọc giả' là sai chính tả."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0660",
+      "question": "Chọn từ viết ĐÚNG chính tả để điền vào chỗ trống: 'Bác sĩ (...) bệnh rất cẩn thận cho bệnh nhân.'",
+      "options": {
+        "A": "chuẩn đoán",
+        "B": "chẩn đoán",
+        "C": "chẩn đóan",
+        "D": "chuẩn đóan"
+      },
+      "answer": "B",
+      "explanation": "Từ đúng là 'chẩn đoán' (khám và kết luận bệnh), không phải 'chuẩn đoán'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0661",
+      "question": "Từ nào dưới đây viết SAI chính tả?",
+      "options": {
+        "A": "dư dả",
+        "B": "chưng hửng",
+        "C": "sơ xuất",
+        "D": "bắt chước"
+      },
+      "answer": "C",
+      "explanation": "Từ đúng phải là 'sơ suất' (thiếu sót do bất cẩn), không phải 'sơ xuất'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0662",
+      "question": "Chọn cặp từ viết ĐÚNG chính tả:",
+      "options": {
+        "A": "thăm quan – rập khuôn",
+        "B": "tham quan – dập khuôn",
+        "C": "tham quan – rập khuôn",
+        "D": "thăm quan – dập khuôn"
+      },
+      "answer": "C",
+      "explanation": "Cách viết đúng là 'tham quan' và 'rập khuôn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0663",
+      "question": "Câu văn nào dưới đây có từ viết SAI chính tả?",
+      "options": {
+        "A": "Các bạn nhỏ hào hứng tham quan bảo tàng.",
+        "B": "Con đường lên bản quanh co, khúc khủy.",
+        "C": "Mẹ luôn dạy em phải biết dành dụm.",
+        "D": "Nhà văn chắp bút viết nên nhiều tác phẩm hay."
+      },
+      "answer": "B",
+      "explanation": "Từ đúng là 'khúc khuỷu' (vần uyu), không phải 'khúc khủy'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0664",
+      "question": "Từ nào dưới đây dùng ĐÚNG cả về chính tả lẫn nghĩa khi nói về thái độ thờ ơ, đứng ngoài cuộc?",
+      "options": {
+        "A": "bàng quang",
+        "B": "bàng quan",
+        "C": "bàn quan",
+        "D": "bàn quang"
+      },
+      "answer": "B",
+      "explanation": "'Bàng quan' là đứng ngoài cuộc, thờ ơ; còn 'bàng quang' là cơ quan chứa nước tiểu trong cơ thể."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k4_c3_tn_0665",
+      "question": "Từ nào viết SAI chính tả trong các từ sau: 'trân trọng, truyền thống, trao dồi, trung thành'?",
+      "options": {
+        "A": "trân trọng",
+        "B": "truyền thống",
+        "C": "trao dồi",
+        "D": "trung thành"
+      },
+      "answer": "C",
+      "explanation": "Từ viết đúng là 'trau dồi' (rèn luyện, bồi đắp thêm), không phải 'trao dồi'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k4_c3_dt_0659",
+      "question": "Điền 'gi' hoặc 'd' vào chỗ trống: 'Bà nội (...)ành dụm từng đồng để mua sách cho cháu.'",
+      "answer": "d",
+      "explanation": "Viết đúng là 'dành dụm' (âm đầu d), phân biệt với 'giành giật' (âm đầu gi)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k4_c3_dt_0660",
+      "question": "Điền 's' hoặc 'x' vào chỗ trống: 'Hai đội bóng đã có trận đấu cọ (...)át rất bổ ích.'",
+      "answer": "x",
+      "explanation": "Viết đúng là 'cọ xát' (âm đầu x), không phải 'cọ sát'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k4_c3_dt_0661",
+      "question": "Điền 'ch' hoặc 'tr' vào chỗ trống: 'Nhờ chăm chỉ (...)au dồi kiến thức, bạn Lan học ngày càng tiến bộ.'",
+      "answer": "tr",
+      "explanation": "Viết đúng là 'trau dồi' (âm đầu tr)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_4",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k4_c3_chon_0204",
+      "question": "Phân loại các từ ngữ sau vào hai nhóm Viết đúng chính tả và Viết sai chính tả:",
+      "explanation": "Các từ viết đúng là 'xuất sắc', 'dũng cảm', 'giành giật'. Các từ sai: 'sát nhập' (sáp nhập), 'nhỡ nhàn' (nhỡ nhàng), 'vô hình chung' (vô hình trung).",
+      "words": [
+        "xuất sắc",
+        "sát nhập",
+        "dũng cảm",
+        "nhỡ nhàn",
+        "giành giật",
+        "vô hình chung"
+      ],
+      "groups": {
+        "G1": "Từ viết ĐÚNG chính tả",
+        "G2": "Từ viết SAI chính tả"
+      },
+      "answer": {
+        "G1": [
+          "xuất sắc",
+          "dũng cảm",
+          "giành giật"
+        ],
+        "G2": [
+          "sát nhập",
+          "nhỡ nhàn",
+          "vô hình chung"
+        ]
+      }
     }
   ]
 }

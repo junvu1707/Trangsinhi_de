@@ -220,7 +220,7 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_0013",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Con đường dẫn vào khu du lịch sinh thái uốn lượn ngoằn nghèo qua những vườn cây ăn quả sum suê. Dù phải đi bộ khá xa nhưng không ai cảm thấy mệt mỏi hay băng khoăng về chuyến thăm quan này.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Con đường dẫn vào khu du lịch sinh thái uốn lượn ngoằn nghèo qua những vườn cây ăn quả trao dồi. Dù phải đi bộ khá xa nhưng không ai cảm thấy mệt mỏi hay băng khoăng về chuyến thăm quan này.\"",
       "options": {
         "A": "2 từ",
         "B": "3 từ",
@@ -228,7 +228,7 @@
         "D": "5 từ"
       },
       "answer": "C",
-      "explanation": "Có 4 từ viết sai chính tả: \"ngoằn nghèo\" (đúng: ngoằn ngoèo), \"sum suê\" (đúng: xum xuê), \"băng khoăng\" (đúng: băn khoăn), \"thăm quan\" (đúng: tham quan)."
+      "explanation": "Có 4 từ viết sai chính tả: \"ngoằn nghèo\" (đúng: ngoằn ngoèo), \"trao dồi\" (đúng: trau dồi), \"băng khoăng\" (đúng: băn khoăn), \"thăm quan\" (đúng: tham quan)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5806,13 +5806,13 @@
       "questionId": "k4_c1_tn_0105",
       "question": "Dòng nào dưới đây gồm toàn các từ viết đúng chính tả?",
       "options": {
-        "A": "độc giả, sáp nhập, xum xuê",
-        "B": "đọc giả, sát nhập, sum suê",
-        "C": "độc giả, sát nhập, xum xuê",
-        "D": "đọc giả, sáp nhập, sum suê"
+        "A": "độc giả, sáp nhập, giành giật",
+        "B": "đọc giả, sát nhập, dành giật",
+        "C": "độc giả, sát nhập, giành giật",
+        "D": "đọc giả, sáp nhập, dành giật"
       },
       "answer": "A",
-      "explanation": "Các từ viết đúng chuẩn chính tả là: độc giả, sáp nhập, xum xuê."
+      "explanation": "Các từ viết đúng chuẩn chính tả là: độc giả, sáp nhập, giành giật."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -6127,12 +6127,12 @@
       "question": "Câu văn nào dưới đây viết đúng chính tả hoàn toàn?",
       "options": {
         "A": "Các bạn học sinh hào hứng đi thăm quan bảo tàng lịch sử.",
-        "B": "Cây cối trong vườn nhà ông ngoại mọc sum suê, xanh tốt.",
+        "B": "Cây cối trong vườn nhà ông ngoại mọc giành dụm, xanh tốt.",
         "C": "Em đã kiểm tra kĩ lưỡng bài làm để tránh sơ suất đáng tiếc.",
         "D": "Cả lớp nổ lực tập luyện để đạt thành tích suất sắc."
       },
       "answer": "C",
-      "explanation": "Câu C viết đúng hoàn toàn; các câu khác sai ở: tham quan (không phải thăm quan), xum xuê (không phải sum suê), nỗ lực và xuất sắc."
+      "explanation": "Câu C viết đúng hoàn toàn; các câu khác sai ở: tham quan (không phải thăm quan), dành dụm (không phải giành dụm), nỗ lực và xuất sắc."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -12744,7 +12744,7 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k4_c1_tn_0489",
-      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Mùa xuân đến, cây bưởi trước sân nhà bà em đơm hoa kết trái xum xuê. Gió nhẹ thổi qua làm những cánh hoa trắng muốt rơi chậm dãi xuống mặt đất, tạo nên khung cảnh thật lảng mạn.\"",
+      "question": "Đoạn văn sau có bao nhiêu từ viết sai chính tả?\n\"Mùa xuân đến, cây bưởi trước sân nhà bà em đơm hoa kết trái chắp bút. Gió nhẹ thổi qua làm những cánh hoa trắng muốt rơi chậm dãi xuống mặt đất, tạo nên khung cảnh thật lảng mạn.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -12924,7 +12924,7 @@
       "options": {
         "A": "sơ suất, xuất sắc, bổ sung",
         "B": "chẩn đoán, giả thuyết, sáp nhập",
-        "C": "xán lạn, súc tích, xum xuê",
+        "C": "xán lạn, súc tích, độc giả",
         "D": "giấu giếm, dằng co, chín muồi"
       },
       "answer": "D",

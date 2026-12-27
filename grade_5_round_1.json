@@ -43,7 +43,7 @@
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
       "questionId": "k5_c1_tn_0002",
-      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Thư viện trường em lúc nào cũng đông đọc giả ghé thăm. Dưới tán phượng xum xuê, các bạn học sinh đang trao đổi rất súc tích về cuốn sách mới. Thầy cô luôn chỉnh chu sắp xếp lại từng kệ sách để buổi sinh hoạt thêm phần sáng lạng.\"",
+      "question": "Trong đoạn văn dưới đây có bao nhiêu từ viết sai chính tả?\n\"Thư viện trường em lúc nào cũng đông đọc giả ghé thăm. Dưới tán phượng xum họp, các bạn học sinh đang trao đổi rất súc tích về cuốn sách mới. Thầy cô luôn chỉnh chu sắp xếp lại từng kệ sách để buổi sinh hoạt thêm phần sáng lạng.\"",
       "options": {
         "A": "1 từ",
         "B": "2 từ",
@@ -51,7 +51,7 @@
         "D": "4 từ"
       },
       "answer": "D",
-      "explanation": "Có 4 từ viết sai chính tả: 'đọc giả' (đúng: độc giả), 'xum xuê' (đúng: sum suê), 'chỉnh chu' (đúng: chỉn chu), 'sáng lạng' (đúng: xán lạn)."
+      "explanation": "Có 4 từ viết sai chính tả: 'đọc giả' (đúng: độc giả), 'xum họp' (đúng: sum họp), 'chỉnh chu' (đúng: chỉn chu), 'sáng lạng' (đúng: xán lạn)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34408,13 +34408,13 @@
       "questionId": "k5_c1_tn_1916",
       "question": "Dòng nào gồm các từ được viết đúng chính tả?",
       "options": {
-        "A": "Sơ suất – xuất sắc – xum xuê",
-        "B": "Sơ xuất – suất sắc – sum suê",
-        "C": "Sơ suất – xuất sắc – sum suê",
-        "D": "Sơ xuất – xuất sắc – xum xuê"
+        "A": "Sơ suất – xuất sắc – bàng quang",
+        "B": "Sơ xuất – suất sắc – bàng quan",
+        "C": "Sơ suất – xuất sắc – bàng quan",
+        "D": "Sơ xuất – xuất sắc – bàng quang"
       },
       "answer": "C",
-      "explanation": "Các cách viết đúng chuẩn chính tả là: “sơ suất”, “xuất sắc”, “sum suê”."
+      "explanation": "Các cách viết đúng chuẩn chính tả là: “sơ suất”, “xuất sắc”, “bàng quan”."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
