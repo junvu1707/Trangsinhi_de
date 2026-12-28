@@ -4266,7 +4266,7 @@
     {
       "question": "Bộ phận in đậm trong câu 'Để phòng chống dịch bệnh, **chúng em thường xuyên rửa tay sạch sẽ**.' là gì?",
       "options": {
-        "A": "Trạng ngữ chỉ mục đích",
+        "A": "Bộ phận phụ (chỉ thời gian/nơi chốn/...) chỉ mục đích",
         "B": "Bộ phận chủ ngữ và vị ngữ của câu",
         "C": "Bộ phận vị ngữ",
         "D": "Từ ngữ chỉ đặc điểm"
@@ -4510,7 +4510,7 @@
         "D": "Mùa, xuân trăm hoa đua nở khoe sắc rực rỡ."
       },
       "answer": "A",
-      "explanation": "Dấu phẩy đặt sau trạng ngữ chỉ thời gian 'Mùa xuân' và giữa hai vế hoạt động/đặc điểm 'đua nở', 'khoe sắc'.",
+      "explanation": "Dấu phẩy đặt sau bộ phận chỉ thời gian 'Mùa xuân' và giữa hai vế hoạt động/đặc điểm 'đua nở', 'khoe sắc'.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
@@ -10095,7 +10095,7 @@
         "D": "Dấu ngoặc kép (\"\")"
       },
       "answer": "C",
-      "explanation": "Dấu phẩy dùng để ngăn cách các từ cùng chức vụ hoặc ngăn cách trạng ngữ với nòng cốt câu.",
+      "explanation": "Dấu phẩy dùng để ngăn cách các từ cùng chức vụ hoặc ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với nòng cốt câu.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
@@ -10138,7 +10138,7 @@
     },
     {
       "type": "TN",
-      "question": "Câu nào dưới đây đặt đúng dấu phẩy ngăn cách trạng ngữ chỉ thời gian với chủ ngữ?",
+      "question": "Câu nào dưới đây đặt đúng dấu phẩy ngăn cách bộ phận chỉ thời gian với chủ ngữ?",
       "options": {
         "A": "Vào mùa, xuân cây cối đâm chồi nảy lộc.",
         "B": "Vào, mùa xuân cây cối đâm chồi nảy lộc.",
@@ -10146,7 +10146,7 @@
         "D": "Vào mùa xuân cây cối, đâm chồi nảy lộc."
       },
       "answer": "C",
-      "explanation": "Dấu phẩy đặt sau trạng ngữ chỉ thời gian 'Vào mùa xuân'.",
+      "explanation": "Dấu phẩy đặt sau bộ phận chỉ thời gian 'Vào mùa xuân'.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
@@ -10155,7 +10155,7 @@
     },
     {
       "type": "TN",
-      "question": "Câu nào dưới đây đặt đúng dấu phẩy ngăn cách trạng ngữ chỉ nơi chốn với chủ ngữ?",
+      "question": "Câu nào dưới đây đặt đúng dấu phẩy ngăn cách bộ phận chỉ nơi chốn với chủ ngữ?",
       "options": {
         "A": "Trên cành cây, bầy chim hót líu lo.",
         "B": "Trên, cành cây bầy chim hót líu lo.",
@@ -10163,7 +10163,7 @@
         "D": "Trên cành, cây bầy chim hót líu lo."
       },
       "answer": "A",
-      "explanation": "Dấu phẩy đặt sau trạng ngữ nơi chốn 'Trên cành cây'.",
+      "explanation": "Dấu phẩy đặt sau bộ phận phụ (chỉ thời gian/nơi chốn/...) nơi chốn 'Trên cành cây'.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
@@ -10227,7 +10227,7 @@
       "options": {
         "A": "Dùng để kết thúc câu kể",
         "B": "Báo hiệu phần lời nói trực tiếp của mẹ",
-        "C": "Dùng để ngăn cách trạng ngữ",
+        "C": "Dùng để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...)",
         "D": "Dùng để giải thích lí do"
       },
       "answer": "B",
@@ -24733,39 +24733,28 @@
       "questionNumber": 1385
     },
     {
-      "type": "NOI",
-      "question": "Hãy nối các bộ phận câu ở Cột A với chức năng ở Cột B:",
-      "columnA": {
-        "1": "Chủ ngữ",
-        "2": "Vị ngữ",
-        "3": "Trạng ngữ"
-      },
-      "columnB": {
-        "A": "Nêu sự vật được nói đến trong câu (Ai, cái gì, con gì)",
-        "B": "Nêu hoạt động, đặc điểm, trạng thái của sự vật",
-        "C": "Bổ sung thông tin về thời gian, địa điểm, nguyên nhân"
-      },
-      "leftItems": [
-        "Chủ ngữ",
-        "Vị ngữ",
-        "Trạng ngữ"
-      ],
-      "rightItems": [
-        "Nêu sự vật được nói đến trong câu (Ai, cái gì, con gì)",
-        "Nêu hoạt động, đặc điểm, trạng thái của sự vật",
-        "Bổ sung thông tin về thời gian, địa điểm, nguyên nhân"
-      ],
-      "answer": {
-        "1": "A",
-        "2": "B",
-        "3": "C"
-      },
-      "explanation": "Nối đúng các cặp nội dung tương ứng.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
+      "type": "NOI",
       "questionId": "k3_c2_noi_099",
-      "questionNumber": 1386
+      "question": "Hãy nối kiểu câu ở Cột A với mục đích sử dụng ở Cột B:",
+      "columnA": {
+        "1": "Câu kể",
+        "2": "Câu hỏi",
+        "3": "Câu cảm"
+      },
+      "columnB": {
+        "A": "Dùng để bộc lộ cảm xúc vui, buồn, ngạc nhiên",
+        "B": "Dùng để kể, tả hoặc giới thiệu sự vật, sự việc",
+        "C": "Dùng để hỏi điều chưa biết"
+      },
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "explanation": "1-B (Câu kể), 2-C (Câu hỏi), 3-A (Câu cảm)."
     },
     {
       "type": "NOI",

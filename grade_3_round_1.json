@@ -671,7 +671,7 @@
         "D": "Buổi sáng, em tưới cây trong vườn."
       },
       "answer": "D",
-      "explanation": "Dấu phẩy ngăn cách trạng ngữ “Buổi sáng” với phần còn lại của câu.",
+      "explanation": "Dấu phẩy ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) “Buổi sáng” với phần còn lại của câu.",
       "questionNumber": 41
     },
     {
@@ -3438,10 +3438,10 @@
         "A": "Thể hiện cảm xúc của người nói",
         "B": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "C": "Kết thúc câu kể",
-        "D": "Ngăn cách trạng ngữ với phần còn lại của câu"
+        "D": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu"
       },
       "answer": "D",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 690
     },
     {
@@ -3472,10 +3472,10 @@
         "A": "Kết thúc câu kể",
         "B": "Thể hiện cảm xúc của người nói",
         "C": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
-        "D": "Ngăn cách trạng ngữ với phần còn lại của câu"
+        "D": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu"
       },
       "answer": "D",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 692
     },
     {
@@ -3503,13 +3503,13 @@
       "questionId": "k3_c1_tn_694",
       "question": "Trong câu “Dọc theo con đường làng, những bông hoa cúc vàng nở rộ.”, dấu phẩy có tác dụng gì?",
       "options": {
-        "A": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "A": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "B": "Kết thúc câu kể",
         "C": "Thể hiện cảm xúc của người nói",
         "D": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê"
       },
       "answer": "A",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 694
     },
     {
@@ -3538,12 +3538,12 @@
       "question": "Trong câu “Vào giờ chào cờ, toàn trường nghiêm trang hướng về lá Quốc kỳ.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Thể hiện cảm xúc của người nói",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Kết thúc câu kể",
         "D": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 696
     },
     {
@@ -3573,11 +3573,11 @@
       "options": {
         "A": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "B": "Kết thúc câu kể",
-        "C": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "C": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "D": "Thể hiện cảm xúc của người nói"
       },
       "answer": "C",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 698
     },
     {
@@ -3591,10 +3591,10 @@
         "A": "Kết thúc câu kể",
         "B": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "C": "Thể hiện cảm xúc của người nói",
-        "D": "Ngăn cách trạng ngữ với phần còn lại của câu"
+        "D": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu"
       },
       "answer": "D",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 699
     },
     {
@@ -3623,12 +3623,12 @@
       "question": "Trong câu “Vào buổi sáng sớm, tiếng gà trống gáy vang cả xóm làng.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Kết thúc câu kể",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Thể hiện cảm xúc của người nói",
         "D": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 701
     },
     {
@@ -3656,13 +3656,13 @@
       "questionId": "k3_c1_tn_703",
       "question": "Trong câu “Trên cành cây cao, đàn chim sâu ríu rít chuyền cành.”, dấu phẩy có tác dụng gì?",
       "options": {
-        "A": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "A": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "B": "Kết thúc câu kể",
         "C": "Thể hiện cảm xúc của người nói",
         "D": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê"
       },
       "answer": "A",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 703
     },
     {
@@ -3691,12 +3691,12 @@
       "question": "Trong câu “Dưới ánh trăng rằm, các em nhỏ vui tươi rước đèn phá cỗ.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Kết thúc câu kể",
         "D": "Thể hiện cảm xúc của người nói"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 705
     },
     {
@@ -3708,12 +3708,12 @@
       "question": "Trong câu “Trên cánh đồng làng, các bác nông dân đang chăm chỉ gặt lúa.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Kết thúc câu kể",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "D": "Thể hiện cảm xúc của người nói"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 707
     },
     {
@@ -3744,10 +3744,10 @@
         "A": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "B": "Kết thúc câu kể",
         "C": "Thể hiện cảm xúc của người nói",
-        "D": "Ngăn cách trạng ngữ với phần còn lại của câu"
+        "D": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu"
       },
       "answer": "D",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 709
     },
     {
@@ -3775,13 +3775,13 @@
       "questionId": "k3_c1_tn_711",
       "question": "Trong câu “Trong lớp học, cô giáo ân cần giảng bài cho chúng em.”, dấu phẩy có tác dụng gì?",
       "options": {
-        "A": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "A": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "B": "Thể hiện cảm xúc của người nói",
         "C": "Kết thúc câu kể",
         "D": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê"
       },
       "answer": "A",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 711
     },
     {
@@ -3812,10 +3812,10 @@
         "A": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "B": "Thể hiện cảm xúc của người nói",
         "C": "Kết thúc câu kể",
-        "D": "Ngăn cách trạng ngữ với phần còn lại của câu"
+        "D": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu"
       },
       "answer": "D",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 713
     },
     {
@@ -3827,12 +3827,12 @@
       "question": "Trong câu “Mỗi khi mùa hè đến, hoa phượng vĩ lại nở đỏ rực sân trường.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Thể hiện cảm xúc của người nói",
         "D": "Kết thúc câu kể"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 714
     },
     {
@@ -3844,12 +3844,12 @@
       "question": "Trong câu “Bên bờ sông quê, hàng tre xanh rì rào trong gió sớm.”, dấu phẩy có tác dụng gì?",
       "options": {
         "A": "Kết thúc câu kể",
-        "B": "Ngăn cách trạng ngữ với phần còn lại của câu",
+        "B": "Ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với phần còn lại của câu",
         "C": "Ngăn cách các từ ngữ cùng chức vụ trong phép liệt kê",
         "D": "Thể hiện cảm xúc của người nói"
       },
       "answer": "B",
-      "explanation": "Dấu phẩy đứng sau cụm từ trạng ngữ chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách trạng ngữ với chủ ngữ và vị ngữ.",
+      "explanation": "Dấu phẩy đứng sau cụm từ bộ phận chỉ thời gian hoặc nơi chốn ở đầu câu để ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) với chủ ngữ và vị ngữ.",
       "questionNumber": 715
     },
     {
@@ -14932,7 +14932,7 @@
         "A": "Ai thế nào?",
         "B": "Ai làm gì?",
         "C": "Ai là gì?",
-        "D": "Câu có trạng ngữ đầu câu"
+        "D": "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       },
       "answer": {
         "1": "C",
@@ -14951,7 +14951,7 @@
         "Ai thế nào?",
         "Ai làm gì?",
         "Ai là gì?",
-        "Câu có trạng ngữ đầu câu"
+        "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       ],
       "questionNumber": 1403
     },
@@ -15012,7 +15012,7 @@
         "A": "Dấu hỏi (?)",
         "B": "Dấu phẩy trong phép liệt kê",
         "C": "Dấu chấm (.)",
-        "D": "Dấu phẩy sau trạng ngữ"
+        "D": "Dấu phẩy sau bộ phận phụ (chỉ thời gian/nơi chốn/...)"
       },
       "answer": {
         "1": "C",
@@ -15031,7 +15031,7 @@
         "Dấu hỏi (?)",
         "Dấu phẩy trong phép liệt kê",
         "Dấu chấm (.)",
-        "Dấu phẩy sau trạng ngữ"
+        "Dấu phẩy sau bộ phận phụ (chỉ thời gian/nơi chốn/...)"
       ],
       "questionNumber": 1405
     },
@@ -15092,7 +15092,7 @@
         "A": "Ai thế nào?",
         "B": "Ai làm gì?",
         "C": "Ai là gì?",
-        "D": "Câu có trạng ngữ đầu câu"
+        "D": "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       },
       "answer": {
         "1": "C",
@@ -15111,7 +15111,7 @@
         "Ai thế nào?",
         "Ai làm gì?",
         "Ai là gì?",
-        "Câu có trạng ngữ đầu câu"
+        "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       ],
       "questionNumber": 1407
     },
@@ -15172,7 +15172,7 @@
         "A": "Ai thế nào?",
         "B": "Ai làm gì?",
         "C": "Ai là gì?",
-        "D": "Câu có trạng ngữ đầu câu"
+        "D": "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       },
       "answer": {
         "1": "C",
@@ -15191,7 +15191,7 @@
         "Ai thế nào?",
         "Ai làm gì?",
         "Ai là gì?",
-        "Câu có trạng ngữ đầu câu"
+        "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       ],
       "questionNumber": 1409
     },
@@ -15252,7 +15252,7 @@
         "A": "Dấu chấm (.)",
         "B": "Dấu hỏi (?)",
         "C": "Dấu phẩy trong phép liệt kê",
-        "D": "Dấu phẩy sau trạng ngữ"
+        "D": "Dấu phẩy sau bộ phận phụ (chỉ thời gian/nơi chốn/...)"
       },
       "answer": {
         "1": "A",
@@ -15271,7 +15271,7 @@
         "Dấu chấm (.)",
         "Dấu hỏi (?)",
         "Dấu phẩy trong phép liệt kê",
-        "Dấu phẩy sau trạng ngữ"
+        "Dấu phẩy sau bộ phận phụ (chỉ thời gian/nơi chốn/...)"
       ],
       "questionNumber": 1411
     },
@@ -15332,7 +15332,7 @@
         "A": "Ai thế nào?",
         "B": "Ai làm gì?",
         "C": "Ai là gì?",
-        "D": "Câu có trạng ngữ đầu câu"
+        "D": "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       },
       "answer": {
         "1": "C",
@@ -15351,7 +15351,7 @@
         "Ai thế nào?",
         "Ai làm gì?",
         "Ai là gì?",
-        "Câu có trạng ngữ đầu câu"
+        "Câu có bộ phận phụ (chỉ thời gian/nơi chốn/...) đầu câu"
       ],
       "questionNumber": 1413
     },
@@ -18191,39 +18191,28 @@
       "questionNumber": 1493
     },
     {
-      "type": "NOI",
-      "question": "Hãy nối các bộ phận câu ở Cột A với chức năng ở Cột B:",
-      "columnA": {
-        "1": "Chủ ngữ",
-        "2": "Vị ngữ",
-        "3": "Trạng ngữ"
-      },
-      "columnB": {
-        "A": "Nêu sự vật được nói đến trong câu (Ai, cái gì, con gì)",
-        "B": "Nêu hoạt động, đặc điểm, trạng thái của sự vật",
-        "C": "Bổ sung thông tin về thời gian, địa điểm, nguyên nhân"
-      },
-      "leftItems": [
-        "Chủ ngữ",
-        "Vị ngữ",
-        "Trạng ngữ"
-      ],
-      "rightItems": [
-        "Nêu sự vật được nói đến trong câu (Ai, cái gì, con gì)",
-        "Nêu hoạt động, đặc điểm, trạng thái của sự vật",
-        "Bổ sung thông tin về thời gian, địa điểm, nguyên nhân"
-      ],
-      "answer": {
-        "1": "A",
-        "2": "B",
-        "3": "C"
-      },
-      "explanation": "Nối đúng các cặp nội dung tương ứng.",
       "contest": "Trạng Nguyên Tiếng Việt",
       "grade": "KHOI_3",
       "level": "CAP_2_VONG_TRUONG",
+      "type": "NOI",
       "questionId": "k3_c1_noi_094",
-      "questionNumber": 1494
+      "question": "Hãy nối kiểu câu ở Cột A với mục đích sử dụng ở Cột B:",
+      "columnA": {
+        "1": "Câu kể",
+        "2": "Câu hỏi",
+        "3": "Câu cảm"
+      },
+      "columnB": {
+        "A": "Dùng để bộc lộ cảm xúc vui, buồn, ngạc nhiên",
+        "B": "Dùng để kể, tả hoặc giới thiệu sự vật, sự việc",
+        "C": "Dùng để hỏi điều chưa biết"
+      },
+      "answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A"
+      },
+      "explanation": "1-B (Câu kể), 2-C (Câu hỏi), 3-A (Câu cảm)."
     },
     {
       "type": "NOI",

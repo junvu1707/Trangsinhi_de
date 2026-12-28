@@ -431,15 +431,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0016",
-      "question": "câu văn “Chị gió nhẹ nhàng vuốt tóc hàng cây.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Sáng thứ Hai hằng tuần, tại sân trường, toàn trường dự lễ chào cờ trang nghiêm.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ hoạt động",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Nhân hóa"
+        "A": "Sáng thứ Hai hằng tuần",
+        "B": "tại sân trường",
+        "C": "toàn trường dự lễ chào cờ trang nghiêm",
+        "D": "tại sân trường, toàn trường dự lễ chào cờ trang nghiêm"
       },
-      "answer": "D",
-      "explanation": "Gió được gọi là chị và có hành động như con người."
+      "answer": "A",
+      "explanation": "Bộ phận 'Sáng thứ Hai hằng tuần' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -559,15 +559,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0019",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Cánh đồng lúa rộng ______.”.",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
       "options": {
-        "A": "mên mong",
-        "B": "mênh môngg",
-        "C": "mênh mông",
-        "D": "mênh mong"
+        "A": "mênh mông, ngôi sao, bình minh, dòng sông",
+        "B": "mênh mông, ngôi xao, bình minh, dòng sông",
+        "C": "mênh mông, ngôi sao, bình minh, dòng xông",
+        "D": "mênh mong, ngôi sao, bình minh, dòng sông"
       },
-      "answer": "C",
-      "explanation": "“mênh mông” là cách viết đúng trong ngữ cảnh câu đã cho."
+      "answer": "A",
+      "explanation": "Tất cả các từ ở dòng A đều viết đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -575,15 +575,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0020",
-      "question": "câu văn “Dòng sông ôm lấy cánh đồng.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Vào đêm rằm Trung thu, trước hiên nhà, mâm cỗ trông trăng bày biện thật đẹp mắt.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Nhân hóa",
-        "B": "Từ chỉ sự vật",
-        "C": "Từ chỉ hoạt động",
-        "D": "Từ chỉ đặc điểm"
+        "A": "Vào đêm rằm Trung thu",
+        "B": "trước hiên nhà",
+        "C": "mâm cỗ trông trăng bày biện thật đẹp mắt",
+        "D": "Vào đêm rằm Trung thu, mâm cỗ trông trăng bày biện thật đẹp mắt"
       },
-      "answer": "A",
-      "explanation": "Dòng sông được miêu tả có hành động ôm như con người."
+      "answer": "B",
+      "explanation": "Bộ phận 'trước hiên nhà' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -591,15 +591,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0021",
-      "question": "câu văn “Mặt trời thức dậy sau rặng tre.” sử dụng cách diễn đạt nào?",
+      "question": "Câu văn “Sau cơn mưa rào, trên bầu trời phía đông, cầu vồng bảy sắc rực rỡ hiện ra.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Nhân hóa",
-        "B": "Từ chỉ sự vật",
-        "C": "Từ chỉ hoạt động",
-        "D": "Từ chỉ đặc điểm"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "A",
-      "explanation": "Mặt trời được miêu tả như con người biết thức dậy."
+      "answer": "C",
+      "explanation": "Câu văn miêu tả đặc điểm của sự vật/con người nên là câu nêu đặc điểm."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -980,15 +980,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0033",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Đêm nay, trên trời có một ______ sáng.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "ngôi xao",
-        "B": "ngôi xaoo",
-        "C": "ngôi sao",
-        "D": "trăm chỉ"
+        "A": "truyền thống",
+        "B": "chuyền thống",
+        "C": "truyền thóng",
+        "D": "chuyền thóng"
       },
-      "answer": "C",
-      "explanation": "“Ngôi sao” viết với s."
+      "answer": "A",
+      "explanation": "Viết đúng là 'truyền thống' (tr)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1055,15 +1055,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0037",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Bé tặng cô giáo một ______.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "bông hoa",
-        "B": "bông wa",
-        "C": "bông hoà",
-        "D": "trăm chỉ"
+        "A": "giữ gìn",
+        "B": "dữ gìn",
+        "C": "giử gìn",
+        "D": "dử gìn"
       },
       "answer": "A",
-      "explanation": "“Bông hoa” viết đúng chính tả."
+      "explanation": "Viết đúng là 'giữ gìn' (gi và thanh ngã ở 'giữ')."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1087,15 +1087,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0039",
-      "question": "câu văn “Cánh diều bay cao như cánh chim.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Mỗi buổi tối, bên bàn học, bé Minh chăm chỉ ôn lại bài cũ.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Từ chỉ đặc điểm",
-        "B": "So sánh",
-        "C": "Từ chỉ sự vật",
-        "D": "Từ chỉ hoạt động"
+        "A": "Mỗi buổi tối",
+        "B": "bên bàn học",
+        "C": "bé Minh chăm chỉ ôn lại bài cũ",
+        "D": "bên bàn học, bé Minh chăm chỉ ôn lại bài cũ"
       },
-      "answer": "B",
-      "explanation": "Cánh diều được so sánh với cánh chim."
+      "answer": "A",
+      "explanation": "Bộ phận 'Mỗi buổi tối' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1405,15 +1405,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0052",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Mặt trời lên lúc ______.”.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "chăm chỉ",
-        "B": "bình minh",
-        "C": "bình min",
-        "D": "bình mịnh"
+        "A": "rộn rã",
+        "B": "dộn rã",
+        "C": "giộn giã",
+        "D": "rộn dã"
       },
-      "answer": "B",
-      "explanation": "“bình minh” là cách viết đúng trong ngữ cảnh câu đã cho."
+      "answer": "A",
+      "explanation": "Viết đúng là 'rộn rã' (cả hai tiếng viết với r)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1669,15 +1669,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0060",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Quê em có một ______ hiền hòa.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "dòng xông",
-        "B": "dòng sôngg",
-        "C": "dòng sông",
-        "D": "dòng xôngg"
+        "A": "lấp lánh",
+        "B": "nấp lánh",
+        "C": "lấp nánh",
+        "D": "nấp nánh"
       },
-      "answer": "C",
-      "explanation": "“Dòng sông” viết với s."
+      "answer": "A",
+      "explanation": "Viết đúng là 'lấp lánh' (cả hai tiếng viết với l)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1722,15 +1722,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0061",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Chúng em cần ______ bạn khi gặp khó khăn.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "dúp đỡ",
-        "B": "giúp đở",
-        "C": "giúp đỡ",
-        "D": "dúp đở"
+        "A": "chia sẻ",
+        "B": "chia xẻ",
+        "C": "tria sẻ",
+        "D": "tria xẻ"
       },
-      "answer": "C",
-      "explanation": "“Giúp đỡ” viết với gi và dấu ngã."
+      "answer": "A",
+      "explanation": "Viết đúng là 'chia sẻ' (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -1868,15 +1868,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0064",
-      "question": "câu văn “Mặt hồ phẳng lặng như tấm gương.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Vào dịp Tết Nguyên đán, trong phòng khách, cành đào phai nở hoa hồng thắm.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "So sánh",
-        "B": "Từ chỉ sự vật",
-        "C": "Từ chỉ hoạt động",
-        "D": "Từ chỉ đặc điểm"
+        "A": "Vào dịp Tết Nguyên đán",
+        "B": "trong phòng khách",
+        "C": "cành đào phai nở hoa hồng thắm",
+        "D": "Vào dịp Tết Nguyên đán, cành đào phai nở hoa hồng thắm"
       },
-      "answer": "A",
-      "explanation": "Từ “như” dùng để so sánh mặt hồ với tấm gương."
+      "answer": "B",
+      "explanation": "Bộ phận 'trong phòng khách' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2081,15 +2081,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0068",
-      "question": "Câu văn “Tiếng suối trong như tiếng hát.” sử dụng cách diễn đạt nào?",
+      "question": "Câu văn “Giờ ra chơi, dưới gốc cây phượng, các bạn nữ cùng nhau chơi nhảy dây.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Từ chỉ đặc điểm",
-        "B": "So sánh",
-        "C": "Từ chỉ sự vật",
-        "D": "Từ chỉ hoạt động"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
       "answer": "B",
-      "explanation": "Từ “như” nối hai sự vật có nét giống nhau."
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2829,15 +2829,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0095",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Chúng em chăm chú ______ bài.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "nge giảng",
-        "B": "nghe giảng",
-        "C": "nghe giản",
-        "D": "nge giản"
+        "A": "sum họp",
+        "B": "xum họp",
+        "C": "sum hộp",
+        "D": "xum hộp"
       },
-      "answer": "B",
-      "explanation": "“Nghe” viết ngh trước e."
+      "answer": "A",
+      "explanation": "Viết đúng là 'sum họp' (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -2913,15 +2913,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0097",
-      "question": "câu văn “Cây bàng dang tay che mát sân trường.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Chiều thứ Bảy, ngoài bãi cỏ ven đê, mấy bạn nhỏ thi nhau thả diều giấy.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ hoạt động",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Nhân hóa"
+        "A": "Chiều thứ Bảy",
+        "B": "ngoài bãi cỏ ven đê",
+        "C": "mấy bạn nhỏ thi nhau thả diều giấy",
+        "D": "ngoài bãi cỏ ven đê, mấy bạn nhỏ thi nhau thả diều giấy"
       },
-      "answer": "D",
-      "explanation": "Cây bàng được gán hành động dang tay của con người."
+      "answer": "A",
+      "explanation": "Bộ phận 'Chiều thứ Bảy' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3492,15 +3492,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0118",
-      "question": "câu văn “Bông hoa mỉm cười trong nắng.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Mùa đông giá rét, trên đỉnh núi cao, lớp sương mù dày đặc và trắng xóa.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Từ chỉ sự vật",
-        "B": "Từ chỉ hoạt động",
-        "C": "Từ chỉ đặc điểm",
-        "D": "Nhân hóa"
+        "A": "Mùa đông giá rét",
+        "B": "trên đỉnh núi cao",
+        "C": "lớp sương mù dày đặc và trắng xóa",
+        "D": "Mùa đông giá rét, lớp sương mù dày đặc và trắng xóa"
       },
-      "answer": "D",
-      "explanation": "Bông hoa được gán hành động mỉm cười của con người."
+      "answer": "B",
+      "explanation": "Bộ phận 'trên đỉnh núi cao' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3603,15 +3603,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0122",
-      "question": "câu văn “Mái tóc bà bạc như mây.” sử dụng cách diễn đạt nào?",
+      "question": "Câu văn “Đầu năm học mới, trong lớp học sạch sẽ, chúng em hào hứng nhận sách giáo khoa mới.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Từ chỉ hoạt động",
-        "B": "Từ chỉ đặc điểm",
-        "C": "So sánh",
-        "D": "Từ chỉ sự vật"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "C",
-      "explanation": "Mái tóc bạc được so sánh với mây."
+      "answer": "B",
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3667,15 +3667,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0126",
-      "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Bé ngồi học trên chiếc ______.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "ghế gỗ",
-        "B": "gế gỗ",
-        "C": "ghế gổ",
-        "D": "gế gổ"
+        "A": "xôn xao",
+        "B": "sôn sao",
+        "C": "xôn sao",
+        "D": "sôn xao"
       },
       "answer": "A",
-      "explanation": "Từ đúng là “ghế gỗ”; âm đầu gh đứng trước ê."
+      "explanation": "Viết đúng là 'xôn xao' (cả hai tiếng viết với x)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -3746,15 +3746,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0129",
-      "question": "Chọn cách viết đúng để hoàn thành câu: “Anh chị biết ______ em nhỏ.”.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "nhường nhịn",
-        "B": "nhườn nhịn",
-        "C": "chăm chỉ",
-        "D": "trung thực"
+        "A": "giúp đỡ",
+        "B": "dúp đỡ",
+        "C": "giúp đở",
+        "D": "dúp đở"
       },
       "answer": "A",
-      "explanation": "“nhường nhịn” là cách viết đúng trong ngữ cảnh câu đã cho."
+      "explanation": "Viết đúng là 'giúp đỡ' (gi và thanh ngã ở 'đỡ')."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -4184,7 +4184,7 @@
       "question": "chọn cách viết đúng để điền vào chỗ trống trong câu: “Em yêu ______ thân thương của mình.”",
       "options": {
         "A": "mái chường",
-        "B": "mái trườn",
+        "B": "mải trường",
         "C": "trăm chỉ",
         "D": "mái trường"
       },
@@ -4329,7 +4329,7 @@
         "A": "ngỉ ngơi",
         "B": "nghỉ ngơi",
         "C": "nghĩ ngơi",
-        "D": "nghỉ ngơii"
+        "D": "nghỉ nghơi"
       },
       "answer": "B",
       "explanation": "“Nghỉ ngơi” viết với ngh trước i."
@@ -4371,15 +4371,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0145",
-      "question": "Từ nào sau đây viết đúng chính tả?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "nge ngóng",
-        "B": "ngĩ ngợi",
-        "C": "ngèo khó",
-        "D": "nghe ngóng"
+        "A": "nghề nghiệp",
+        "B": "ngề nghiệp",
+        "C": "nghề ngiệp",
+        "D": "ngề ngiệp"
       },
-      "answer": "D",
-      "explanation": "Theo quy tắc chính tả: Âm /ng/ viết là 'ngh' khi đứng trước e, ê, i; viết là 'ng' trước các nguyên âm còn lại.. Từ đúng là 'nghe ngóng'."
+      "answer": "A",
+      "explanation": "Viết đúng là 'nghề nghiệp' (ngh đứng trước ê và iê)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -5519,7 +5519,7 @@
       "options": {
         "A": "thật tha",
         "B": "thật thà",
-        "C": "thật tà",
+        "C": "thất thà",
         "D": "thậc thà"
       },
       "answer": "B",
@@ -6364,15 +6364,15 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "TN",
       "questionId": "k2_c2_tn_0213",
-      "question": "câu văn “Những đám mây đang dạo chơi trên trời.” sử dụng cách diễn đạt nào?",
+      "question": "Trong câu “Cuối buổi chiều, trên cánh đồng quê, đàn trâu thong thả gặm cỏ non.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Nhân hóa",
-        "B": "Từ chỉ sự vật",
-        "C": "Từ chỉ hoạt động",
-        "D": "Từ chỉ đặc điểm"
+        "A": "Cuối buổi chiều",
+        "B": "trên cánh đồng quê",
+        "C": "đàn trâu thong thả gặm cỏ non",
+        "D": "trên cánh đồng quê, đàn trâu thong thả gặm cỏ non"
       },
       "answer": "A",
-      "explanation": "Đám mây được miêu tả như người đang dạo chơi."
+      "explanation": "Bộ phận 'Cuối buổi chiều' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -16629,7 +16629,7 @@
         "D": "Vị trí số (1)"
       },
       "answer": "D",
-      "explanation": "Đặt dấu phẩy ở vị trí (1) để ngăn cách trạng ngữ chỉ thời gian 'Sáng sớm' với bộ phận chính của câu."
+      "explanation": "Đặt dấu phẩy ở vị trí (1) để ngăn cách bộ phận chỉ thời gian 'Sáng sớm' với bộ phận chính của câu."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -16709,7 +16709,7 @@
         "D": "Vị trí số (2)"
       },
       "answer": "B",
-      "explanation": "Đặt dấu phẩy ở vị trí (1) sau trạng ngữ chỉ thời gian 'Cuối tuần'."
+      "explanation": "Đặt dấu phẩy ở vị trí (1) sau bộ phận chỉ thời gian 'Cuối tuần'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -17439,7 +17439,7 @@
       "question": "Điền dấu câu thích hợp (dấu chấm, dấu phẩy hoặc dấu chấm hỏi) vào chỗ trống:\nCuối tuần (...) cả nhà em cùng đi thăm công viên.",
       "blankAnswer": ",",
       "answer": ",",
-      "explanation": "Dùng dấu phẩy (,) để ngăn cách trạng ngữ chỉ thời gian 'Cuối tuần' với nòng cốt câu."
+      "explanation": "Dùng dấu phẩy (,) để ngăn cách bộ phận chỉ thời gian 'Cuối tuần' với nòng cốt câu."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -18941,18 +18941,18 @@
       "level": "CAP_2_VONG_TRUONG",
       "type": "NOI",
       "questionId": "k2_c2_noi_0115",
-      "question": "Hãy nối hai vế ở cột A và cột B để tạo thành thành ngữ so sánh quen thuộc.",
+      "question": "Hãy nối mỗi từ ở Cột A với từ TRÁI NGHĨA ở Cột B:",
       "columnA": {
-        "1": "Nhanh như",
-        "2": "Chậm như",
-        "3": "Khỏe như",
-        "4": "Trắng như"
+        "1": "chăm chỉ",
+        "2": "rộng rãi",
+        "3": "sáng sủa",
+        "4": "thật thà"
       },
       "columnB": {
-        "A": "voi",
-        "B": "tuyết",
-        "C": "cắt",
-        "D": "rùa"
+        "A": "tối tăm",
+        "B": "gian dối",
+        "C": "lười biếng",
+        "D": "chật hẹp"
       },
       "answer": {
         "1": "C",
@@ -18960,7 +18960,7 @@
         "3": "A",
         "4": "B"
       },
-      "explanation": "Nối đúng: 1-C: Nhanh như ~ cắt; 2-D: Chậm như ~ rùa; 3-A: Khỏe như ~ voi; 4-B: Trắng như ~ tuyết."
+      "explanation": "1-C (chăm chỉ – lười biếng), 2-D (rộng rãi – chật hẹp), 3-A (sáng sủa – tối tăm), 4-B (thật thà – gian dối)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

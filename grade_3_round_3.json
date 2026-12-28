@@ -9609,7 +9609,7 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k3_c3_tn_0633",
-      "question": "Câu văn nào dưới đây dùng từ ghép chưa hợp lí?",
+      "question": "Câu văn nào dưới đây dùng từ ngữ chưa hợp lí?",
       "options": {
         "A": "Bạn Nam có tinh thần dũng cảm khi bênh vực lẽ phải.",
         "B": "Cô giáo khen em có nhiều tiến bộ trong học tập.",
@@ -10348,7 +10348,7 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "NOI",
       "questionId": "k3_c3_noi_0053",
-      "question": "Ghép cặp tiếng để tạo thành từ ghép có nghĩa:",
+      "question": "Ghép cặp tiếng để tạo thành từ có nghĩa:",
       "columnA": {
         "1": "bảo",
         "2": "dũng",
@@ -12455,15 +12455,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k3_c3_tn_0690",
-      "question": "Trong câu “Những chú chim non chập chững tập bay trên cành cây cao vút giữa bầu trời quang đãng.”, có mấy từ láy?",
+      "question": "Trong câu “Những chú chim non chập chững tập bay trên cành cây cao vút giữa bầu trời quang đãng.”, những từ ngữ nào chỉ đặc điểm?",
       "options": {
-        "A": "1 từ láy (“chập chững”)",
-        "B": "3 từ láy",
-        "C": "2 từ láy (“chập chững”, “quang đãng”)",
-        "D": "Không có từ láy nào"
+        "A": "chim non, cành cây, bầu trời",
+        "B": "tập bay, chập chững",
+        "C": "non, cao vút, quang đãng",
+        "D": "những chú, trên, giữa"
       },
-      "answer": "A",
-      "explanation": "“chập chững” là từ láy âm đầu “ch”; “quang đãng” là từ ghép (quang: sáng sủa, đãng: rộng rãi, thoáng)."
+      "answer": "C",
+      "explanation": "Các từ 'non', 'cao vút', 'quang đãng' đều chỉ đặc điểm của sự vật."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -12719,7 +12719,7 @@
         "D": "Mùa xuân đến, hoa đào, hoa mai, hoa mận đua nhau khoe sắc."
       },
       "answer": "D",
-      "explanation": "Dấu phẩy thứ nhất tách trạng ngữ chỉ thời gian (“Mùa xuân đến,”); hai dấu phẩy tiếp theo tách các loài hoa liệt kê (“hoa đào, hoa mai, hoa mận”)."
+      "explanation": "Dấu phẩy thứ nhất tách bộ phận chỉ thời gian (“Mùa xuân đến,”); hai dấu phẩy tiếp theo tách các loài hoa liệt kê (“hoa đào, hoa mai, hoa mận”)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -16953,7 +16953,7 @@
         "rực rỡ."
       ],
       "answer": "Mùa thu đến, những chiếc lá bàng chuyển dần sang màu đỏ thẫm rực rỡ.",
-      "explanation": "Câu hoàn chỉnh có trạng ngữ chỉ thời gian ở đầu câu."
+      "explanation": "Câu hoàn chỉnh có bộ phận chỉ thời gian ở đầu câu."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",

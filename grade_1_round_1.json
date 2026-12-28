@@ -2465,15 +2465,15 @@
       "grade": "KHOI_1",
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
-      "question": "Từ nào dưới đây viết đúng chính tả?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "cái cốc",
-        "B": "cái cấc",
-        "C": "cái kốc",
-        "D": "cái cốk"
+        "A": "nghỉ ngơi",
+        "B": "ngỉ ngơi",
+        "C": "nghĩ ngơi",
+        "D": "ngĩ ngơi"
       },
       "answer": "A",
-      "explanation": "'cái cốc' là từ viết đúng chính tả.",
+      "explanation": "Viết đúng là 'nghỉ ngơi' (ngh đứng trước i, mang thanh hỏi).",
       "questionId": "k1_c1_tn_0296",
       "id": 296
     },
@@ -2669,15 +2669,15 @@
       "grade": "KHOI_1",
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
-      "question": "Từ nào dưới đây viết đúng chính tả?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "gỗ mụt",
-        "B": "gỗ mục",
-        "C": "ghỗ mục",
-        "D": "gỗ mụk"
+        "A": "ghế gỗ",
+        "B": "gế gỗ",
+        "C": "ghế ghỗ",
+        "D": "gế ghỗ"
       },
-      "answer": "B",
-      "explanation": "'gỗ mục' là từ viết đúng chính tả.",
+      "answer": "A",
+      "explanation": "Viết đúng là 'ghế gỗ' (gh đứng trước ê, g đứng trước ô).",
       "questionId": "k1_c1_tn_0308",
       "id": 308
     },
@@ -3043,15 +3043,15 @@
       "grade": "KHOI_1",
       "level": "CAP_1_VONG_LOAI",
       "type": "TN",
-      "question": "Từ nào dưới đây viết đúng chính tả?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "lước sạch",
-        "B": "nước sạch",
-        "C": "lước sạc",
-        "D": "nước sạc"
+        "A": "sạch xẽ",
+        "B": "xạch sẽ",
+        "C": "sạch sẽ",
+        "D": "xạch xẽ"
       },
-      "answer": "B",
-      "explanation": "'nước sạch' là từ viết đúng chính tả.",
+      "answer": "C",
+      "explanation": "Viết đúng là 'sạch sẽ' (s và thanh ngã).",
       "questionId": "k1_c1_tn_0330",
       "id": 330
     },

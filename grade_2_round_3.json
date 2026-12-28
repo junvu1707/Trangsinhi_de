@@ -2,13 +2,13 @@
   "contest": "Trạng Nguyên Tiếng Việt",
   "grade": "KHOI_2",
   "level": "CAP_3_VONG_HUONG",
-  "totalQuestions": 2209,
+  "totalQuestions": 2309,
   "typeDistribution": {
-    "TN": 901,
-    "NOI": 233,
-    "DT": 511,
-    "SX": 375,
-    "CHON": 189
+    "TN": 955,
+    "DT": 539,
+    "SX": 385,
+    "NOI": 237,
+    "CHON": 193
   },
   "upgradeReport": {
     "originalTotal": 2853,
@@ -16176,7 +16176,7 @@
           "vẽ tranh"
         ]
       },
-      "explanation": "Nhóm 1 gồm cái cuốc, chiếc giỏ, bông lúa; nhóm 2 gồm so sánh, gói quà, vẽ tranh."
+      "explanation": "Nhóm 1 gồm cái cuốc, chiếc giỏ, bông lúa; nhóm 2 gồm đối chiếu, gói quà, vẽ tranh."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -18424,34 +18424,31 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "CHON",
       "questionId": "k2_c3_chon_0114",
-      "question": "Phân loại các từ sau vào hai nhóm: từ chỉ đặc điểm và từ chỉ hoạt động (bài 114):\n(Lưu ý: Với từ ngữ không thuộc nhóm nào, em không xếp.)",
+      "question": "Phân loại các từ ngữ sau vào hai nhóm thích hợp (từ không thuộc nhóm nào thì không xếp):",
       "words": [
-        "mượt mà",
-        "so sánh",
-        "nhổ cỏ",
-        "nhân hậu",
-        "kéo rèm",
-        "thân thiện",
-        "quyển vở",
-        "cây bàng"
+        "quyển sách",
+        "viết bài",
+        "bác sĩ",
+        "chạy nhảy",
+        "ngay ngắn",
+        "ngôi trường"
       ],
       "groups": {
-        "G1": "từ chỉ đặc điểm",
-        "G2": "từ chỉ hoạt động"
+        "G1": "Từ chỉ sự vật",
+        "G2": "Từ chỉ hoạt động"
       },
       "answer": {
         "G1": [
-          "mượt mà",
-          "nhân hậu",
-          "thân thiện"
+          "quyển sách",
+          "bác sĩ",
+          "ngôi trường"
         ],
         "G2": [
-          "so sánh",
-          "nhổ cỏ",
-          "kéo rèm"
+          "viết bài",
+          "chạy nhảy"
         ]
       },
-      "explanation": "Nhóm 1 gồm mượt mà, nhân hậu, thân thiện; nhóm 2 gồm so sánh, nhổ cỏ, kéo rèm."
+      "explanation": "G1: quyển sách, bác sĩ, ngôi trường; G2: viết bài, chạy nhảy. 'ngay ngắn' chỉ đặc điểm nên không xếp."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -18696,7 +18693,7 @@
           "so sánh"
         ]
       },
-      "explanation": "Nhóm 1 gồm đám mây, hạt đỗ, hạt mầm; nhóm 2 gồm quan sát, tắt quạt, so sánh."
+      "explanation": "Nhóm 1 gồm đám mây, hạt đỗ, hạt mầm; nhóm 2 gồm quan sát, tắt quạt, đối chiếu."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20652,7 +20649,7 @@
         "D": "Vị trí số (2)"
       },
       "answer": "D",
-      "explanation": "Đặt dấu phẩy ở vị trí (2) sau trạng ngữ chỉ thời gian 'Khi mặt trời vừa ló rạng'."
+      "explanation": "Đặt dấu phẩy ở vị trí (2) sau bộ phận chỉ thời gian 'Khi mặt trời vừa ló rạng'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20684,7 +20681,7 @@
         "D": "Vị trí số (1)"
       },
       "answer": "A",
-      "explanation": "Đặt dấu phẩy ở vị trí (2) ngăn cách trạng ngữ 'Dưới ánh trăng rằm sáng vằng vặc'."
+      "explanation": "Đặt dấu phẩy ở vị trí (2) ngăn cách bộ phận phụ (chỉ thời gian/nơi chốn/...) 'Dưới ánh trăng rằm sáng vằng vặc'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20756,15 +20753,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1165",
-      "question": "Trong câu “Mặt trăng tròn vành vạnh như chiếc đĩa bạc lơ lửng giữa bầu trời.”, sự vật nào được so sánh với 'chiếc đĩa bạc'?",
+      "question": "Trong câu “Sáng mồng Một Tết, trong ngôi nhà ấm cúng, cả gia đình sum họp chúc Tết ông bà.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Ánh sáng",
-        "B": "Bầu trời",
-        "C": "Mặt trăng",
-        "D": "Đám mây"
+        "A": "Sáng mồng Một Tết",
+        "B": "trong ngôi nhà ấm cúng",
+        "C": "cả gia đình sum họp chúc Tết ông bà",
+        "D": "Sáng mồng Một Tết, cả gia đình sum họp chúc Tết ông bà"
       },
-      "answer": "C",
-      "explanation": "Mặt trăng tròn được so sánh với chiếc đĩa bạc qua từ 'như'."
+      "answer": "B",
+      "explanation": "Bộ phận 'trong ngôi nhà ấm cúng' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20772,15 +20769,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1166",
-      "question": "Trong câu “Ông mặt trời thức dậy từ sớm, tỏa ánh nắng ấm áp xuống cánh đồng.”, sự vật nào được nhân hóa?",
+      "question": "Câu văn “Mùa hè rực nắng, bên bờ biển xanh, những con sóng trắng xóa vỗ nhẹ vào bờ cát.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Buổi sớm",
-        "B": "Cánh đồng",
-        "C": "Mặt trời",
-        "D": "Ánh nắng"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "C",
-      "explanation": "Mặt trời được gọi là 'Ông' và có hành động 'thức dậy' như con người."
+      "answer": "B",
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20788,15 +20785,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1168",
-      "question": "Câu thơ “Cây dừa xanh tỏa nhiều tàu / Dang tay đón gió, gật đầu gọi trăng” sử dụng biện pháp nghệ thuật nào?",
+      "question": "Trong câu “Buổi sáng tinh mơ, trên những ngọn đồi chè, lá chè non xanh mướt đọng đầy sương đêm.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Liệt kê địa danh",
-        "B": "Câu hỏi tu từ",
-        "C": "Nhân hóa",
-        "D": "So sánh"
+        "A": "Buổi sáng tinh mơ",
+        "B": "trên những ngọn đồi chè",
+        "C": "lá chè non xanh mướt đọng đầy sương đêm",
+        "D": "trên những ngọn đồi chè, lá chè non xanh mướt đọng đầy sương đêm"
       },
-      "answer": "C",
-      "explanation": "Cây dừa được gán các hành động của con người: 'dang tay đón', 'gật đầu gọi'."
+      "answer": "A",
+      "explanation": "Bộ phận 'Buổi sáng tinh mơ' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -20804,15 +20801,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1170",
-      "question": "Trong câu “Dòng sông quê em hiền hòa uốn lượn như một dải lụa đào.”, đặc điểm chung để so sánh dòng sông với dải lụa đào là gì?",
+      "question": "Trong câu “Vào ngày Nhà giáo Việt Nam, tại hội trường, học sinh gửi tặng thầy cô những bó hoa tươi thắm.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Đều rất cứng cáp",
-        "B": "Đều phát ra âm thanh",
-        "C": "Đều mềm mại, uốn lượn",
-        "D": "Đều có màu xanh biếc"
+        "A": "Vào ngày Nhà giáo Việt Nam",
+        "B": "tại hội trường",
+        "C": "học sinh gửi tặng thầy cô những bó hoa tươi thắm",
+        "D": "Vào ngày Nhà giáo Việt Nam, học sinh gửi tặng thầy cô những bó hoa tươi thắm"
       },
-      "answer": "C",
-      "explanation": "Dòng sông uốn lượn mềm mại giống như dải lụa đào."
+      "answer": "B",
+      "explanation": "Bộ phận 'tại hội trường' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21728,26 +21725,26 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "NOI",
       "questionId": "k2_c3_noi_0175",
-      "question": "Nối hai vế để tạo thành câu có hình ảnh so sánh:",
+      "question": "Hãy nối mỗi từ ở Cột A với từ TRÁI NGHĨA ở Cột B:",
       "columnA": {
-        "1": "Mặt trăng tròn",
-        "2": "Hạt sương sớm long lanh",
-        "3": "Dòng sông quê em uốn lượn",
-        "4": "Chùm hoa phượng đỏ rực"
+        "1": "chăm chỉ",
+        "2": "rộng rãi",
+        "3": "sáng sủa",
+        "4": "thật thà"
       },
       "columnB": {
-        "A": "tựa hàng nghìn viên ngọc nhỏ.",
-        "B": "như những đốm lửa mùa hè.",
-        "C": "như chiếc đĩa bạc.",
-        "D": "như một dải lụa đào."
+        "A": "tối tăm",
+        "B": "gian dối",
+        "C": "lười biếng",
+        "D": "chật hẹp"
       },
       "answer": {
         "1": "C",
-        "2": "A",
-        "3": "D",
+        "2": "D",
+        "3": "A",
         "4": "B"
       },
-      "explanation": "Nối đúng: 1-C: Mặt trăng tròn ~ như chiếc đĩa bạc.; 2-A: Hạt sương sớm long lanh ~ tựa hàng nghìn viên ngọc nhỏ.; 3-D: Dòng sông quê em uốn lượn ~ như một dải lụa đào.; 4-B: Chùm hoa phượng đỏ rực ~ như những đốm lửa mùa hè.."
+      "explanation": "1-C (chăm chỉ – lười biếng), 2-D (rộng rãi – chật hẹp), 3-A (sáng sủa – tối tăm), 4-B (thật thà – gian dối)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -21755,26 +21752,26 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "NOI",
       "questionId": "k2_c3_noi_0176",
-      "question": "Nối hai vế để tạo thành câu có hình ảnh nhân hóa:",
+      "question": "Hãy nối mỗi từ ở Cột A với từ TRÁI NGHĨA ở Cột B:",
       "columnA": {
-        "1": "Chị gió",
-        "2": "Ông mặt trời",
-        "3": "Cây dừa",
-        "4": "Bác trống trường"
+        "1": "chăm chỉ",
+        "2": "rộng rãi",
+        "3": "sáng sủa",
+        "4": "thật thà"
       },
       "columnB": {
-        "A": "dang tay đón gió, gật đầu gọi trăng.",
-        "B": "khẽ ru bông hoa cúc ngủ ngon.",
-        "C": "nằm im lìm suốt ba tháng hè.",
-        "D": "thức dậy tỏa nắng ấm xuống đồng."
+        "A": "tối tăm",
+        "B": "gian dối",
+        "C": "lười biếng",
+        "D": "chật hẹp"
       },
       "answer": {
-        "1": "B",
+        "1": "C",
         "2": "D",
         "3": "A",
-        "4": "C"
+        "4": "B"
       },
-      "explanation": "Nối đúng: 1-B: Chị gió ~ khẽ ru bông hoa cúc ngủ ngon.; 2-D: Ông mặt trời ~ thức dậy tỏa nắng ấm xuống đồng.; 3-A: Cây dừa ~ dang tay đón gió, gật đầu gọi trăng.; 4-C: Bác trống trường ~ nằm im lìm suốt ba tháng hè.."
+      "explanation": "1-C (chăm chỉ – lười biếng), 2-D (rộng rãi – chật hẹp), 3-A (sáng sủa – tối tăm), 4-B (thật thà – gian dối)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -24893,15 +24890,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1235",
-      "question": "Đọc khổ thơ sau và trả lời câu hỏi:\n“Hạt thóc vàng đồng quê\nThấm giọt mồ hôi mẹ\nHòa hương nắng sớm mai\nNuôi em khôn lớn mãi.”\nKhổ thơ trên nhắc em nhớ đến điều gì?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Biết ơn công lao vất vả của mẹ và trân quý hạt gạo quê hương.",
-        "B": "Niềm vui khi được nghỉ hè đi tắm biển.",
-        "C": "Vẻ đẹp của bầu trời đầy sao vào ban đêm.",
-        "D": "Sự nhộn nhịp của đường phố lúc tan tầm."
+        "A": "dòng suối",
+        "B": "ròng suối",
+        "C": "dòng xuối",
+        "D": "giòng xuối"
       },
       "answer": "A",
-      "explanation": "Khổ thơ nhắc hạt thóc vàng thấm giọt mồ hôi của mẹ để nuôi em khôn lớn, gợi lòng biết ơn và trân quý công sức lao động."
+      "explanation": "Viết đúng là 'dòng suối' (d và s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -24909,15 +24906,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1236",
-      "question": "Đọc khổ thơ sau và trả lời câu hỏi:\n“Chiếc trống gỗ sân trường\nNgày hè nằm lặng lẽ\nNhớ tiếng cười em nhỏ\nMong mau tới tựu trường.”\nTrong khổ thơ trên, chiếc trống trường được nhân hóa bằng những từ ngữ nào?",
+      "question": "Câu văn “Mỗi khi rảnh rỗi, ở góc đọc sách, bạn Lan say sưa đọc truyện thiếu nhi.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "sân trường, ngày hè, tựu trường",
-        "B": "chiếc trống, gỗ, tiếng cười",
-        "C": "nằm lặng lẽ, nhớ, mong",
-        "D": "em nhỏ, mau tới, ngày hè"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "C",
-      "explanation": "Chiếc trống được miêu tả có trạng thái và tình cảm như con người: “nằm lặng lẽ”, biết “nhớ” và biết “mong”."
+      "answer": "B",
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25693,15 +25690,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1325",
-      "question": "Trong câu văn “Con sông quê em uốn lượn như một dải lụa đào mềm mại vắt ngang cánh đồng.”, hai sự vật nào được so sánh với nhau?",
+      "question": "Trong câu “Sau giờ tan học, trên con đường làng, tiếng cười nói của học sinh rộn ràng khắp xóm.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Con sông quê em và dải lụa đào",
-        "B": "Con sông quê em và cánh đồng",
-        "C": "Dải lụa đào và cánh đồng",
-        "D": "Cánh đồng và mặt trời"
+        "A": "Sau giờ tan học",
+        "B": "trên con đường làng",
+        "C": "tiếng cười nói của học sinh rộn ràng khắp xóm",
+        "D": "trên con đường làng, tiếng cười nói của học sinh rộn ràng khắp xóm"
       },
       "answer": "A",
-      "explanation": "Sự vật thứ nhất là “Con sông quê em”, sự vật thứ hai là “dải lụa đào”, nối với nhau bởi từ so sánh “như”."
+      "explanation": "Bộ phận 'Sau giờ tan học' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25709,15 +25706,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1326",
-      "question": "Trong câu thơ “Đôi mắt bé tròn xoe / Sáng như hai ngôi sao”, sự vật nào được dùng để so sánh với đôi mắt bé?",
+      "question": "Trong câu “Vào mùa nước nổi, trên sông Tiền, những chiếc xuồng nhỏ chở đầy hoa điên điển vàng rực.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "ánh nắng",
-        "B": "hai ngôi sao",
-        "C": "vầng trăng",
-        "D": "giọt sương"
+        "A": "Vào mùa nước nổi",
+        "B": "trên sông Tiền",
+        "C": "những chiếc xuồng nhỏ chở đầy hoa điên điển vàng rực",
+        "D": "Vào mùa nước nổi, những chiếc xuồng nhỏ chở đầy hoa điên điển vàng rực"
       },
       "answer": "B",
-      "explanation": "“Đôi mắt bé” được so sánh với “hai ngôi sao” qua đặc điểm “sáng” và từ so sánh “như”."
+      "explanation": "Bộ phận 'trên sông Tiền' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25725,15 +25722,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1328",
-      "question": "Trong câu “Chú gà trống mặc chiếc áo choàng sặc sỡ, đứng trên đống rơm dõng dạc gọi mặt trời thức dậy.”, con gà trống được nhân hóa bằng những cách nào?",
+      "question": "Câu văn “Đêm khuya thanh vắng, ngoài đầu ngõ, ánh đèn đường vàng dịu soi sáng lối đi.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Chỉ được so sánh với mặt trời.",
-        "B": "Chỉ được miêu tả màu sắc lông.",
-        "C": "Không sử dụng biện pháp nhân hóa.",
-        "D": "Được gọi bằng từ gọi người (“chú”) và tả bằng hoạt động như người (“mặc chiếc áo choàng”, “gọi mặt trời thức dậy”)."
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "D",
-      "explanation": "Gà trống được gọi thân mật là “chú” và có hành động “mặc chiếc áo choàng”, “dõng dạc gọi mặt trời thức dậy” như con người."
+      "answer": "C",
+      "explanation": "Câu văn miêu tả đặc điểm của sự vật/con người nên là câu nêu đặc điểm."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -25741,15 +25738,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1329",
-      "question": "Trong câu “Những hạt sương sớm long lanh tựa hàng nghìn viên kim cương nhỏ bé.”, từ nào là từ dùng để so sánh?",
+      "question": "Trong câu “Mỗi sáng chủ nhật, trong gian bếp nhỏ, mẹ và chị gái cùng nhau nấu những món ăn ngon.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "tựa",
-        "B": "long lanh",
-        "C": "hàng nghìn",
-        "D": "nhỏ bé"
+        "A": "Mỗi sáng chủ nhật",
+        "B": "trong gian bếp nhỏ",
+        "C": "mẹ và chị gái cùng nhau nấu những món ăn ngon",
+        "D": "trong gian bếp nhỏ, mẹ và chị gái cùng nhau nấu những món ăn ngon"
       },
       "answer": "A",
-      "explanation": "Từ “tựa” (tương đương với “như”, “giống như”) là từ ngữ nối hai vế của phép so sánh."
+      "explanation": "Bộ phận 'Mỗi sáng chủ nhật' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -26475,18 +26472,18 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "NOI",
       "questionId": "k2_c3_noi_0210",
-      "question": "Hãy nối vế ở Cột A với vế tương ứng ở Cột B để tạo thành thành ngữ so sánh hoàn chỉnh:",
+      "question": "Hãy nối mỗi từ ở Cột A với từ TRÁI NGHĨA ở Cột B:",
       "columnA": {
-        "1": "Ngang như",
-        "2": "Vững như",
-        "3": "Thẳng như",
-        "4": "Trắng như"
+        "1": "chăm chỉ",
+        "2": "rộng rãi",
+        "3": "sáng sủa",
+        "4": "thật thà"
       },
       "columnB": {
-        "A": "ruột ngựa",
-        "B": "tuyết",
-        "C": "cua",
-        "D": "kiềng ba chân"
+        "A": "tối tăm",
+        "B": "gian dối",
+        "C": "lười biếng",
+        "D": "chật hẹp"
       },
       "answer": {
         "1": "C",
@@ -26494,7 +26491,7 @@
         "3": "A",
         "4": "B"
       },
-      "explanation": "Nối đúng các thành ngữ so sánh: 1-C (Ngang như cua); 2-D (Vững như kiềng ba chân); 3-A (Thẳng như ruột ngựa); 4-B (Trắng như tuyết)."
+      "explanation": "1-C (chăm chỉ – lười biếng), 2-D (rộng rãi – chật hẹp), 3-A (sáng sủa – tối tăm), 4-B (thật thà – gian dối)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -27393,15 +27390,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1357",
-      "question": "Đọc khổ thơ sau:\n“Sóng xô bờ cát trắng\nThuyền buồm lướt ra khơi\nHải âu dang đôi cánh\nChào bình minh sáng ngời.”\nKhổ thơ trên miêu tả cảnh đẹp ở đâu và vào lúc nào?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Ở miền núi cao vào buổi trưa.",
-        "B": "Ở vùng biển vào lúc sáng sớm (bình minh).",
-        "C": "Ở công viên thành phố vào chiều muộn.",
-        "D": "Ở cánh đồng lúa vào buổi tối."
+        "A": "sửa chữa",
+        "B": "xửa chữa",
+        "C": "sữa chửa",
+        "D": "sửa chửa"
       },
-      "answer": "B",
-      "explanation": "Các hình ảnh sóng, bờ cát trắng, thuyền buồm, hải âu chỉ vùng biển; “bình minh” chỉ lúc sáng sớm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'sửa chữa' (s, hỏi – ngã)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -27473,15 +27470,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1433",
-      "question": "Trong câu “Ánh trăng đêm rằm dịu dàng tựa dải lụa bạc phủ xuống mái nhà tranh.”, từ nào là từ dùng để so sánh?",
+      "question": "Trong câu “Vào buổi sáng sớm, ở công viên, các cụ già tập thể dục.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "dịu dàng",
-        "B": "dải lụa bạc",
-        "C": "mái nhà tranh",
-        "D": "tựa"
+        "A": "Vào buổi sáng sớm",
+        "B": "ở công viên",
+        "C": "các cụ già tập thể dục",
+        "D": "Vào buổi sáng sớm, các cụ già tập thể dục"
       },
-      "answer": "D",
-      "explanation": "Từ “tựa” (tương đương với “như”, “giống như”) nối hai sự vật được so sánh là “ánh trăng đêm rằm” và “dải lụa bạc”."
+      "answer": "B",
+      "explanation": "Bộ phận 'ở công viên' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -28103,15 +28100,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1172",
-      "question": "Điền từ so sánh thích hợp vào câu: “Những đám mây trắng xốp bồng bềnh ______ những chiếc kẹo bông.”",
+      "question": "Câu văn “Mỗi dịp cuối tuần, tại nhà văn hóa, em và các bạn tập múa hát.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "tại",
-        "B": "của",
-        "C": "với",
-        "D": "như"
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "D",
-      "explanation": "Từ 'như' dùng để so sánh đám mây trắng xốp với chiếc kẹo bông."
+      "answer": "B",
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -28183,15 +28180,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1167",
-      "question": "Trong câu “Những hạt sương sớm long lanh tựa hàng nghìn viên ngọc nhỏ.”, từ nào là từ so sánh?",
+      "question": "Trong câu “Trong giờ Tự nhiên và Xã hội, ở sân trường, chúng em quan sát các loài cây.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "nhỏ",
-        "B": "long lanh",
-        "C": "tựa",
-        "D": "hàng nghìn"
+        "A": "Trong giờ Tự nhiên và Xã hội",
+        "B": "ở sân trường",
+        "C": "chúng em quan sát các loài cây",
+        "D": "ở sân trường, chúng em quan sát các loài cây"
       },
-      "answer": "C",
-      "explanation": "Từ 'tựa' đóng vai trò là từ ngữ so sánh tương đương từ 'như'."
+      "answer": "A",
+      "explanation": "Bộ phận 'Trong giờ Tự nhiên và Xã hội' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -28391,15 +28388,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1141",
-      "question": "Chọn từ viết đúng để điền vào chỗ trống: “Bác nông dân đang ______ mạ trên cánh đồng.”",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "gieo",
-        "B": "deo",
-        "C": "gieoo",
-        "D": "reo"
+        "A": "chăm chút",
+        "B": "trăm chút",
+        "C": "chăm trút",
+        "D": "trăm trút"
       },
       "answer": "A",
-      "explanation": "'gieo mạ' (rải hạt giống xuống ruộng) viết với âm đầu 'gi'."
+      "explanation": "Viết đúng là 'chăm chút' (cả hai tiếng viết với ch)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -28679,15 +28676,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1321",
-      "question": "Thành ngữ “Lá rụng về cội” thường dùng để nói về tình cảm nào của con người?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Tình cảm gắn bó sâu nặng với quê hương, tổ tiên, nguồn cội dù đi đâu xa.",
-        "B": "Nỗi buồn khi mùa thu đến lá cây rơi rụng nhiều.",
-        "C": "Sự chăm chỉ quét dọn lá rụng trong sân trường.",
-        "D": "Niềm vui khi trồng thêm nhiều cây xanh mới."
+        "A": "trau chuốt",
+        "B": "chau chuốt",
+        "C": "trau truốt",
+        "D": "chau truốt"
       },
       "answer": "A",
-      "explanation": "“Lá rụng về cội” mượn hình ảnh chiếc lá rơi về gốc cây để nói về tấm lòng luôn hướng về quê cha đất tổ."
+      "explanation": "Viết đúng là 'trau chuốt' (tr – ch)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -28759,15 +28756,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1330",
-      "question": "Câu văn nào dưới đây vừa sử dụng biện pháp nhân hóa vừa miêu tả cơn mưa?",
+      "question": "Trong câu “Vào mùa thu, trên mặt hồ, làn nước trong xanh và phẳng lặng.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Mưa rơi trắng xóa cả một vùng trời.",
-        "B": "Những giọt mưa tinh nghịch nhảy nhót, gõ nhịp tí tách trên mái tôn.",
-        "C": "Cơn mưa rào mùa hạ đến rất nhanh rồi tạnh.",
-        "D": "Mưa giúp cây cối trong vườn thêm xanh tốt."
+        "A": "Vào mùa thu",
+        "B": "trên mặt hồ",
+        "C": "làn nước trong xanh và phẳng lặng",
+        "D": "Vào mùa thu, làn nước trong xanh và phẳng lặng"
       },
       "answer": "B",
-      "explanation": "Giọt mưa được miêu tả có tính cách và hành động như trẻ nhỏ (“tinh nghịch”, “nhảy nhót”, “gõ nhịp”)."
+      "explanation": "Bộ phận 'trên mặt hồ' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -29271,15 +29268,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0211",
-      "question": "Trong các lựa chọn, câu nào trả lời cho câu hỏi “... đang làm gì?”?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “mỉm cười” là từ chỉ hoạt động.",
-        "B": "Bố em vẽ tranh về quê hương.",
-        "C": "Thầy hiệu trưởng rất kiên nhẫn và chu đáo.",
-        "D": "Chị công nhân có tấm lòng nhân hậu."
+        "A": "sâu sắc",
+        "B": "xâu sắc",
+        "C": "sâu xắc",
+        "D": "xâu xắc"
       },
-      "answer": "B",
-      "explanation": "Đáp án đúng là “Bố em vẽ tranh về quê hương.”. Đây là câu nêu hoạt động."
+      "answer": "A",
+      "explanation": "Viết đúng là 'sâu sắc' (cả hai tiếng viết với s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -30487,15 +30484,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0754",
-      "question": "Trong các lựa chọn, câu nào trả lời cho câu hỏi “... đang làm gì?”?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Bạn Minh luôn hòa đồng với bạn bè.",
-        "B": "Chị Hà vẽ tranh về quê hương.",
-        "C": "Từ “cái chum” là từ chỉ sự vật.",
-        "D": "Bạn Minh rất dũng cảm và bình tĩnh."
+        "A": "bền bỉ",
+        "B": "bền bĩ",
+        "C": "bền vỉ",
+        "D": "bền vĩ"
       },
-      "answer": "B",
-      "explanation": "Đáp án đúng là “Chị Hà vẽ tranh về quê hương.”. Đây là câu nêu hoạt động."
+      "answer": "A",
+      "explanation": "Viết đúng là 'bền bỉ' (thanh hỏi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -31175,15 +31172,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1171",
-      "question": "Câu văn nào vừa có từ chỉ đặc điểm vừa có hình ảnh nhân hóa?",
+      "question": "Câu văn “Khi mùa xuân đến, trong khu vườn nhỏ, muôn hoa đua nhau khoe sắc thắm.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Cây phượng vĩ nở hoa đỏ rực sân trường.",
-        "B": "Chiếc áo mới của em có màu xanh dương.",
-        "C": "Chú chuồn chuồn ớt mặc chiếc áo đỏ chót, kiêu hãnh lượn quanh mặt ao.",
-        "D": "Đàn cá vàng bơi lội tung tăng trong bể kính."
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "C",
-      "explanation": "Chuồn chuồn ớt được gọi là 'chú', 'mặc áo', 'kiêu hãnh' (nhân hóa) và có từ chỉ đặc điểm 'đỏ chót'."
+      "answer": "B",
+      "explanation": "Câu văn miêu tả hoạt động của sự vật/con người nên là câu nêu hoạt động."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -31511,15 +31508,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0228",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Các em bé vẽ tranh về quê hương.",
-        "B": "Anh phi công nhảy dây cùng các bạn.",
-        "C": "Chị Hà luôn ngăn nắp, gọn gàng.",
-        "D": "Những học sinh tham gia hội khỏe của trường."
+        "A": "giòn giã",
+        "B": "dòn dã",
+        "C": "ròn rã",
+        "D": "giòn dã"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Chị Hà luôn ngăn nắp, gọn gàng.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'giòn giã' (cả hai tiếng viết với gi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -31831,15 +31828,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0474",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Lớp 2A làm bài tập cẩn thận.",
-        "B": "Chú bộ đội rất khiêm tốn và chân thành.",
-        "C": "Người đưa thư vẽ tranh về quê hương.",
-        "D": "Những học sinh gấp quần áo gọn gàng."
+        "A": "nhắc nhở",
+        "B": "nhắc nhỡ",
+        "C": "nhắt nhở",
+        "D": "nhắt nhỡ"
       },
-      "answer": "B",
-      "explanation": "Đáp án đúng là “Chú bộ đội rất khiêm tốn và chân thành.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'nhắc nhở' (vần ăc và thanh hỏi)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -31847,15 +31844,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0501",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Cô thủ thư luôn biết quan tâm người khác.",
-        "B": "Chị công nhân kể chuyện cho các em nghe.",
-        "C": "Bác thợ mộc chăm nom vật nuôi.",
-        "D": "Mẹ em vẽ tranh về quê hương."
+        "A": "nghiêm trang",
+        "B": "ngiêm trang",
+        "C": "nghiêm chang",
+        "D": "ngiêm chang"
       },
       "answer": "A",
-      "explanation": "Đáp án đúng là “Cô thủ thư luôn biết quan tâm người khác.”. Đây là câu nêu đặc điểm."
+      "explanation": "Viết đúng là 'nghiêm trang' (ngh và tr)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32327,15 +32324,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0792",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “đỏ au” là từ chỉ đặc điểm.",
-        "B": "Nhóm bạn thân đi thăm ông bà.",
-        "C": "Người lái đò có tấm lòng nhân hậu.",
-        "D": "Các em bé vẽ tranh về quê hương."
+        "A": "gần gũi",
+        "B": "gần gủi",
+        "C": "ghần gũi",
+        "D": "ghần gủi"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Người lái đò có tấm lòng nhân hậu.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'gần gũi' (g đứng trước â, thanh ngã)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32343,15 +32340,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0795",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Anh phi công vẽ tranh về quê hương.",
-        "B": "Cô bác sĩ quét dọn lớp học.",
-        "C": "Người họa sĩ luôn vui tươi, lạc quan.",
-        "D": "Các bạn nhỏ chơi đá cầu ngoài sân."
+        "A": "lịch sự",
+        "B": "nịch sự",
+        "C": "lịch xự",
+        "D": "nịch xự"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Người họa sĩ luôn vui tươi, lạc quan.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'lịch sự' (l và s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32439,15 +32436,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0858",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “sân ga” là từ chỉ sự vật.",
-        "B": "Các bạn nhỏ tưới cây ở sân trường.",
-        "C": "Chú bộ đội có tính tình thật thà.",
-        "D": "Bạn Minh vẽ tranh về quê hương."
+        "A": "đoàn kết",
+        "B": "đoàng kết",
+        "C": "đoàn kếc",
+        "D": "đoàng kếc"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Chú bộ đội có tính tình thật thà.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Viết đúng là 'đoàn kết' (vần oan và êt)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -32519,15 +32516,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0897",
-      "question": "Em hãy chọn câu có vị ngữ miêu tả tính cách hoặc phẩm chất.",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “học hát” là từ chỉ hoạt động.",
-        "B": "Từ “thân thiện” là từ chỉ đặc điểm.",
-        "C": "Bà ngoại luôn hòa đồng với bạn bè.",
-        "D": "Bác thợ mộc vẽ tranh về quê hương."
+        "A": "mênh mông, ngôi sao, bình minh, dòng sông",
+        "B": "mênh mông, ngôi xao, bình minh, dòng sông",
+        "C": "mênh mông, ngôi sao, bình minh, dòng xông",
+        "D": "mênh mong, ngôi sao, bình minh, dòng sông"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Bà ngoại luôn hòa đồng với bạn bè.”. Đây là câu nêu đặc điểm."
+      "answer": "A",
+      "explanation": "Tất cả các từ ở dòng A đều viết đúng chính tả."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33079,15 +33076,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0128",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “mái nhà” là từ chỉ sự vật.",
-        "B": "Người họa sĩ chèo thuyền trên dòng sông.",
-        "C": "Bạn Minh vẽ tranh về quê hương.",
-        "D": "Thầy hiệu trưởng có giọng nói dịu dàng."
+        "A": "truyền thống",
+        "B": "chuyền thống",
+        "C": "truyền thóng",
+        "D": "chuyền thóng"
       },
       "answer": "A",
-      "explanation": "Đáp án đúng là “Từ “mái nhà” là từ chỉ sự vật.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "explanation": "Viết đúng là 'truyền thống' (tr)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33207,15 +33204,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0176",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Nhóm bạn thân có giọng nói dịu dàng.",
-        "B": "Bố em luôn vui tươi, lạc quan.",
-        "C": "Bạn An vẽ tranh về quê hương.",
-        "D": "Từ “chiếc trống” là từ chỉ sự vật."
+        "A": "giữ gìn",
+        "B": "dữ gìn",
+        "C": "giử gìn",
+        "D": "dử gìn"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là “Từ “chiếc trống” là từ chỉ sự vật.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'giữ gìn' (gi và thanh ngã ở 'giữ')."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33351,15 +33348,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0251",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Trong câu “Buổi trưa hè, dưới lũy tre làng, không khí thật mát mẻ và yên bình.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Nhóm bạn thân tập hát cho buổi biểu diễn.",
-        "B": "Anh phi công tập thể dục buổi sáng.",
-        "C": "Từ “so sánh” là từ chỉ hoạt động.",
-        "D": "Anh phi công luôn hòa đồng với bạn bè."
+        "A": "Buổi trưa hè",
+        "B": "dưới lũy tre làng",
+        "C": "không khí thật mát mẻ và yên bình",
+        "D": "dưới lũy tre làng, không khí thật mát mẻ và yên bình"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Từ “so sánh” là từ chỉ hoạt động.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Bộ phận 'Buổi trưa hè' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33383,15 +33380,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0287",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Cô giáo vẽ tranh về quê hương.",
-        "B": "Chị Hà đóng một chiếc kệ nhỏ.",
-        "C": "Bà ngoại trồng thêm cây xanh.",
-        "D": "Từ “ngôi sao” là từ chỉ sự vật."
+        "A": "rộn rã",
+        "B": "dộn rã",
+        "C": "giộn giã",
+        "D": "rộn dã"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là “Từ “ngôi sao” là từ chỉ sự vật.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'rộn rã' (cả hai tiếng viết với r)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33495,15 +33492,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0359",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Mẹ em vẽ tranh về quê hương.",
-        "B": "Người lái đò gấp quần áo gọn gàng.",
-        "C": "Từ “dũng cảm” là từ chỉ đặc điểm.",
-        "D": "Cô thủ thư rất ham học hỏi."
+        "A": "lấp lánh",
+        "B": "nấp lánh",
+        "C": "lấp nánh",
+        "D": "nấp nánh"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Từ “dũng cảm” là từ chỉ đặc điểm.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'lấp lánh' (cả hai tiếng viết với l)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -33623,15 +33620,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0413",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Bé Lan đi thăm ông bà.",
-        "B": "Chị công nhân sắp xếp đồ dùng ngăn nắp.",
-        "C": "Bạn Minh vẽ tranh về quê hương.",
-        "D": "Từ “chiếc khăn quàng” là từ chỉ sự vật."
+        "A": "chia sẻ",
+        "B": "chia xẻ",
+        "C": "tria sẻ",
+        "D": "tria xẻ"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là “Từ “chiếc khăn quàng” là từ chỉ sự vật.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'chia sẻ' (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34183,15 +34180,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0746",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Từ “làm bánh” là từ chỉ hoạt động.",
-        "B": "Mẹ em vẽ tranh về quê hương.",
-        "C": "Người đưa thư tưới cây ở sân trường.",
-        "D": "Người lái đò sắp xếp đồ dùng ngăn nắp."
+        "A": "sum họp",
+        "B": "xum họp",
+        "C": "sum hộp",
+        "D": "xum hộp"
       },
       "answer": "A",
-      "explanation": "Đáp án đúng là “Từ “làm bánh” là từ chỉ hoạt động.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "explanation": "Viết đúng là 'sum họp' (s)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34535,15 +34532,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0944",
-      "question": "Câu nào dưới đây giới thiệu một từ ngữ và phân loại từ đó?",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Những học sinh rất nhanh nhẹn và khéo léo.",
-        "B": "Bà cụ chơi đá cầu ngoài sân.",
-        "C": "Người lái đò vẽ tranh về quê hương.",
-        "D": "Từ “vẽ tranh” là từ chỉ hoạt động."
+        "A": "xôn xao",
+        "B": "sôn sao",
+        "C": "xôn sao",
+        "D": "sôn xao"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là “Từ “vẽ tranh” là từ chỉ hoạt động.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'xôn xao' (cả hai tiếng viết với x)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34919,15 +34916,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1164",
-      "question": "Câu văn nào dưới đây có sử dụng biện pháp NHÂN HÓA?",
+      "question": "Trong câu “Sáng thứ Hai hằng tuần, tại sân trường, toàn trường dự lễ chào cờ trang nghiêm.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Cánh đồng lúa chín vàng ươm.",
-        "B": "Mặt hồ trong xanh như một tấm gương khổng lồ.",
-        "C": "Đàn trâu đang thong thả gặm cỏ trên đê.",
-        "D": "Chị gió khẽ ru cho những bông hoa cúc ngủ ngon."
+        "A": "Sáng thứ Hai hằng tuần",
+        "B": "tại sân trường",
+        "C": "toàn trường dự lễ chào cờ trang nghiêm",
+        "D": "Sáng thứ Hai hằng tuần, toàn trường dự lễ chào cờ trang nghiêm"
       },
-      "answer": "D",
-      "explanation": "Gió được gọi là 'chị' và có hành động 'ru' như con người."
+      "answer": "B",
+      "explanation": "Bộ phận 'tại sân trường' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -34983,15 +34980,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1327",
-      "question": "Câu văn nào dưới đây có sử dụng biện pháp nhân hóa?",
+      "question": "Câu văn “Vào đêm rằm Trung thu, trước hiên nhà, mâm cỗ trông trăng bày biện thật đẹp mắt.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Đám mây trắng xốp như những cuộn bông gòn.",
-        "B": "Nước biển xanh biếc như tấm thảm khổng lồ.",
-        "C": "Hàng dừa sải tay vẫy chào đoàn tàu ra khơi.",
-        "D": "Trăng tròn vành vạnh như chiếc mâm bạc."
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
       "answer": "C",
-      "explanation": "Câu “Hàng dừa sải tay vẫy chào đoàn tàu ra khơi.” gán hoạt động của con người (“sải tay vẫy chào”) cho hàng dừa — đó là biện pháp nhân hóa."
+      "explanation": "Câu văn miêu tả đặc điểm của sự vật/con người nên là câu nêu đặc điểm."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -35239,15 +35236,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0183",
-      "question": "Em hãy tìm câu có cấu trúc “Từ ... là từ chỉ ...”.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Bé Lan vẽ tranh về quê hương.",
-        "B": "Những học sinh tập thể dục buổi sáng.",
-        "C": "Từ “vỗ tay” là từ chỉ hoạt động.",
-        "D": "Chị Hà rất dũng cảm và bình tĩnh."
+        "A": "giúp đỡ",
+        "B": "dúp đỡ",
+        "C": "giúp đở",
+        "D": "dúp đở"
       },
-      "answer": "C",
-      "explanation": "Đáp án đúng là “Từ “vỗ tay” là từ chỉ hoạt động.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'giúp đỡ' (gi và thanh ngã ở 'đỡ')."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -35383,15 +35380,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0297",
-      "question": "Em hãy tìm câu có cấu trúc “Từ ... là từ chỉ ...”.",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
       "options": {
-        "A": "Mẹ em kể chuyện cho các em nghe.",
-        "B": "Nhóm bạn thân xếp sách lên giá.",
-        "C": "Các em bé vẽ tranh về quê hương.",
-        "D": "Từ “đo độ dài” là từ chỉ hoạt động."
+        "A": "nghề nghiệp",
+        "B": "ngề nghiệp",
+        "C": "nghề ngiệp",
+        "D": "ngề ngiệp"
       },
-      "answer": "D",
-      "explanation": "Đáp án đúng là “Từ “đo độ dài” là từ chỉ hoạt động.”. Câu dùng cấu trúc giới thiệu và phân loại từ."
+      "answer": "A",
+      "explanation": "Viết đúng là 'nghề nghiệp' (ngh đứng trước ê và iê)."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -36471,15 +36468,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1163",
-      "question": "Câu văn nào dưới đây có sử dụng biện pháp SO SÁNH?",
+      "question": "Trong câu “Sau cơn mưa rào, trên bầu trời phía đông, cầu vồng bảy sắc rực rỡ hiện ra.”, bộ phận nào trả lời cho câu hỏi “Khi nào?”?",
       "options": {
-        "A": "Bác trống trường nằm im lìm suốt ba tháng hè.",
-        "B": "Chú chim sẻ nhảy nhót trên cành cây.",
-        "C": "Em rất thích ngắm bầu trời đầy sao.",
-        "D": "Những chùm hoa phượng đỏ rực như những đốm lửa mùa hè."
+        "A": "Sau cơn mưa rào",
+        "B": "trên bầu trời phía đông",
+        "C": "cầu vồng bảy sắc rực rỡ hiện ra",
+        "D": "trên bầu trời phía đông, cầu vồng bảy sắc rực rỡ hiện ra"
       },
-      "answer": "D",
-      "explanation": "Từ 'như' so sánh chùm hoa phượng với những đốm lửa."
+      "answer": "A",
+      "explanation": "Bộ phận 'Sau cơn mưa rào' chỉ thời gian diễn ra sự việc nên trả lời cho câu hỏi 'Khi nào?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -36551,15 +36548,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_1169",
-      "question": "Câu văn nào dưới đây KHÔNG có hình ảnh so sánh?",
+      "question": "Trong câu “Mỗi buổi tối, bên bàn học, bé Minh chăm chỉ ôn lại bài cũ.”, bộ phận nào trả lời cho câu hỏi “Ở đâu?”?",
       "options": {
-        "A": "Tiếng suối chảy róc rách như tiếng đàn cầm.",
-        "B": "Bác gấu đen đi tìm mật ong trong rừng sâu.",
-        "C": "Quê hương là chùm khế ngọt.",
-        "D": "Đôi mắt chú mèo tròn xoe như hai hòn bi ve."
+        "A": "Mỗi buổi tối",
+        "B": "bên bàn học",
+        "C": "bé Minh chăm chỉ ôn lại bài cũ",
+        "D": "Mỗi buổi tối, bé Minh chăm chỉ ôn lại bài cũ"
       },
       "answer": "B",
-      "explanation": "Ba câu kia đều có so sánh ('như', 'là'); câu về bác gấu đen chỉ có nhân hóa."
+      "explanation": "Bộ phận 'bên bàn học' chỉ địa điểm diễn ra sự việc nên trả lời cho câu hỏi 'Ở đâu?'."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -36839,15 +36836,15 @@
       "level": "CAP_3_VONG_HUONG",
       "type": "TN",
       "questionId": "k2_c3_tn_0121",
-      "question": "Câu nào trả lời cho câu hỏi “... thế nào?”?",
+      "question": "Câu văn “Vào dịp Tết Nguyên đán, trong phòng khách, cành đào phai nở hoa hồng thắm.” thuộc kiểu câu nào dưới đây?",
       "options": {
-        "A": "Anh phi công hát vang bài ca thiếu nhi.",
-        "B": "Cô giáo luôn hòa đồng với bạn bè.",
-        "C": "Từ “so sánh” là từ chỉ hoạt động.",
-        "D": "Bạn An chơi đá cầu ngoài sân."
+        "A": "Câu giới thiệu (Ai là gì?)",
+        "B": "Câu nêu hoạt động",
+        "C": "Câu nêu đặc điểm",
+        "D": "Câu hỏi"
       },
-      "answer": "B",
-      "explanation": "Đáp án đúng là “Cô giáo luôn hòa đồng với bạn bè.”. Đây là câu nêu đặc điểm."
+      "answer": "C",
+      "explanation": "Câu văn miêu tả đặc điểm của sự vật/con người nên là câu nêu đặc điểm."
     },
     {
       "contest": "Trạng Nguyên Tiếng Việt",
@@ -39152,6 +39149,1587 @@
       ],
       "answer": "Nắng tốt dưa, mưa tốt lúa.",
       "explanation": "Tục ngữ: Nắng tốt dưa, mưa tốt lúa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1437",
+      "question": "Từ nào KHÔNG cùng nhóm với các từ còn lại: chạy nhảy, ca hát, học bài, chăm chỉ, tưới cây?",
+      "options": {
+        "A": "chăm chỉ",
+        "B": "chạy nhảy",
+        "C": "ca hát",
+        "D": "tưới cây"
+      },
+      "answer": "A",
+      "explanation": "'chăm chỉ' là từ chỉ đặc điểm; bốn từ còn lại đều là từ chỉ hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1438",
+      "question": "Từ nào khác nhóm với các từ còn lại: thầy giáo, bác sĩ, học sinh, quyển vở?",
+      "options": {
+        "A": "thầy giáo",
+        "B": "quyển vở",
+        "C": "bác sĩ",
+        "D": "học sinh"
+      },
+      "answer": "B",
+      "explanation": "'quyển vở' là từ chỉ đồ vật; ba từ còn lại đều chỉ người."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1439",
+      "question": "Từ nào KHÔNG cùng nhóm với các từ còn lại: xanh biếc, tròn xoe, ngọt lịm, viết bài, cao vút?",
+      "options": {
+        "A": "xanh biếc",
+        "B": "tròn xoe",
+        "C": "viết bài",
+        "D": "cao vút"
+      },
+      "answer": "C",
+      "explanation": "'viết bài' là từ chỉ hoạt động; bốn từ còn lại là từ chỉ đặc điểm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1440",
+      "question": "Từ nào khác nhóm với các từ còn lại: mùa xuân, mùa hạ, mùa thu, cái cặp?",
+      "options": {
+        "A": "mùa xuân",
+        "B": "mùa hạ",
+        "C": "mùa thu",
+        "D": "cái cặp"
+      },
+      "answer": "D",
+      "explanation": "'cái cặp' chỉ đồ dùng học tập; ba từ còn lại chỉ các mùa trong năm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1441",
+      "question": "Trong câu 'Sáng sớm, cô giáo giảng bài còn học sinh chăm chú viết vào vở.', có bao nhiêu từ chỉ người?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "Có 2 từ chỉ người là: 'cô giáo', 'học sinh'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1442",
+      "question": "Trong câu 'Ngoài vườn, hoa hồng đỏ thắm, hoa cúc vàng tươi và lá bưởi xanh mướt.', có bao nhiêu từ chỉ màu sắc?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "Có 3 từ chỉ màu sắc là: 'đỏ thắm', 'vàng tươi', 'xanh mướt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1443",
+      "question": "Trong câu 'Chú chim sâu chuyền cành thoăn thoắt để bắt sâu bảo vệ vườn cây.', có bao nhiêu từ chỉ hoạt động của chú chim?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Có 2 từ chỉ hoạt động chính là: 'chuyền', 'bắt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1444",
+      "question": "Trong câu 'Chiếc cặp mới của bé Lan có màu xanh dương, rất nhẹ và rộng rãi.', có bao nhiêu từ chỉ đặc điểm?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Có 4 từ chỉ đặc điểm: 'mới', 'xanh dương', 'nhẹ', 'rộng rãi'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1445",
+      "question": "Trong bảng chữ cái tiếng Việt, chữ cái nào đứng liền sau chữ 'đ' và liền trước chữ 'ê'?",
+      "options": {
+        "A": "e",
+        "B": "d",
+        "C": "g",
+        "D": "c"
+      },
+      "answer": "A",
+      "explanation": "Thứ tự bảng chữ cái: ... d, đ, e, ê, g ..."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1446",
+      "question": "Trong bảng chữ cái tiếng Việt, nhóm chữ cái nào được xếp ĐÚNG thứ tự?",
+      "options": {
+        "A": "â, ă, b, c, đ, d",
+        "B": "ă, â, b, c, d, đ",
+        "C": "a, â, ă, b, c, d",
+        "D": "ă, â, c, b, d, đ"
+      },
+      "answer": "B",
+      "explanation": "Thứ tự chuẩn: a, ă, â, b, c, d, đ..."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1447",
+      "question": "Nếu xếp tên bốn bạn Hùng, An, Mai, Lan theo đúng thứ tự bảng chữ cái tiếng Việt, bạn nào đứng CUỐI CÙNG?",
+      "options": {
+        "A": "An",
+        "B": "Hùng",
+        "C": "Mai",
+        "D": "Lan"
+      },
+      "answer": "C",
+      "explanation": "Thứ tự chữ cái đầu: A (An) → H (Hùng) → L (Lan) → M (Mai)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1448",
+      "question": "Trong bảng chữ cái tiếng Việt, chữ cái nào đứng liền trước chữ 'ư' và liền sau chữ 't'?",
+      "options": {
+        "A": "x",
+        "B": "v",
+        "C": "ơ",
+        "D": "u"
+      },
+      "answer": "D",
+      "explanation": "Thứ tự chuẩn: ... t, u, ư, v, x, y."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1449",
+      "question": "Từ nào dưới đây viết ĐÚNG chính tả?",
+      "options": {
+        "A": "màu sắc",
+        "B": "đôi mắc",
+        "C": "quả lịu",
+        "D": "cây gất"
+      },
+      "answer": "A",
+      "explanation": "'màu sắc' viết đúng; các từ kia viết đúng là 'quả lựu', 'đôi mắt', 'cây gấc'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1450",
+      "question": "Dòng nào dưới đây viết ĐÚNG quy tắc viết hoa họ tên người?",
+      "options": {
+        "A": "nguyễn minh anh",
+        "B": "Nguyễn Minh Anh",
+        "C": "Nguyễn minh anh",
+        "D": "nguyễn Minh Anh"
+      },
+      "answer": "B",
+      "explanation": "Tên riêng người Việt Nam cần viết hoa chữ cái đầu của tất cả các tiếng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1451",
+      "question": "Dòng nào dưới đây gồm toàn các từ viết ĐÚNG chính tả?",
+      "options": {
+        "A": "quả lựu, đôi mắc, cây gấc, bực thang",
+        "B": "quả lịu, đôi mắt, cây gất, bậc than",
+        "C": "quả lựu, đôi mắt, cây gấc, bậc thang",
+        "D": "quả lựu, đôi mắt, cây gất, bậc thang"
+      },
+      "answer": "C",
+      "explanation": "Tất cả các từ 'quả lựu', 'đôi mắt', 'cây gấc', 'bậc thang' đều viết đúng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1452",
+      "question": "Từ nào dưới đây viết ĐÚNG tên riêng địa lí Việt Nam?",
+      "options": {
+        "A": "Hà nội",
+        "B": "hồ Gươm",
+        "C": "bắc giang",
+        "D": "Bắc Ninh"
+      },
+      "answer": "D",
+      "explanation": "'Bắc Ninh' viết hoa đúng cả hai tiếng tạo thành tên riêng địa lí."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1453",
+      "question": "Trong câu 'Buổi chiều, đàn cò trắng bay về phía rặng tre.', có bao nhiêu tiếng chứa vần 'iêu'?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Có 1 tiếng chứa vần 'iêu' là: 'chiều'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1454",
+      "question": "Trong câu 'Bé thích ăn quả xoài chín ngọt và quả táo đỏ.', có bao nhiêu tiếng mang dấu sắc?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": "Có 4 tiếng mang dấu sắc là: 'Bé', 'thích', 'chín', 'táo'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1455",
+      "question": "Trong câu 'Cây bàng góc sân trường tỏa bóng mát rượi.', có bao nhiêu tiếng chứa vần 'ương'?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Có 1 tiếng chứa vần 'ương' là: 'trường'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1456",
+      "question": "Trong câu 'Bố nhổ cỏ ở ngõ nhỏ sau nhà.', có bao nhiêu tiếng mang dấu hỏi?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "Có 4 tiếng mang dấu hỏi là: 'nhổ', 'cỏ', 'ở', 'nhỏ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1457",
+      "question": "Giải câu đố dân gian sau:\n'Con gì nhỏ nhắn hay trèo / Bắt chuột giỏi nhất, kêu meo cả ngày?'",
+      "options": {
+        "A": "Con mèo",
+        "B": "Con gà",
+        "C": "Con cá",
+        "D": "Con rùa"
+      },
+      "answer": "A",
+      "explanation": "Con mèo hay trèo cây, bắt chuột giỏi và kêu meo meo."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1458",
+      "question": "Giải câu đố dân gian sau:\n'Thân em trắng muốt tròn dài / Viết lên bảng đen, em càng ngắn đi?'",
+      "options": {
+        "A": "Cái thước",
+        "B": "Viên phấn",
+        "C": "Quyển vở",
+        "D": "Hộp bút"
+      },
+      "answer": "B",
+      "explanation": "Viên phấn trắng viết lên bảng đen càng viết càng ngắn lại."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1459",
+      "question": "Giải câu đố dân gian sau:\n'Bốn chân mà chẳng biết đi / Quanh năm đứng đó để lì cho em ngồi học bài?'",
+      "options": {
+        "A": "Con trâu",
+        "B": "Chiếc xe đạp",
+        "C": "Cái bàn học",
+        "D": "Cây bút chì"
+      },
+      "answer": "C",
+      "explanation": "Cái bàn học có bốn chân đứng yên để học sinh ngồi học."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1460",
+      "question": "Giải câu đố dân gian sau:\n'Quả gì vỏ màu xanh, ruột màu đỏ, hạt màu đen, ăn vào ngọt mát ngày hè?'",
+      "options": {
+        "A": "Quả ớt",
+        "B": "Quả chanh",
+        "C": "Quả khế",
+        "D": "Quả dưa hấu"
+      },
+      "answer": "D",
+      "explanation": "Quả dưa hấu có vỏ xanh, ruột đỏ, hạt đen, ngọt mát."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1461",
+      "question": "Bác sĩ khám bệnh, cô giáo dạy học, vậy đầu bếp làm gì?",
+      "options": {
+        "A": "nấu ăn",
+        "B": "cắt tóc",
+        "C": "sửa xe",
+        "D": "quét đường"
+      },
+      "answer": "A",
+      "explanation": "Công việc của đầu bếp là nấu ăn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1462",
+      "question": "Mùa hè trời nóng, mùa đông trời lạnh; ban ngày thì sáng, ban đêm thì ...?",
+      "options": {
+        "A": "cao",
+        "B": "tối",
+        "C": "dài",
+        "D": "ngọt"
+      },
+      "answer": "B",
+      "explanation": "Ban ngày sáng, ban đêm tối."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1463",
+      "question": "Cây cao thì có bóng mát, ngọn núi thấp thì ...; chiếc thước kẻ dài, cục tẩy thì ...?",
+      "options": {
+        "A": "sạch",
+        "B": "to",
+        "C": "ngắn",
+        "D": "vui"
+      },
+      "answer": "C",
+      "explanation": "'dài' trái nghĩa với 'ngắn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1464",
+      "question": "Chú thỏ chạy nhanh, bác rùa bò chậm; chiếc áo mới sạch, chiếc tạp dề dính bẩn thì ...?",
+      "options": {
+        "A": "mềm",
+        "B": "đẹp",
+        "C": "nhẹ",
+        "D": "bẩn"
+      },
+      "answer": "D",
+      "explanation": "'sạch' trái nghĩa với 'bẩn'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1465",
+      "question": "Bác thợ mộc đóng bàn ghế, cô thợ may may quần áo, vậy bác nông dân làm công việc gì?",
+      "options": {
+        "A": "cày ruộng, trồng lúa",
+        "B": "lái máy bay",
+        "C": "chữa bệnh cho người",
+        "D": "bán vé tàu"
+      },
+      "answer": "A",
+      "explanation": "Bác nông dân cày ruộng, trồng lúa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1466",
+      "question": "Quả ớt có vị cay, quả chanh có vị chua, vậy mật ong có vị ...?",
+      "options": {
+        "A": "đắng",
+        "B": "ngọt",
+        "C": "mặn",
+        "D": "chát"
+      },
+      "answer": "B",
+      "explanation": "Mật ong có vị ngọt."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1467",
+      "question": "Từ ba tiếng 'bàn, ghế, đá', có thể ghép được tất cả bao nhiêu từ hai tiếng có nghĩa (mỗi tiếng dùng không quá 1 lần trong một từ)?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Ghép được 3 từ có nghĩa: 'bàn ghế', 'bàn đá', 'ghế đá'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1468",
+      "question": "Từ ba tiếng 'hoa, cúc, hồng', có thể ghép được tất cả bao nhiêu từ hai tiếng có nghĩa (mỗi tiếng dùng không quá 1 lần)?",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+      },
+      "answer": "D",
+      "explanation": "Ghép được 2 từ có nghĩa: 'hoa cúc', 'hoa hồng'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1469",
+      "question": "Từ ba tiếng 'cây, cau, dừa', có thể ghép được tất cả bao nhiêu từ hai tiếng chỉ tên loài cây?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Ghép được 2 từ chỉ tên loài cây: 'cây cau', 'cây dừa'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1470",
+      "question": "Từ ba tiếng 'sách, vở, mới', có thể ghép được tất cả bao nhiêu từ hai tiếng có nghĩa quen thuộc (sách vở, sách mới, vở mới)?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "B",
+      "explanation": "Ghép được 3 từ: 'sách vở', 'sách mới', 'vở mới'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1471",
+      "question": "Câu nào dưới đây là CÂU NÊU ĐẶC ĐIỂM?",
+      "options": {
+        "A": "Mẹ em là bác sĩ.",
+        "B": "Đàn gà con đang nhặt thóc ngoài sân.",
+        "C": "Bộ lông chú thỏ trắng muốt và mềm mại.",
+        "D": "Chú mèo mướp rình bắt chuột."
+      },
+      "answer": "C",
+      "explanation": "Câu 'Bộ lông chú thỏ trắng muốt và mềm mại.' miêu tả đặc điểm màu sắc và độ mềm của lông thỏ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1472",
+      "question": "Câu nào dưới đây là CÂU GIỚI THIỆU?",
+      "options": {
+        "A": "Học sinh lớp 2A chăm chú nghe cô giảng bài.",
+        "B": "Cô Thanh đang chấm bài tập cho học sinh.",
+        "C": "Giọng đọc của cô Thanh thật ấm áp và truyền cảm.",
+        "D": "Cô Thanh là giáo viên chủ nhiệm lớp 2A."
+      },
+      "answer": "D",
+      "explanation": "Câu có từ 'là' dùng để giới thiệu vai trò, nghề nghiệp của cô Thanh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1473",
+      "question": "Câu nào dưới đây là CÂU NÊU HOẠT ĐỘNG?",
+      "options": {
+        "A": "Các bạn nhỏ đang tưới nước cho bồn hoa sân trường.",
+        "B": "Hồ Gươm là danh thắng nổi tiếng của Hà Nội.",
+        "C": "Nước suối ở vùng núi cao trong vắt và mát lạnh.",
+        "D": "Chiếc cặp sách màu hồng này rất xinh xắn."
+      },
+      "answer": "A",
+      "explanation": "Câu nêu hoạt động 'đang tưới nước' của các bạn nhỏ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1474",
+      "question": "Trong các câu sau, câu nào KHÔNG phải là câu giới thiệu?",
+      "options": {
+        "A": "Cây tre là người bạn thân thiết của làng quê Việt Nam.",
+        "B": "Chị gái em đang là phẳng chiếc áo sơ mi trắng.",
+        "C": "Bố em là kĩ sư xây dựng.",
+        "D": "Hà Nội là Thủ đô của nước Việt Nam."
+      },
+      "answer": "B",
+      "explanation": "Từ 'là' trong 'đang là phẳng' chỉ hoạt động ủi quần áo, nên đây là câu nêu hoạt động."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1475",
+      "question": "Câu nào dưới đây đặt dấu phẩy ĐÚNG vị trí để ngăn cách các đồ vật?",
+      "options": {
+        "A": "Trong cặp sách của em có, sách giáo khoa vở ô li bút chì và thước kẻ.",
+        "B": "Trong cặp sách, của em có sách giáo khoa vở ô li, bút chì và thước kẻ.",
+        "C": "Trong cặp sách của em có sách giáo khoa, vở ô li, bút chì và thước kẻ.",
+        "D": "Trong cặp sách của em có sách giáo khoa vở ô li bút chì, và thước kẻ."
+      },
+      "answer": "C",
+      "explanation": "Dấu phẩy ngăn cách các đồ vật được liệt kê."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1476",
+      "question": "Câu văn nào dưới đây cần kết thúc bằng dấu chấm than (!)?",
+      "options": {
+        "A": "Sáng nay em dậy sớm chuẩn bị sách vở",
+        "B": "Em thích nhất món đồ chơi nào",
+        "C": "Trường em có nhiều cây bàng tỏa bóng mát",
+        "D": "Ôi, cầu vồng bảy sắc đẹp quá"
+      },
+      "answer": "D",
+      "explanation": "Câu có từ cảm thán 'Ôi... quá' bộc lộ cảm xúc nên dùng dấu chấm than (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1477",
+      "question": "Câu văn nào dưới đây KHÔNG nên đặt dấu chấm hỏi (?) ở cuối câu?",
+      "options": {
+        "A": "Em không biết vì sao hôm nay bạn Nam nghỉ học",
+        "B": "Cậu đã đọc cuốn truyện này chưa",
+        "C": "Mùa thu ở quê bạn có những loài hoa gì",
+        "D": "Ai đã vẽ bức tranh phong cảnh đẹp thế"
+      },
+      "answer": "A",
+      "explanation": "Đây là câu kể lại sự việc, không phải câu hỏi trực tiếp nên dùng dấu chấm (.)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1478",
+      "question": "Cần điền lần lượt hai dấu câu nào vào chỗ trống: 'Sáng Chủ nhật(...) em cùng bố đi mua sách(...) vở và bút màu.'?",
+      "options": {
+        "A": "dấu chấm – dấu phẩy",
+        "B": "dấu phẩy – dấu phẩy",
+        "C": "dấu chấm hỏi – dấu phẩy",
+        "D": "dấu chấm than – dấu chấm"
+      },
+      "answer": "B",
+      "explanation": "Dấu phẩy thứ nhất tách bộ phận chỉ thời gian đầu câu; dấu phẩy thứ hai ngăn cách các đồ vật liệt kê."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1479",
+      "question": "Trong giờ ra chơi, em vô tình va vào bạn Lan làm rơi quyển vở xuống đất. Em nên nói gì?",
+      "options": {
+        "A": "Vở của bạn rơi kìa, tự nhặt đi nhé!",
+        "B": "Sao bạn đi không nhìn đường thế?",
+        "C": "Mình xin lỗi bạn nhé! Để mình nhặt vở giúp bạn.",
+        "D": "Mình bận chơi rồi, lát nói chuyện sau."
+      },
+      "answer": "C",
+      "explanation": "Lời xin lỗi chân thành kèm hành động giúp bạn nhặt vở là cách ứng xử lịch sự."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1480",
+      "question": "Bạn cùng bàn cho em mượn chiếc thước kẻ trong giờ Toán. Khi trả lại thước cho bạn, em nên nói thế nào?",
+      "options": {
+        "A": "Sao thước của cậu ngắn thế!",
+        "B": "Thước của cậu đây, cầm lấy đi!",
+        "C": "Cất thước vào cặp nhanh lên!",
+        "D": "Cảm ơn cậu nhé, tớ gửi lại cậu chiếc thước kẻ ạ!"
+      },
+      "answer": "D",
+      "explanation": "Nói lời cảm ơn lịch sự khi nhận sự giúp đỡ từ bạn bè."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1481",
+      "question": "Khi đang ngồi học ở nhà mà thấy bác hàng xóm sang chơi thăm bố mẹ, em nên làm gì?",
+      "options": {
+        "A": "Khoanh tay lễ phép chào bác và mời bác ngồi ghế uống nước.",
+        "B": "Chạy thẳng vào phòng đóng cửa lại.",
+        "C": "Ngồi im không nói gì cả.",
+        "D": "Hỏi bác mang quà gì đến chơi."
+      },
+      "answer": "A",
+      "explanation": "Lễ phép chào hỏi và mời khách ngồi là phép lịch sự tối thiểu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1482",
+      "question": "Khi muốn hỏi đường một chú công an đang đứng ở ngã tư, em nên nói thế nào cho lễ phép?",
+      "options": {
+        "A": "Chỉ cho cháu đường ra hiệu sách nhanh lên!",
+        "B": "Chú ơi, làm ơn chỉ giúp cháu đường ra hiệu sách gần đây với ạ!",
+        "C": "Hiệu sách ở đâu thế chú?",
+        "D": "Chú đứng đây có biết hiệu sách không?"
+      },
+      "answer": "B",
+      "explanation": "Dùng lời thưa gửi 'Chú ơi... giúp cháu... ạ!' thể hiện sự lễ phép."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1483",
+      "question": "Đọc khổ thơ sau:\n'Nắng lên xua giá rét\nChim én rủ nhau về\nHoa đào khoe sắc thắm\nRộn ràng khắp miền quê.'\nKhổ thơ trên miêu tả mùa nào trong năm?",
+      "options": {
+        "A": "Mùa thu",
+        "B": "Mùa hạ",
+        "C": "Mùa xuân",
+        "D": "Mùa đông"
+      },
+      "answer": "C",
+      "explanation": "Chim én bay về, hoa đào nở thắm, hết giá rét là dấu hiệu mùa xuân."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1484",
+      "question": "Đọc đoạn văn sau:\n'Sáng nào cũng vậy, ông nội thức dậy từ sớm tưới nước cho giàn hoa giấy trước hiên nhà. Em thường chạy ra xách nước giúp ông rồi mới vào ăn sáng đi học.'\nĐoạn văn cho thấy tình cảm gì của bạn nhỏ với ông nội?",
+      "options": {
+        "A": "Chỉ thích ngắm hoa chứ không muốn làm việc.",
+        "B": "Thích đi chơi công viên một mình.",
+        "C": "Sợ phải dậy sớm vào buổi sáng.",
+        "D": "Yêu thương, ngoan ngoãn và biết phụ giúp ông công việc nhẹ."
+      },
+      "answer": "D",
+      "explanation": "Bạn nhỏ dậy sớm xách nước giúp ông tưới hoa thể hiện sự ngoan ngoãn, yêu thương ông."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1485",
+      "question": "Đọc đoạn văn sau:\n'Trời vừa hửng sáng, tiếng gà trống vang vọng khắp xóm. Sương sớm còn đọng trên lá non. Bác nông dân vác cuốc bước ra đồng.'\nKhung cảnh trên diễn ra vào thời điểm nào trong ngày?",
+      "options": {
+        "A": "Buổi sáng sớm",
+        "B": "Buổi trưa nắng",
+        "C": "Buổi chiều tối",
+        "D": "Đêm khuya"
+      },
+      "answer": "A",
+      "explanation": "'Trời vừa hửng sáng', 'tiếng gà trống', 'sương sớm' chỉ buổi sáng sớm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1486",
+      "question": "Đọc khổ thơ sau:\n'Cánh phượng hồng thắp lửa\nTiếng ve ngân rộn ràng\nSân trường đầy nắng chói\nChờ kì nghỉ hè sang.'\nKhổ thơ trên nhắc đến mùa nào?",
+      "options": {
+        "A": "Mùa xuân",
+        "B": "Mùa hạ (mùa hè)",
+        "C": "Mùa thu",
+        "D": "Mùa đông"
+      },
+      "answer": "B",
+      "explanation": "Hoa phượng hồng, tiếng ve ngân, nắng chói và nghỉ hè chỉ mùa hạ."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1487",
+      "question": "Sắp xếp các chữ cái 'N – Ă – G – C – A – O – H – M – N' thành từ khen ngợi bạn học sinh ngoan ngoãn, siêng năng:",
+      "options": {
+        "A": "hiền lành",
+        "B": "siêng năng",
+        "C": "chăm ngoan",
+        "D": "thật thà"
+      },
+      "answer": "C",
+      "explanation": "Các chữ cái sắp xếp thành 'chăm ngoan'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1488",
+      "question": "Sắp xếp các chữ cái 'K – Ư – C – T – Ớ – Ẻ – H' thành tên một đồ dùng giúp em kẻ đường thẳng:",
+      "options": {
+        "A": "quyển vở",
+        "B": "bút chì",
+        "C": "cục tẩy",
+        "D": "thước kẻ"
+      },
+      "answer": "D",
+      "explanation": "Các chữ cái sắp xếp thành 'thước kẻ'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1489",
+      "question": "Sắp xếp các chữ cái 'L – Ễ – P – H – É – P' thành từ chỉ cách ăn nói, cư xử kính trọng người lớn:",
+      "options": {
+        "A": "lễ phép",
+        "B": "ngoan ngoãn",
+        "C": "thật thà",
+        "D": "chăm chỉ"
+      },
+      "answer": "A",
+      "explanation": "Các chữ cái sắp xếp thành 'lễ phép'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "TN",
+      "questionId": "k2_c3_tn_1490",
+      "question": "Sắp xếp các chữ cái 'C – Á – I – C – Ặ – P' thành tên đồ dùng đựng sách vở khi đến trường:",
+      "options": {
+        "A": "bàn học",
+        "B": "cái cặp",
+        "C": "bảng đen",
+        "D": "phấn trắng"
+      },
+      "answer": "B",
+      "explanation": "Các chữ cái sắp xếp thành 'cái cặp'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0531",
+      "question": "Trong câu 'Mẹ nấu cơm, bố quét nhà, còn bé Lan tưới hoa.', có bao nhiêu từ chỉ hoạt động? (chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 từ chỉ hoạt động là: nấu, quét, tưới."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0532",
+      "question": "Trong câu 'Quả chanh chua, quả cam ngọt, quả ớt cay.', có bao nhiêu từ chỉ đặc điểm? (chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 từ chỉ đặc điểm là: chua, ngọt, cay."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0533",
+      "question": "Trong câu 'Trên bàn học có bút chì, thước kẻ, cục tẩy và quyển vở.', có bao nhiêu từ chỉ đồ dùng học tập? (chỉ điền số)",
+      "blankAnswer": "4",
+      "answer": "4",
+      "explanation": "Có 4 đồ dùng học tập: bút chì, thước kẻ, cục tẩy, quyển vở."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0534",
+      "question": "Trong câu 'Bé gấp quần áo, lau bàn ghế rồi rửa bát giúp mẹ.', có bao nhiêu từ chỉ hoạt động? (chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 từ chỉ hoạt động: gấp, lau, rửa."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0535",
+      "question": "Trong bảng chữ cái tiếng Việt, nằm giữa chữ 'g' và chữ 'k' có hai chữ cái nào? (viết 2 chữ cái cách nhau bởi dấu phẩy, ví dụ: a, b)",
+      "blankAnswer": "h, i",
+      "answer": "h, i",
+      "explanation": "Thứ tự chuẩn: ... g, h, i, k ... nên hai chữ cái ở giữa là 'h, i'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0536",
+      "question": "Điền 1 chữ cái còn thiếu theo đúng thứ tự bảng chữ cái: m – n – o – (...) – ơ – p. (viết chữ không dấu hoặc đúng chữ? Wait: 'ô' có dấu! Đổi sang chữ không dấu: i – k – l – (...) – n – o -> 'm'!)",
+      "blankAnswer": "m",
+      "answer": "m",
+      "explanation": "Thứ tự chuẩn: ... i, k, l, m, n, o ..."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0537",
+      "question": "Điền 'ch' hoặc 'tr' lần lượt vào chỗ trống: 'Con (...)im sẻ đậu trên cành (...)e.' (viết dạng: x - y)",
+      "blankAnswer": "ch - tr",
+      "answer": "ch - tr",
+      "explanation": "'chim sẻ' viết với ch; 'cành tre' viết với tr."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0538",
+      "question": "Điền 's' hoặc 'x' lần lượt vào chỗ trống: 'Buổi (...)áng, bầu trời trong (...)anh.' (viết dạng: x - y)",
+      "blankAnswer": "s - x",
+      "answer": "s - x",
+      "explanation": "'buổi sáng' viết với s; 'trong xanh' viết với x."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0539",
+      "question": "Điền 'l' hoặc 'n' lần lượt vào chỗ trống: 'Cánh đồng (...)úa chín thơm dưới ánh (...)ắng.' (viết dạng: x - y)",
+      "blankAnswer": "l - n",
+      "answer": "l - n",
+      "explanation": "'lúa' viết với l; 'nắng' viết với n."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0540",
+      "question": "Điền 'g' hoặc 'gh' lần lượt vào chỗ trống: 'Em (...)i nhớ lời thầy cô và ngồi ngay ngắn trên (...)ế gỗ.' (viết dạng: x - y)",
+      "blankAnswer": "gh - gh",
+      "answer": "gh - gh",
+      "explanation": "'ghi' (trước i) và 'ghế' (trước ê) đều viết với gh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0541",
+      "question": "Trong câu 'Con mèo trèo cây cau, chú chó nhỏ chạy theo sau.', có bao nhiêu tiếng chứa vần 'au'? (chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Có 2 tiếng chứa vần 'au' là: cau, sau."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0542",
+      "question": "Trong câu 'Bà mua quà và trà cho cả nhà.', có bao nhiêu tiếng mang dấu huyền? (chỉ điền số)",
+      "blankAnswer": "5",
+      "answer": "5",
+      "explanation": "Có 5 tiếng mang dấu huyền là: Bà, quà, và, trà, nhà."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0543",
+      "question": "Trong câu 'Nắng vàng chiếu sáng cả sân trường làng.', có bao nhiêu tiếng chứa vần 'ang'? (chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 tiếng chứa vần 'ang' là: vàng, sáng, làng."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0544",
+      "question": "Trong câu 'Mẹ dặn bé học bài chăm chỉ mỗi tối.', có bao nhiêu tiếng mang dấu nặng? (chỉ điền số)",
+      "blankAnswer": "3",
+      "answer": "3",
+      "explanation": "Có 3 tiếng mang dấu nặng là: Mẹ, dặn, học."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0545",
+      "question": "Để nguyên lấp lánh trên bầu trời đêm / Bỏ chữ cái đầu hóa chỗ cho đàn cá bơi. Bỏ chữ cái đầu ta được tiếng gì không dấu?",
+      "blankAnswer": "ao",
+      "answer": "ao",
+      "explanation": "'sao' bỏ chữ 's' thành 'ao'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0546",
+      "question": "Để nguyên là nước ở dưới ao / Thêm chữ 's' ở đầu thành thứ lấp lánh trên trời đêm. Tiếng để nguyên không dấu là (...)?",
+      "blankAnswer": "ao",
+      "answer": "ao",
+      "explanation": "'ao' thêm 's' thành 'sao'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0547",
+      "question": "Để nguyên lấp lánh trên bầu trời đêm / Thay chữ 's' ở đầu bằng chữ 'c' thành tiếng trái nghĩa với thấp. Tiếng mới không dấu là (...)?",
+      "blankAnswer": "cao",
+      "answer": "cao",
+      "explanation": "'sao' thay 's' bằng 'c' thành 'cao'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0548",
+      "question": "Để nguyên là màu của lá cây non / Thay chữ 'x' ở đầu bằng chữ 'c' thành món ăn mẹ nấu hằng ngày. Tiếng mới không dấu là (...)?",
+      "blankAnswer": "canh",
+      "answer": "canh",
+      "explanation": "'xanh' thay 'x' bằng 'c' thành 'canh'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0549",
+      "question": "Ban ngày có mặt trời, ban đêm có trăng và (...)? (chỉ điền 1 tiếng không dấu)",
+      "blankAnswer": "sao",
+      "answer": "sao",
+      "explanation": "Ban đêm trên bầu trời có trăng và sao."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0550",
+      "question": "Bầu trời trong (...), cánh đồng rộng lớn; quả bưởi to, quả chanh nhỏ. Điền 1 tiếng chỉ màu sắc không dấu của bầu trời:",
+      "blankAnswer": "xanh",
+      "answer": "xanh",
+      "explanation": "Bầu trời trong xanh."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0551",
+      "question": "Từ ba tiếng 'xe, đạp, máy', có thể ghép được tất cả bao nhiêu từ hai tiếng chỉ phương tiện đi lại? (chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Ghép được 2 từ: 'xe đạp', 'xe máy'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0552",
+      "question": "Từ ba tiếng 'áo, quần, dài', có thể ghép được bao nhiêu từ hai tiếng quen thuộc: áo quần (hoặc quần áo), áo dài? (chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Có 2 từ quen thuộc là 'quần áo' (hoặc áo quần) và 'áo dài'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0553",
+      "question": "Từ ba tiếng 'quả, cam, quýt', có thể ghép được tất cả bao nhiêu từ hai tiếng chỉ tên loại quả? (chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Ghép được 2 từ: 'quả cam', 'quả quýt'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0554",
+      "question": "Từ ba tiếng 'nắng, gió, ấm', có thể ghép được tất cả bao nhiêu từ hai tiếng quen thuộc bắt đầu bằng 'nắng' hoặc 'gió'? (nắng ấm, gió ấm) (chỉ điền số)",
+      "blankAnswer": "2",
+      "answer": "2",
+      "explanation": "Ghép được 2 từ: 'nắng ấm', 'gió ấm'."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0555",
+      "question": "Điền dấu câu thích hợp (. ? ! ,) vào cuối câu: 'Em thích nhất món đồ chơi nào(...)'",
+      "blankAnswer": "?",
+      "answer": "?",
+      "explanation": "Đây là câu hỏi nên cuối câu dùng dấu chấm hỏi (?)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0556",
+      "question": "Điền dấu câu thích hợp (. ? ! ,) vào cuối câu: 'Ôi, cầu vồng bảy sắc đẹp quá(...)'",
+      "blankAnswer": "!",
+      "answer": "!",
+      "explanation": "Đây là câu bộc lộ cảm xúc trầm trồ nên dùng dấu chấm than (!)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0557",
+      "question": "Điền dấu câu thích hợp (. ? ! ,) vào cuối câu: 'Trường em có nhiều cây bàng tỏa bóng mát(...)'",
+      "blankAnswer": ".",
+      "answer": ".",
+      "explanation": "Đây là câu kể thông thường nên cuối câu dùng dấu chấm (.)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "DT",
+      "questionId": "k2_c3_dt_0558",
+      "question": "Điền dấu câu thích hợp (. ? ! ,) vào chỗ trống: 'Sáng nay(...) em dậy sớm chuẩn bị sách vở đến trường.'",
+      "blankAnswer": ",",
+      "answer": ",",
+      "explanation": "Dấu phẩy ngăn cách bộ phận chỉ thời gian đầu câu."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0448",
+      "question": "Sắp xếp tên bốn bạn sau theo đúng thứ tự trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Dũng",
+        "An",
+        "Chi",
+        "Bình"
+      ],
+      "answer": "An, Bình, Chi, Dũng",
+      "explanation": "Thứ tự chữ cái đầu: A → B → C → D."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0449",
+      "question": "Sắp xếp tên bốn bạn sau theo đúng thứ tự trong bảng chữ cái tiếng Việt:",
+      "elements": [
+        "Tùng",
+        "Quân",
+        "Minh",
+        "Nam"
+      ],
+      "answer": "Minh, Nam, Quân, Tùng",
+      "explanation": "Thứ tự chữ cái đầu: M → N → Q → T."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0450",
+      "question": "Sắp xếp các tiếng sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "màu",
+        "chiếc",
+        "hồng.",
+        "rất",
+        "thích",
+        "Em",
+        "cặp"
+      ],
+      "answer": "Em rất thích chiếc cặp màu hồng.",
+      "explanation": "Câu hoàn chỉnh: 'Em rất thích chiếc cặp màu hồng.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0451",
+      "question": "Sắp xếp các tiếng sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "sạch",
+        "giữ",
+        "Em",
+        "trường",
+        "lớp",
+        "đẹp."
+      ],
+      "answer": "Em giữ trường lớp sạch đẹp.",
+      "explanation": "Câu hoàn chỉnh: 'Em giữ trường lớp sạch đẹp.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0452",
+      "question": "Sắp xếp các tiếng sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "chăm",
+        "bài",
+        "Hùng",
+        "chỉ",
+        "học",
+        "lắm."
+      ],
+      "answer": "Hùng chăm chỉ học bài lắm.",
+      "explanation": "Câu hoàn chỉnh: 'Hùng chăm chỉ học bài lắm.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0453",
+      "question": "Sắp xếp các tiếng sau thành câu văn hoàn chỉnh:",
+      "elements": [
+        "rực",
+        "nở",
+        "Hoa",
+        "vàng",
+        "cúc",
+        "rỡ."
+      ],
+      "answer": "Hoa cúc nở vàng rực rỡ.",
+      "explanation": "Câu hoàn chỉnh: 'Hoa cúc nở vàng rực rỡ.'"
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0454",
+      "question": "Xếp 4 từ sau theo đúng thứ tự: Từ chỉ người → Từ chỉ con vật → Từ chỉ hoạt động → Từ chỉ đặc điểm:",
+      "elements": [
+        "chăm chỉ",
+        "đọc sách",
+        "chú mèo",
+        "cô giáo"
+      ],
+      "answer": "cô giáo, chú mèo, đọc sách, chăm chỉ",
+      "explanation": "Thứ tự: cô giáo (người) → chú mèo (con vật) → đọc sách (hoạt động) → chăm chỉ (đặc điểm)."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0455",
+      "question": "Xếp 4 từ sau theo đúng thứ tự: Đồ dùng học tập → Tên loài hoa → Từ chỉ màu sắc → Từ chỉ hoạt động:",
+      "elements": [
+        "tưới cây",
+        "hoa hồng",
+        "đỏ thắm",
+        "bút chì"
+      ],
+      "answer": "bút chì, hoa hồng, đỏ thắm, tưới cây",
+      "explanation": "Thứ tự: bút chì → hoa hồng → đỏ thắm → tưới cây."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0456",
+      "question": "Xếp 4 từ sau theo đúng thứ tự: Tên mùa trong năm → Từ chỉ thời tiết → Từ chỉ con vật → Từ chỉ hoạt động:",
+      "elements": [
+        "bay lượn",
+        "mùa xuân",
+        "chim én",
+        "ấm áp"
+      ],
+      "answer": "mùa xuân, ấm áp, chim én, bay lượn",
+      "explanation": "Thứ tự: mùa xuân → ấm áp → chim én → bay lượn."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "SX",
+      "questionId": "k2_c3_sx_0457",
+      "question": "Xếp 4 từ sau theo đúng thứ tự: Người thân gia đình → Đồ dùng gia đình → Từ chỉ hương vị → Từ chỉ hoạt động:",
+      "elements": [
+        "nấu cơm",
+        "cái nồi",
+        "thơm ngon",
+        "bà ngoại"
+      ],
+      "answer": "bà ngoại, cái nồi, thơm ngon, nấu cơm",
+      "explanation": "Thứ tự: bà ngoại → cái nồi → thơm ngon → nấu cơm."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k2_c3_noi_0243",
+      "question": "Nối mỗi con vật/sự vật ở Cột A với hoạt động hoặc đặc điểm phù hợp ở Cột B:",
+      "columnA": {
+        "1": "Gà trống",
+        "2": "Chú cún con",
+        "3": "Đàn ong vàng",
+        "4": "Bông hoa hồng"
+      },
+      "columnB": {
+        "A": "tìm hoa lấy mật",
+        "B": "tỏa hương thơm ngát",
+        "C": "gáy ò ó o",
+        "D": "sủa gâu gâu"
+      },
+      "answer": {
+        "1": "C",
+        "2": "D",
+        "3": "A",
+        "4": "B"
+      },
+      "explanation": "1-C, 2-D, 3-A, 4-B."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k2_c3_noi_0244",
+      "question": "Nối mỗi câu ở Cột A với kiểu câu tương ứng ở Cột B:",
+      "columnA": {
+        "1": "Bố em là bác sĩ nhi khoa.",
+        "2": "Bé Lan đang gấp quần áo giúp mẹ.",
+        "3": "Quả xoài chín vàng ươm và ngọt lịm.",
+        "4": "Cậu đã làm xong bài tập chưa?"
+      },
+      "columnB": {
+        "A": "Câu nêu hoạt động",
+        "B": "Câu hỏi",
+        "C": "Câu giới thiệu",
+        "D": "Câu nêu đặc điểm"
+      },
+      "answer": {
+        "1": "C",
+        "2": "A",
+        "3": "D",
+        "4": "B"
+      },
+      "explanation": "1-C, 2-A, 3-D, 4-B."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k2_c3_noi_0245",
+      "question": "Nối mỗi cặp từ ở Cột A với cặp từ trái nghĩa tương ứng ở Cột B:",
+      "columnA": {
+        "1": "cao – thấp",
+        "2": "sáng – tối",
+        "3": "nhanh – chậm",
+        "4": "sạch – bẩn"
+      },
+      "columnB": {
+        "A": "cùng cặp chỉ tốc độ",
+        "B": "cùng cặp chỉ chiều cao",
+        "C": "cùng cặp chỉ độ sạch sẽ",
+        "D": "cùng cặp chỉ ánh sáng"
+      },
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C"
+      },
+      "explanation": "1-B, 2-D, 3-A, 4-C."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "NOI",
+      "questionId": "k2_c3_noi_0246",
+      "question": "Nối mỗi đồ vật ở Cột A với công dụng đúng ở Cột B:",
+      "columnA": {
+        "1": "Cây bút mực",
+        "2": "Cái chổi tre",
+        "3": "Cái kéo nhỏ",
+        "4": "Chiếc thước kẻ"
+      },
+      "columnB": {
+        "A": "dùng để cắt giấy màu",
+        "B": "dùng để viết bài",
+        "C": "dùng để kẻ đường thẳng",
+        "D": "dùng để quét sân"
+      },
+      "answer": {
+        "1": "B",
+        "2": "D",
+        "3": "A",
+        "4": "C"
+      },
+      "explanation": "1-B, 2-D, 3-A, 4-C."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k2_c3_chon_0197",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ chỉ hoạt động và Từ chỉ đặc điểm:",
+      "words": [
+        "tưới cây",
+        "rực rỡ",
+        "quét sân",
+        "ngọt ngào",
+        "đọc sách",
+        "mềm mại"
+      ],
+      "groups": {
+        "G1": "Từ chỉ hoạt động",
+        "G2": "Từ chỉ đặc điểm"
+      },
+      "answer": {
+        "G1": [
+          "tưới cây",
+          "quét sân",
+          "đọc sách"
+        ],
+        "G2": [
+          "rực rỡ",
+          "ngọt ngào",
+          "mềm mại"
+        ]
+      },
+      "explanation": "Hoạt động: tưới cây, quét sân, đọc sách. Đặc điểm: rực rỡ, ngọt ngào, mềm mại."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k2_c3_chon_0198",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ chỉ người và Từ chỉ đồ vật:",
+      "words": [
+        "cô giáo",
+        "chiếc bàn",
+        "bác nông dân",
+        "quyển vở",
+        "chú bộ đội",
+        "cái chổi"
+      ],
+      "groups": {
+        "G1": "Từ chỉ người",
+        "G2": "Từ chỉ đồ vật"
+      },
+      "answer": {
+        "G1": [
+          "cô giáo",
+          "bác nông dân",
+          "chú bộ đội"
+        ],
+        "G2": [
+          "chiếc bàn",
+          "quyển vở",
+          "cái chổi"
+        ]
+      },
+      "explanation": "Chỉ người: cô giáo, bác nông dân, chú bộ đội. Chỉ đồ vật: chiếc bàn, quyển vở, cái chổi."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k2_c3_chon_0199",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ chỉ màu sắc và Từ chỉ âm thanh:",
+      "words": [
+        "đỏ thắm",
+        "tí tách",
+        "vàng óng",
+        "róc rách",
+        "xanh mướt",
+        "líu lo"
+      ],
+      "groups": {
+        "G1": "Từ chỉ màu sắc",
+        "G2": "Từ chỉ âm thanh"
+      },
+      "answer": {
+        "G1": [
+          "đỏ thắm",
+          "vàng óng",
+          "xanh mướt"
+        ],
+        "G2": [
+          "tí tách",
+          "róc rách",
+          "líu lo"
+        ]
+      },
+      "explanation": "Màu sắc: đỏ thắm, vàng óng, xanh mướt. Âm thanh: tí tách, róc rách, líu lo."
+    },
+    {
+      "contest": "Trạng Nguyên Tiếng Việt",
+      "grade": "KHOI_2",
+      "level": "CAP_3_VONG_HUONG",
+      "type": "CHON",
+      "questionId": "k2_c3_chon_0200",
+      "question": "Phân loại các từ sau vào hai nhóm: Từ chỉ cây cối và Từ chỉ con vật:",
+      "words": [
+        "cây bàng",
+        "chú mèo",
+        "hoa cúc",
+        "con trâu",
+        "lũy tre",
+        "chim sâu"
+      ],
+      "groups": {
+        "G1": "Từ chỉ cây cối",
+        "G2": "Từ chỉ con vật"
+      },
+      "answer": {
+        "G1": [
+          "cây bàng",
+          "hoa cúc",
+          "lũy tre"
+        ],
+        "G2": [
+          "chú mèo",
+          "con trâu",
+          "chim sâu"
+        ]
+      },
+      "explanation": "Cây cối: cây bàng, hoa cúc, lũy tre. Con vật: chú mèo, con trâu, chim sâu."
     }
   ]
 }
